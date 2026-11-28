@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Parrlo · направление В «Собеседник»</title>
+<link rel="stylesheet" href="common.css">
+<style>
+/* В · «Собеседник» — тёплый, человечный. Literata (заголовки, голос Parrlo) + Onest (интерфейс). Бумага, шафран, листовой зелёный. */
+body{font-family:Onest,Inter,sans-serif;--sw:1.8;
+ --bg:#FAF5EC;--card:#FFFDF8;--edge:#EADFCB;--tx:#2A2119;--sec:#85776A;--sep:#F0E7D8;
+ --leaf:#2F7A4F;--leafSoft:#E4EFE3;--sun:#F2A93B;--sunSoft:#FCEBCB;--onsun:#2A2119;--bub:#F3EADB}
+body.dark{--bg:#1A1613;--card:#241F1A;--edge:#3A3129;--tx:#F3EADF;--sec:#A8998A;--sep:#2F2822;
+ --leaf:#7FCB98;--leafSoft:#22301F;--sun:#F2B04A;--sunSoft:#3A2C17;--onsun:#1A1613;--bub:#2C251F}
+.top{flex:none;display:flex;align-items:center;justify-content:space-between;padding:6px 20px 0;height:48px}
+.wm{font:800 26px Literata,serif;letter-spacing:-.01em}.wm i{font-style:normal;color:var(--leaf)}
+.top .r{display:flex;gap:10px;align-items:center}
+.top .ib{width:40px;height:40px;border-radius:14px;background:var(--card);box-shadow:inset 0 0 0 1px var(--edge);display:flex;align-items:center;justify-content:center;color:var(--tx)}
+.top .av{width:40px;height:40px;border-radius:14px;background:#E9B9A0;color:#2A2119;font:700 16px/40px Onest;text-align:center}
+.body{flex:1;min-height:0;overflow:hidden;padding:10px 16px 0}
+.greet{display:flex;gap:12px;align-items:flex-start;margin-bottom:20px}
+.greet img{width:46px;height:53px;flex:none;margin-top:2px}
+.greet .bb{flex:1;background:var(--bub);border-radius:22px 22px 22px 6px;padding:14px 16px}
+.greet h2{font:600 22px/28px Literata,serif;letter-spacing:-.01em}
+.greet p{font:400 16px/23px Onest;margin-top:4px}
+.greet .ch{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
+.btn{height:38px;border-radius:19px;display:inline-flex;align-items:center;gap:6px;padding:0 14px;font:600 14px Onest;white-space:nowrap}
+.btn.p{background:var(--sun);color:var(--onsun)}
+.btn.s{background:var(--card);box-shadow:inset 0 0 0 1px var(--edge);color:var(--tx)}
+.btn .i{width:17px;height:17px}
+.hd{font:600 13px Onest;color:var(--sec);letter-spacing:.06em;text-transform:uppercase;margin:0 6px 10px}
+.list{background:var(--card);border-radius:26px;box-shadow:inset 0 0 0 1px var(--edge);padding:4px 0}
+.row{display:flex;align-items:center;gap:14px;padding:11px 16px}
+.row+.row{border-top:1px solid var(--sep)}
+.row .ci{width:48px;height:48px;border-radius:17px;display:flex;align-items:center;justify-content:center;flex:none}
+.row .ci .i{width:24px;height:24px}
+.row .ci img{width:28px;height:32px}
+.c-tr{background:var(--leafSoft)}.c-wa{background:#DDEFD9;color:#2E7D3A}.c-tg{background:#DCEAF3;color:#2D6E99}.c-mail{background:#E5E2F3;color:#5B4FA8}.c-doc{background:#F7DFCF;color:#A9532A}.c-im{background:#DDF0E2;color:#2F8A4A}
+body.dark .c-wa{background:#24331F;color:#8FD08A}body.dark .c-tg{background:#1F2C35;color:#86BFE6}body.dark .c-mail{background:#2A2638;color:#B3A8F0}body.dark .c-im{background:#22331F;color:#8FD8A0}body.dark .c-doc{background:#3A2619;color:#F0A27A}
+.row .tx{flex:1;min-width:0}
+.l1{display:flex;align-items:baseline;gap:8px}
+.l1 b{font:600 17px/22px Onest}
+.l1 time{margin-left:auto;font:400 14px Onest;color:var(--sec)}
+.l2{display:flex;gap:10px;align-items:center;margin-top:2px}
+.l2 p{flex:1;min-width:0;font:400 15px/20px Onest;color:var(--sec);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.l2 p em{font-style:normal;color:var(--tx)}
+.cnt{min-width:24px;height:24px;border-radius:12px;background:var(--leaf);color:var(--card);font:700 13px/24px Onest;text-align:center;padding:0 7px;flex:none}
+.add{display:flex;align-items:center;justify-content:center;gap:8px;margin:12px 0 0;height:52px;border-radius:26px;border:1.5px dashed var(--edge);font:600 15px Onest;color:var(--leaf)}
+.add .i{width:20px;height:20px}
+.ask{flex:none;margin:8px 16px 0;height:56px;border-radius:28px;background:var(--card);box-shadow:inset 0 0 0 1px var(--edge),0 8px 24px rgba(80,50,20,.08);display:flex;align-items:center;gap:10px;padding:0 8px 0 20px;font:400 16px Onest;color:var(--sec)}
+.ask span{flex:1}
+.ask i{width:42px;height:42px;border-radius:50%;background:var(--sun);color:var(--onsun);display:flex;align-items:center;justify-content:center}
+.ask .i{width:22px;height:22px}
+/* about */
+.nav{flex:none;display:flex;align-items:center;justify-content:space-between;padding:4px 16px 0;height:50px}
+.nav .ib{width:40px;height:40px;border-radius:14px;background:var(--card);box-shadow:inset 0 0 0 1px var(--edge);display:flex;align-items:center;justify-content:center}
+.ttl{padding:4px 20px 16px}
+.ttl h1{font:600 30px/36px Literata,serif;letter-spacing:-.015em}
+.ttl p{font:400 15px/21px Onest;color:var(--sec);margin-top:4px}
+.chips{display:flex;gap:8px;padding:0 16px 16px}
+.chips span{height:38px;border-radius:19px;padding:0 16px;display:flex;align-items:center;font:600 15px Onest;background:var(--card);box-shadow:inset 0 0 0 1px var(--edge)}
+.chips span.on{background:var(--tx);color:var(--bg);box-shadow:none}
+.letter{background:var(--card);border-radius:26px;box-shadow:inset 0 0 0 1px var(--edge);padding:18px 18px 16px;margin-bottom:14px}
+.letter .who{display:flex;align-items:center;gap:10px;font:600 13px Onest;color:var(--sec);margin-bottom:10px}
+.letter .who img{width:24px;height:28px}
+.letter p{font:400 19px/30px Literata,serif}
+.letter u{text-decoration:none;background:linear-gradient(transparent 62%,var(--sunSoft) 62%);border-bottom:1.5px dotted var(--sun);padding:0 1px}
+.letter u.sel{background:var(--sunSoft);border-radius:4px;border-bottom-style:solid}
+.src{display:flex;gap:12px;align-items:flex-start;background:var(--bub);border-radius:20px;padding:14px 16px;margin-bottom:14px}
+.src .i{width:20px;height:20px;color:var(--leaf);margin-top:1px}
+.src>div>b{display:block;font:600 15px/20px Onest}
+.src>div>span{display:block;font:400 14px/20px Onest;color:var(--sec)}
+.src .bt{display:flex;gap:8px;margin-top:10px}
+.never{display:flex;gap:10px;font:400 14px/20px Onest;color:var(--sec);padding:0 6px}
+.never .i{width:18px;height:18px;color:var(--leaf);margin-top:1px}
+</style></head>
+<body data-def="light">
+<script src="icons.js"></script>
+
+<section class="scr" id="s-home">
+ <div class="top"><div class="wm">Pa<i>rr</i>lo</div><div class="r"><span class="ib"><svg class="i" style="width:20px;height:20px"><use href="#search"/></svg></span><span class="av">А</span></div></div>
+ <div class="body">
+  <div class="greet"><img data-mark alt=""><div class="bb"><h2>Доброе утро, Анна</h2><p>Хавьер ждёт ответа про котёл, а до продления padrón осталось 14 дней.</p>
+   <div class="ch"><span class="btn p"><svg class="i"><use href="#wa"/></svg>Ответить Хавьеру</span><span class="btn s"><svg class="i"><use href="#cal"/></svg>Записаться</span></div></div></div>
+  <div class="hd">Мои каналы</div>
+  <div class="list">
+   <div class="row"><span class="ci c-tr"><img data-mark alt=""></span><div class="tx"><div class="l1"><b>Переводчик</b><time>12:40</time></div><div class="l2"><p>«С едой или без?» — <em>¿Con o sin comida?</em></p></div></div></div>
+   <div class="row"><span class="ci c-wa"><svg class="i"><use href="#wa"/></svg></span><div class="tx"><div class="l1"><b>WhatsApp</b><time>11:05</time></div><div class="l2"><p><em>Хавьер:</em> зайду в понедельник в 10</p><span class="cnt">2</span></div></div></div>
+   <div class="row"><span class="ci c-tg"><svg class="i"><use href="#tg"/></svg></span><div class="tx"><div class="l1"><b>Telegram</b><time>10:48</time></div><div class="l2"><p><em>Мама:</em> Как прошло в мэрии?</p><span class="cnt">1</span></div></div></div>
+   <div class="row"><span class="ci c-mail"><svg class="i"><use href="#mail"/></svg></span><div class="tx"><div class="l1"><b>Почта</b><time>09:12</time></div><div class="l2"><p><em>Iberdrola:</em> 64,20 € спишут 5 декабря</p><span class="cnt">3</span></div></div></div>
+   <div class="row"><span class="ci c-im"><svg class="i"><use href="#im"/></svg></span><div class="tx"><div class="l1"><b>iMessage</b><time>Вчера</time></div><div class="l2"><p><em>Ты:</em> Спасибо, до завтра!</p></div></div></div>
+   <div class="row"><span class="ci c-doc"><svg class="i"><use href="#doc"/></svg></span><div class="tx"><div class="l1"><b>Документы и фото</b><time>Вчера</time></div><div class="l2"><p>Письмо из ayuntamiento</p></div></div></div>
+  </div>
+  <div class="add"><svg class="i"><use href="#plus"/></svg>Подключить канал</div>
+ </div>
+ <div class="ask"><span>Попроси Parrlo…</span><i><svg class="i"><use href="#mic"/></svg></i></div>
+ <div class="hm"><i></i></div>
+</section>
+
+<section class="scr" id="s-about">
+ <div class="nav"><span class="ib"><svg class="i"><use href="#back"/></svg></span><span class="ib"><svg class="i"><use href="#more"/></svg></span></div>
+ <div class="ttl"><h1>Что я о тебе знаю</h1><p>Нажми на подчёркнутое — покажу, откуда я это взял</p></div>
+ <div class="chips"><span class="on">Ты</span><span>Люди</span><span>Дела</span><span>Стиль</span></div>
+ <div class="body" style="padding-top:0">
+  <div class="letter"><div class="who"><img data-mark alt="">Parrlo · обновлено сегодня</div>
+   <p>Ты <u>Анна</u>, о себе пишешь в женском роде. Живёшь в <u class="sel">Валенсии, в Russafa</u>. Работаешь <u>дизайнером</u> из дома. Испанский у тебя <u>на уровне A2</u>, английский свободный. С испанцами ты на <u>«tú»</u>.</p></div>
+  <div class="src"><svg class="i"><use href="#mail"/></svg><div><b>Счёт Iberdrola, 14 ноября</b><span>Адрес: c/ Sueca, Russafa. И ещё 2 источника.</span>
+   <div class="bt"><span class="btn s"><svg class="i"><use href="#pen"/></svg>Исправить</span><span class="btn s"><svg class="i"><use href="#trash"/></svg>Забыть</span></div></div></div>
+  <div class="never"><svg class="i"><use href="#shield"/></svg><span>Пароли, карты, NIE и здоровье я не запоминаю.</span></div>
+ </div>
+ <div class="hm"><i></i></div>
+</section>
+<script src="common.js"></script>
+</body></html>
