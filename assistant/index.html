@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Parrlo · M3-B · ключевые экраны</title><meta name="robots" content="noindex,nofollow"><meta name="color-scheme" content="dark">
+<style>
+@font-face{font-family:Inter;font-weight:100 900;src:url(fonts/Inter-Variable.woff2) format("woff2")}
+@font-face{font-family:Nunito;font-weight:200 1000;src:url(fonts/Nunito-Variable.woff2) format("woff2")}
+*{box-sizing:border-box}body{margin:0;background:#0B0E12;color:#F2F5F7;font:400 16px/1.5 Inter,system-ui,sans-serif;padding:32px 16px 80px}
+main{max-width:1200px;margin:0 auto}
+.eb{font:600 13px/1.4 Inter;letter-spacing:.08em;text-transform:uppercase;color:#2BC48A;margin:0 0 8px}
+h1{font:900 40px/1.1 Nunito,sans-serif;margin:0 0 12px}h2{font:900 26px/1.2 Nunito,sans-serif;margin:56px 0 4px}
+p,li{color:#9AA4B2;max-width:760px}b{color:#F2F5F7;font-weight:600}a{color:#2BC48A}
+.grid{display:flex;flex-wrap:wrap;gap:32px 24px;margin-top:20px}
+figure{margin:0;width:262px}figure .pair{display:flex;gap:8px;align-items:flex-end}
+figure img{display:block;border-radius:16px;box-shadow:0 0 0 1px #2F3742}
+figure img.se{width:112px}figure img.pm{width:142px}
+figcaption{margin-top:12px;font-size:14px;line-height:1.45;color:#9AA4B2}figcaption b{display:block;font:900 17px/1.3 Nunito,sans-serif;margin-bottom:2px}
+figcaption code{font:12px ui-monospace,Menlo,monospace;color:#C9D1DA}
+</style></head><body><main>
+<p class="eb">M3-B · макет · тёмная тема · ru</p>
+<h1>Parrlo — один ассистент, все каналы</h1>
+<p>Лента в стиле мессенджера: каждый чат — канал. Переводчик встроен как канал без изменений. Ниже — 14 состояний; у каждого два снимка: <b>iPhone SE</b> (375×667, @2×) и <b>iPhone 17 Pro Max</b> (440×956, @3×). Нажми на снимок — откроется живой макет. Токены — брендбук v2.3 (= Fi.C), рамки и компоненты — как в эталонах <a href="../site-v4/ref/">site-v4/ref</a>.</p>
+<p><b>Выбрано:</b> <a href="v3/">v3 «Собеседник» — все экраны</a> и <a href="v3/brandbook.html">брендбук v3</a>.</p>
+<p><b>Варианты:</b> <a href="directions/sheet.html">три направления стиля</a> — «Воздух», «Обсидиан», «Собеседник» (<a href="directions/png/sheet-directions.png">лист PNG</a>).</p>
+<div id="g"></div>
+</main>
+<script>
+const G=[
+ ['1 · Главный экран',[['home','Лента каналов','Последнее сообщение и счётчик у каждого канала. Срок по письму — единственный жёлтый акцент.']]],
+ ['2 · WhatsApp',[['wa','Перевод, смысл, варианты','Принесено экспортом и через «Поделиться». Перевод сверху, оригинал свёрнут. Три варианта ответа.'],['wa-kb','Отправка через клавиатуру','WhatsApp открыт, на клавиатуре Parrlo готовый ответ — «Вставить».']]],
+ ['3 · Документы и фото',[['docs','Письмо из ayuntamiento','Что это, срок, что делать. NIE на фото скрыт и не хранится.']]],
+ ['4 · Что Parrlo обо мне знает',[['about','Портрет','Разделы Ты / Люди / Дела / Стиль, у каждого факта — источник.'],['about-fact','Факт: откуда я это знаю','Источники со ссылками, «Исправить» и «Забыть».']]],
+ ['5 · Мои данные',[['data','Сырые данные','Поиск и фильтры по каналам, людям и датам. Карты скрыты.'],['data-export','Экспорт','JSON и читаемый вид, период, каналы.'],['data-delete','Что удалить','Период, день, слово, человек, канал, всё.'],['data-word','По слову: найдено 23','Предпросмотр совпадений на всех языках и влияние на портрет.'],['data-receipt','Квитанция','Что удалено, портрет пересобран, срок для резервных копий, журнал.']]],
+ ['6 · Подключение канала',[['connect','Каталог каналов','Напрямую, через «Поделиться» и клавиатуру, на телефоне.'],['connect-mail','Почта: выбор и права','Что Parrlo делает и чего не делает.'],['connect-done','Почта подключена','Загрузка прошлого, настройки, данные в ЕС.']]]
+];
+const el=document.getElementById('g');
+for(const [h,items] of G){el.insertAdjacentHTML('beforeend',`<h2>${h}</h2><div class="grid">${items.map(([s,t,d])=>`<figure><div class="pair"><a href="app.html?s=${s}&d=se"><img class="se" src="png/${s}--se.png" alt="${t} · iPhone SE" loading="lazy"></a><a href="app.html?s=${s}&d=pm"><img class="pm" src="png/${s}--pm.png" alt="${t} · iPhone 17 Pro Max" loading="lazy"></a></div><figcaption><b>${t}</b>${d} <code>${s}</code></figcaption></figure>`).join('')}</div>`)}
+</script>
+</body></html>

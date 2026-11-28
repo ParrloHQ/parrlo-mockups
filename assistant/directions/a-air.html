@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Parrlo · направление А «Воздух»</title>
+<link rel="stylesheet" href="common.css">
+<style>
+/* А · «Воздух» — нативный iOS. Inter (как SF Pro), сгруппированные списки, иконки-плитки, много воздуха. */
+body{font-family:Inter,system-ui,sans-serif;--sw:1.7;
+ --bg:#F2F2F7;--card:#FFFFFF;--tx:#000000;--sec:#8A8A8E;--sep:#E5E5EA;--fill:#E9E9EE;
+ --acc:#0B8A5F;--accSoft:#E3F4EC;--onacc:#FFFFFF;--warn:#B25E00;--warnSoft:#FFF1DC;--bar:rgba(249,249,251,.86)}
+body.dark{--bg:#000000;--card:#1C1C1E;--tx:#FFFFFF;--sec:#8E8E93;--sep:#38383A;--fill:#2C2C2E;
+ --acc:#30D18C;--accSoft:#11301F;--onacc:#00160C;--warn:#FFB340;--warnSoft:#3A2A10;--bar:rgba(22,22,24,.86)}
+.top{flex:none;display:flex;justify-content:flex-end;gap:12px;padding:6px 20px 0;height:44px;align-items:center;color:var(--acc)}
+.top .av{width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,#C9B6F5,#9C86E8);color:#fff;font:600 15px/34px Inter;text-align:center}
+.lt{flex:none;padding:2px 20px 10px;font:700 34px/41px Inter;letter-spacing:-.022em}
+.sr{flex:none;margin:0 20px 18px;height:38px;border-radius:11px;background:var(--fill);display:flex;align-items:center;gap:6px;padding:0 10px;color:var(--sec);font:400 17px Inter;letter-spacing:-.01em}
+.sr .i{width:18px;height:18px}
+.body{flex:1;min-height:0;overflow:hidden;padding:0 16px}
+.sec{font:400 13px/18px Inter;color:var(--sec);text-transform:uppercase;letter-spacing:.02em;margin:0 16px 7px}
+.grp{background:var(--card);border-radius:14px;overflow:hidden;margin-bottom:26px}
+.row{display:flex;align-items:center;gap:14px;padding:0 0 0 14px;min-height:74px}
+.row .ti{width:46px;height:46px;border-radius:12px;display:flex;align-items:center;justify-content:center;flex:none}
+.row .ti .i{width:25px;height:25px}
+.row .ti img{width:28px;height:32px}
+.row .tx{flex:1;min-width:0;align-self:stretch;display:flex;flex-direction:column;justify-content:center;padding:12px 16px 12px 0;border-bottom:.5px solid var(--sep)}
+.row:last-child .tx{border-bottom:0}
+.l1{display:flex;align-items:baseline;gap:8px}
+.l1 b{font:600 17px/22px Inter;letter-spacing:-.015em}
+.l1 time{margin-left:auto;font:400 15px Inter;color:var(--sec)}
+.l1 time.n{color:var(--acc)}
+.l2{display:flex;gap:10px;align-items:center;margin-top:2px}
+.l2 p{flex:1;min-width:0;font:400 15px/20px Inter;color:var(--sec);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;letter-spacing:-.01em}
+.cnt{min-width:22px;height:22px;border-radius:11px;background:var(--acc);color:var(--onacc);font:600 14px/22px Inter;text-align:center;padding:0 6px;flex:none}
+.due{font:600 13px/20px Inter;color:var(--warn);background:var(--warnSoft);border-radius:6px;padding:0 7px;flex:none}
+.t-tr{background:var(--accSoft)}.t-wa{background:#E2F6E9;color:#14A04A}.t-tg{background:#E3F1FB;color:#1E8FD4}.t-mail{background:#E5EEFC;color:#2F6FE0}.t-im{background:#E4F7E7;color:#25B24A}.t-doc{background:#FCEDE3;color:#D9692A}.t-add{background:var(--fill);color:var(--acc)}
+body.dark .t-wa{background:#0F2A19;color:#3DDC6E}body.dark .t-tg{background:#0D2433;color:#4CB4F5}body.dark .t-mail{background:#121E36;color:#6C9DFF}body.dark .t-im{background:#0F2B15;color:#4CE06E}body.dark .t-doc{background:#33200F;color:#FF9D5C}
+.add b{color:var(--acc)}
+.tab{flex:none;display:flex;justify-content:space-around;padding:8px 24px 0;background:var(--bar);backdrop-filter:blur(20px);border-top:.5px solid var(--sep)}
+.tab span{display:flex;flex-direction:column;align-items:center;gap:3px;font:500 10px Inter;color:var(--sec);width:80px}
+.tab span.on{color:var(--acc)}
+.tab .i{width:27px;height:27px}
+/* about */
+.nav{flex:none;display:flex;align-items:center;height:44px;padding:0 8px;color:var(--acc);font:400 17px Inter}
+.nav .bk{display:flex;align-items:center;gap:0}
+.seg{flex:none;margin:0 20px 22px;height:34px;border-radius:9px;background:var(--fill);display:flex;padding:2px}
+.seg span{flex:1;display:flex;align-items:center;justify-content:center;border-radius:7px;font:500 14px Inter;color:var(--tx)}
+.seg span.on{background:var(--card);box-shadow:0 3px 8px rgba(0,0,0,.12),0 0 0 .5px rgba(0,0,0,.04);font-weight:600}
+body.dark .seg span.on{background:#636366}
+.f{display:flex;gap:12px;align-items:center;padding:13px 16px;min-height:64px}
+.f+.f{border-top:.5px solid var(--sep);margin-left:16px;padding-left:0}
+.f>div{flex:1;min-width:0}
+.f p{font:400 17px/22px Inter;letter-spacing:-.015em}
+.f span{display:flex;align-items:center;gap:5px;font:400 13px/18px Inter;color:var(--sec);margin-top:3px}
+.f span .i{width:14px;height:14px}
+.f .ch{color:#C4C4C7}
+.foot{font:400 13px/18px Inter;color:var(--sec);margin:-18px 16px 24px}
+.foot b{color:var(--acc);font-weight:400}
+.hero{display:flex;gap:14px;align-items:center;background:var(--card);border-radius:14px;padding:14px 16px;margin-bottom:26px}
+.hero img{width:40px;height:46px}
+.hero b{display:block;font:600 17px/22px Inter;letter-spacing:-.015em}.hero span{display:block;font:400 15px/20px Inter;color:var(--sec)}
+</style></head>
+<body data-def="light">
+<script src="icons.js"></script>
+
+<section class="scr" id="s-home">
+ <div class="top"><svg class="i"><use href="#compose"/></svg><span class="av">А</span></div>
+ <div class="lt">Каналы</div>
+ <div class="sr"><svg class="i"><use href="#search"/></svg>Поиск</div>
+ <div class="body">
+  <div class="grp">
+   <div class="row"><span class="ti t-tr"><img data-mark alt=""></span><div class="tx"><div class="l1"><b>Переводчик</b><time>12:40</time></div><div class="l2"><p>«С едой или без?» — ¿Con o sin comida?</p></div></div></div>
+   <div class="row"><span class="ti t-wa"><svg class="i"><use href="#wa"/></svg></span><div class="tx"><div class="l1"><b>WhatsApp</b><time class="n">11:05</time></div><div class="l2"><p>Хавьер: зайду в понедельник в 10</p><span class="cnt">2</span></div></div></div>
+   <div class="row"><span class="ti t-tg"><svg class="i"><use href="#tg"/></svg></span><div class="tx"><div class="l1"><b>Telegram</b><time class="n">10:48</time></div><div class="l2"><p>Мама: Как прошло в мэрии?</p><span class="cnt">1</span></div></div></div>
+   <div class="row"><span class="ti t-mail"><svg class="i"><use href="#mail"/></svg></span><div class="tx"><div class="l1"><b>Почта</b><time class="n">09:12</time></div><div class="l2"><p>Iberdrola: 64,20 € спишут 5 декабря</p><span class="cnt">3</span></div></div></div>
+   <div class="row"><span class="ti t-im"><svg class="i"><use href="#im"/></svg></span><div class="tx"><div class="l1"><b>iMessage</b><time>Вчера</time></div><div class="l2"><p>Ты: Спасибо, до завтра!</p></div></div></div>
+   <div class="row"><span class="ti t-doc"><svg class="i"><use href="#doc"/></svg></span><div class="tx"><div class="l1"><b>Документы и фото</b><time>Вчера</time></div><div class="l2"><p>Продлить padrón</p><span class="due">до 12 дек.</span></div></div></div>
+  </div>
+  <div class="grp">
+   <div class="row add"><span class="ti t-add"><svg class="i"><use href="#plus"/></svg></span><div class="tx"><div class="l1"><b>Подключить канал</b></div></div></div>
+  </div>
+ </div>
+ <div class="tab"><span class="on"><svg class="i"><use href="#chats"/></svg>Каналы</span><span><svg class="i"><use href="#tasks"/></svg>Дела</span><span><svg class="i"><use href="#user"/></svg>Обо мне</span></div>
+ <div class="hm" style="background:var(--bar)"><i></i></div>
+</section>
+
+<section class="scr" id="s-about">
+ <div class="nav"><span class="bk"><svg class="i" style="width:30px;height:30px"><use href="#back"/></svg>Обо мне</span></div>
+ <div class="lt" style="font-size:30px;line-height:36px;padding-top:4px">Что Parrlo знает</div>
+ <div class="seg"><span class="on">Ты</span><span>Люди</span><span>Дела</span><span>Стиль</span></div>
+ <div class="body">
+  <div class="hero"><img data-mark alt=""><div><b>14 фактов из 5 каналов</b><span>Нажми на факт — покажу источник</span></div></div>
+  <div class="sec">Основное</div>
+  <div class="grp">
+   <div class="f"><div><p>Анна, о себе пишешь в женском роде</p><span><svg class="i"><use href="#wa"/></svg>WhatsApp · 120 сообщений</span></div><svg class="i ch"><use href="#chev"/></svg></div>
+   <div class="f"><div><p>Живёшь в Валенсии, район Russafa</p><span><svg class="i"><use href="#mail"/></svg>Почта и ещё 2 источника</span></div><svg class="i ch"><use href="#chev"/></svg></div>
+   <div class="f"><div><p>Испанский — A2, английский — свободно</p><span><svg class="i"><use href="#tr"/></svg>Переводчик · 38 разговоров</span></div><svg class="i ch"><use href="#chev"/></svg></div>
+   <div class="f"><div><p>Дизайнер, работаешь удалённо</p><span><svg class="i"><use href="#tg"/></svg>Telegram · 6 сообщений</span></div><svg class="i ch"><use href="#chev"/></svg></div>
+  </div>
+  <div class="foot">Пароли, карты, NIE и здоровье не запоминаю. <b>Подробнее</b></div>
+  <div class="sec">Как к тебе обращаться</div>
+  <div class="grp">
+   <div class="f"><div><p>По-испански — на «tú», по имени Anna</p><span><svg class="i"><use href="#mail"/></svg>Почта · 14 писем</span></div><svg class="i ch"><use href="#chev"/></svg></div>
+  </div>
+ </div>
+ <div class="hm"><i></i></div>
+</section>
+<script src="common.js"></script>
+</body></html>

@@ -1,0 +1,390 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="color-scheme" content="dark">
+<title>Parrlo · экран</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="back" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol>
+ <symbol id="search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></symbol>
+ <symbol id="plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+ <symbol id="more" viewBox="0 0 24 24"><path d="M5 12h.01M12 12h.01M19 12h.01" stroke-width="3.2"/></symbol>
+ <symbol id="mic" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21"/></symbol>
+ <symbol id="up" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></symbol>
+ <symbol id="check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7"/></symbol>
+ <symbol id="close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+ <symbol id="tr" viewBox="0 0 24 24"><path d="M3 5h9M7.5 3v2M10 5c-.5 4-3 7-6.5 8.5M5.5 9c1.2 2 3 3.5 5.5 4.5M13 21l4-9 4 9M14.4 18h5.2"/></symbol>
+ <symbol id="info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.8h.01"/></symbol>
+ <symbol id="kbd" viewBox="0 0 24 24"><rect x="2.5" y="6" width="19" height="12" rx="2.5"/><path d="M6.5 10h.01M10 10h.01M14 10h.01M17.5 10h.01M8 14h8"/></symbol>
+ <symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+ <symbol id="cal" viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="16" rx="2.5"/><path d="M4 10h16M9 3v4M15 3v4"/></symbol>
+ <symbol id="trash" viewBox="0 0 24 24"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"/></symbol>
+ <symbol id="down" viewBox="0 0 24 24"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></symbol>
+ <symbol id="doc" viewBox="0 0 24 24"><path d="M6 3h8l5 5v13H6z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></symbol>
+ <symbol id="cam" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2.5"/><path d="M9 7l1.5-3h3L15 7"/><circle cx="12" cy="13.5" r="3.5"/></symbol>
+ <symbol id="user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></symbol>
+ <symbol id="people" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2 20c.7-3.5 3.3-5.5 7-5.5s6.3 2 7 5.5M16 4.5a3.5 3.5 0 0 1 0 7M18 14.8c2 .7 3.4 2.5 4 5.2"/></symbol>
+ <symbol id="day" viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="16" rx="2.5"/><path d="M4 10h16M9 3v4M15 3v4"/><rect x="10" y="13" width="4" height="4" rx="1"/></symbol>
+ <symbol id="range" viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="16" rx="2.5"/><path d="M4 10h16M9 3v4M15 3v4M8 15h8"/></symbol>
+ <symbol id="word" viewBox="0 0 24 24"><path d="M4 7V5h16v2M12 5v14M9 19h6"/></symbol>
+ <symbol id="pen" viewBox="0 0 24 24"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13 7l4 4"/></symbol>
+ <symbol id="lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2.5"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></symbol>
+ <symbol id="shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></symbol>
+ <symbol id="chev" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></symbol>
+ <symbol id="chevd" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol>
+ <symbol id="mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3.5 7l8.5 6 8.5-6"/></symbol>
+ <symbol id="wa" viewBox="0 0 24 24"><path d="M4 20l1.3-4.1A8 8 0 1 1 8.2 18.8z"/><path d="M9 9c0 3.2 2.8 6 6 6"/></symbol>
+ <symbol id="tg" viewBox="0 0 24 24"><path d="M21 4L3 11l6.5 2L12 20l3.5-4.5L19 18z"/><path d="M9.5 13L21 4"/></symbol>
+ <symbol id="im" viewBox="0 0 24 24"><path d="M12 4c5 0 9 3.1 9 7s-4 7-9 7c-1 0-2-.1-2.9-.4L5 19.5l1-3.4C4.2 14.8 3 13 3 11c0-3.9 4-7 9-7z"/></symbol>
+ <symbol id="bell" viewBox="0 0 24 24"><path d="M6 16v-5a6 6 0 0 1 12 0v5l2 2H4z"/><path d="M10 21h4"/></symbol>
+ <symbol id="share" viewBox="0 0 24 24"><path d="M12 15V4M8 8l4-4 4 4M5 12v7h14v-7"/></symbol>
+ <symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18"/></symbol>
+ <symbol id="import" viewBox="0 0 24 24"><path d="M12 3v11M8 10l4 4 4-4"/><path d="M4 15v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></symbol>
+ <symbol id="compose" viewBox="0 0 24 24"><path d="M12 20h8M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></symbol>
+ <symbol id="warn" viewBox="0 0 24 24"><path d="M12 3l9.5 17h-19z"/><path d="M12 10v4M12 17h.01"/></symbol>
+ <symbol id="apps" viewBox="0 0 24 24"><rect x="4" y="4" width="6.5" height="6.5" rx="2"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="2"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="2"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="2"/></symbol>
+</svg>
+
+<!-- ===================== 1 · ЛЕНТА КАНАЛОВ ===================== -->
+<section class="scr" id="s-home">
+ <div class="hd"><div class="wm">Pa<i>rr</i>lo</div>
+  <div class="acts"><span class="ib f"><svg class="i s"><use href="#compose"/></svg></span><span class="me">А</span></div></div>
+ <div class="srch"><svg class="i"><use href="#search"/></svg>Поиск по всем каналам</div>
+ <div class="list">
+  <div class="row"><span class="ch tr"><img src="mark.svg" alt=""></span><div class="tx">
+   <div class="t1"><b>Переводчик</b><span class="tag">RU ⇄ ES</span><time>12:40</time></div>
+   <div class="t2"><p><em>Аптека:</em> «С едой или без?» — ¿Con o sin comida?</p></div></div></div>
+  <div class="row"><span class="ch wa"><svg class="i"><use href="#wa"/></svg></span><div class="tx">
+   <div class="t1"><b>WhatsApp</b><time class="n">11:05</time></div>
+   <div class="t2"><p><em>Хавьер:</em> В понедельник в 10 зайду проверить котёл. Ответ готов</p><span class="cnt">2</span></div></div></div>
+  <div class="row"><span class="ch tg"><svg class="i"><use href="#tg"/></svg></span><div class="tx">
+   <div class="t1"><b>Telegram</b><time class="n">10:48</time></div>
+   <div class="t2"><p><em>Мама:</em> Как прошло в мэрии? Позвони, как сможешь</p><span class="cnt">1</span></div></div></div>
+  <div class="row"><span class="ch mail"><svg class="i"><use href="#mail"/></svg></span><div class="tx">
+   <div class="t1"><b>Почта</b><time class="n">09:12</time></div>
+   <div class="t2"><p><em>Iberdrola:</em> счёт за ноябрь — 64,20 €, спишут 5 декабря</p><span class="cnt">3</span></div></div></div>
+  <div class="row"><span class="ch im"><svg class="i"><use href="#im"/></svg></span><div class="tx">
+   <div class="t1"><b>iMessage</b><time>Вчера</time></div>
+   <div class="t2"><p><em>Ты:</em> Спасибо, до завтра!</p></div></div></div>
+  <div class="row"><span class="ch doc"><svg class="i"><use href="#doc"/></svg></span><div class="tx">
+   <div class="t1"><b>Документы и фото</b><time>Вчера</time></div>
+   <div class="t2"><p><em>Письмо из ayuntamiento:</em> продлить padrón</p><span class="tag w">до 12 дек.</span></div></div></div>
+  <div class="row add"><span class="ch add"><svg class="i"><use href="#plus"/></svg></span><div class="tx">
+   <div class="t1"><b>Подключить канал</b></div>
+   <div class="t2"><p>Почта, мессенджеры, календарь</p></div></div></div>
+ </div>
+ <div class="home"><i></i></div>
+</section>
+
+<!-- ===================== 2 · WHATSAPP ===================== -->
+<section class="scr" id="s-wa">
+ <div class="nav ln"><span class="ib bk"><svg class="i l"><use href="#back"/></svg></span>
+  <div class="who"><span class="ch sm wa"><svg class="i"><use href="#wa"/></svg></span><div><b>WhatsApp</b><span>Хавьер, Лена и ещё 4</span></div></div>
+  <span class="ib"><svg class="i"><use href="#info"/></svg></span></div>
+ <div class="msgs">
+  <div class="imp"><span class="ico"><svg class="i"><use href="#import"/></svg></span><div><b>Экспорт чата «Хавьер»</b><span>1 240 сообщений · разобрал 2 ноября</span></div></div>
+  <span class="day">Сегодня</span>
+  <span class="sys"><svg class="i"><use href="#share"/></svg>Ты поделился сообщением из WhatsApp</span>
+  <div class="inwrap"><span class="src"><svg class="i"><use href="#user"/></svg>Хавьер · арендодатель · 11:05</span>
+   <div class="bub in">Привет, Анна! В понедельник в 10 зайду проверить котёл. Тебе удобно? Если нет, скажи другой день.
+    <div class="og"><svg class="i"><use href="#tr"/></svg>Оригинал · ES<svg class="i"><use href="#chevd"/></svg></div></div></div>
+  <div class="pa"><span class="ch sm bot"><img src="mark.svg" alt=""></span><div class="card">
+   <p>Плановая проверка котла. Нужно подтвердить время или предложить другое.</p>
+   <div class="k">Варианты ответа</div>
+   <div class="vars">
+    <div class="var on"><span class="rd"><svg class="i xs"><use href="#check"/></svg></span><b>Подтвердить</b><p>¡Perfecto! El lunes a las 10 estaré en casa. ¡Gracias!</p><small>Отлично! В понедельник в 10 буду дома. Спасибо!</small></div>
+    <div class="var"><span class="rd"></span><b>Другой день</b><p>El lunes no puedo. ¿Te va bien el martes por la tarde?</p><small>В понедельник не могу. Удобно во вторник после обеда?</small></div>
+    <div class="var"><span class="rd"></span><b>Уточнить</b><p>Vale. ¿Cuánto tiempo tardará más o menos?</p><small>Хорошо. Сколько примерно это займёт?</small></div>
+   </div></div></div>
+ </div>
+ <div class="dock">
+  <div class="btn"><svg class="i"><use href="#kbd"/></svg>Отправить через клавиатуру</div>
+  <div class="cmp"><div class="f">Уточни ответ или попроси другой</div><span class="go"><svg class="i"><use href="#mic"/></svg></span></div>
+ </div>
+ <div class="home"><i></i></div>
+</section>
+
+<!-- ===================== 2b · ХОСТ-МЕССЕНДЖЕР + КЛАВИАТУРА ===================== -->
+<section class="scr host" id="s-wa-kb">
+ <div class="nav"><span class="ib bk"><svg class="i l"><use href="#back"/></svg></span>
+  <div class="who"><span class="ch sm pp">Х</span><div><b>Хавьер</b><span>WhatsApp</span></div></div>
+  <span class="ib"><svg class="i"><use href="#more"/></svg></span></div>
+ <div class="msgs">
+  <span class="day">Сегодня</span>
+  <div class="bub in">Hola Anna, el lunes a las 10 paso a revisar la caldera. ¿Te viene bien? Si no, dime otro día.<span class="tm">11:05</span></div>
+ </div>
+ <div class="hostin"><span class="ib" style="width:36px;color:var(--sec)"><svg class="i"><use href="#plus"/></svg></span><div class="f"><i class="car"></i></div></div>
+ <div class="kb">
+  <div class="tb"><span class="pl"><img src="mark.svg" alt=""></span><span style="flex:1"></span>
+   <span class="ib" style="color:var(--sec)"><svg class="i"><use href="#tr"/></svg></span><span class="ib" style="color:var(--sec)"><svg class="i"><use href="#mic"/></svg></span></div>
+  <div class="ready"><div><b><svg class="i xs"><use href="#check"/></svg>Ответ Хавьеру из Parrlo</b><p>¡Perfecto! El lunes a las 10 estaré en casa. ¡Gracias!</p></div>
+   <span class="ins" style="position:relative">Вставить<i class="tap" style="left:50%;top:50%"></i></span></div>
+  <div class="rows">
+   <div class="r"><span class="key">й</span><span class="key">ц</span><span class="key">у</span><span class="key">к</span><span class="key">е</span><span class="key">н</span><span class="key">г</span><span class="key">ш</span><span class="key">щ</span><span class="key">з</span><span class="key">х</span></div>
+   <div class="r"><span class="key">ф</span><span class="key">ы</span><span class="key">в</span><span class="key">а</span><span class="key">п</span><span class="key">р</span><span class="key">о</span><span class="key">л</span><span class="key">д</span><span class="key">ж</span><span class="key">э</span></div>
+   <div class="r"><span class="key f w">⇧</span><span class="key">я</span><span class="key">ч</span><span class="key">с</span><span class="key">м</span><span class="key">и</span><span class="key">т</span><span class="key">ь</span><span class="key">б</span><span class="key">ю</span><span class="key f w">⌫</span></div>
+   <div class="r"><span class="key f w">123</span><span class="key f"><svg class="i"><use href="#globe"/></svg></span><span class="key sp">Пробел</span><span class="key rt">Ввод</span></div>
+  </div>
+  <div class="home"><i></i></div>
+ </div>
+</section>
+
+<!-- ===================== 3 · ДОКУМЕНТЫ И ФОТО ===================== -->
+<section class="scr" id="s-docs">
+ <div class="nav ln"><span class="ib bk"><svg class="i l"><use href="#back"/></svg></span>
+  <div class="who"><span class="ch sm doc"><svg class="i"><use href="#doc"/></svg></span><div><b>Документы и фото</b><span>Письма, бланки, скриншоты</span></div></div>
+  <span class="ib"><svg class="i"><use href="#more"/></svg></span></div>
+ <div class="msgs">
+  <span class="day">Вчера</span>
+  <div class="photo"><div class="paper">
+    <div class="hdr"><i class="crest"></i><span class="org">AJUNTAMENT<br>DE VALÈNCIA</span></div>
+    <h5>NOTIFICACIÓN · PADRÓN</h5>
+    <div class="ln" style="width:92%"></div><div class="ln" style="width:80%"></div>
+    <span class="nie"><svg class="i xs" style="width:9px;height:9px"><use href="#lock"/></svg>NIE скрыт</span>
+    <div class="ln" style="width:88%"></div><div class="ln" style="width:70%"></div><div class="ln" style="width:84%"></div>
+   </div><div class="cap"><span>Фото · 18:22</span><span>✓✓</span></div></div>
+  <div class="pa"><span class="ch sm bot"><img src="mark.svg" alt=""></span><div class="card">
+   <div class="k">Что это</div>
+   <p>Мэрия Валенсии просит продлить padrón — регистрацию по адресу. Для тебя это раз в 2 года.</p>
+   <div class="k">Срок</div>
+   <div class="due"><span class="d">12<small>дек</small></span><div><b>Осталось 14 дней</b><span>После срока регистрацию могут снять</span></div></div>
+   <div class="k">Что делать</div>
+   <ol class="steps"><li>Запишись на cita previa — помогу выбрать время</li><li>Возьми паспорт и NIE</li><li>Приходи в отделение OMAC в день записи</li></ol>
+   <div class="chips" style="margin-top:12px"><span class="chp on"><svg class="i"><use href="#cal"/></svg>Записаться</span><span class="chp"><svg class="i"><use href="#bell"/></svg>Напомнить 5 дек.</span><span class="chp"><svg class="i"><use href="#tr"/></svg>Весь перевод</span></div>
+   <div class="note" style="margin-top:10px"><svg class="i"><use href="#lock"/></svg>Номер NIE на фото скрыл и не храню</div>
+  </div></div>
+ </div>
+ <div class="dock">
+  <div class="cmp" style="margin-top:0"><span class="go"><svg class="i"><use href="#cam"/></svg></span><div class="f">Спроси про письмо</div><span class="go"><svg class="i"><use href="#mic"/></svg></span></div>
+ </div>
+ <div class="home"><i></i></div>
+</section>
+
+<!-- ===================== 4 · ЧТО PARRLO ОБО МНЕ ЗНАЕТ ===================== -->
+<section class="scr" id="s-about">
+ <div class="nav"><span class="ib bk"><svg class="i l"><use href="#back"/></svg></span><span class="tt"></span><span class="ib"><svg class="i"><use href="#search"/></svg></span></div>
+ <div class="lt">Что Parrlo обо мне знает<small>Из 5 каналов · обновлено сегодня</small></div>
+ <div class="seg"><span class="on">Ты</span><span>Люди</span><span>Дела</span><span>Стиль</span></div>
+ <div class="scroll">
+  <div class="grp">Основное</div>
+  <div class="facts">
+   <div class="fact"><div class="ft"><p>Тебя зовут Анна, о себе пишешь в женском роде</p><div class="from"><span class="ch xs wa"><svg class="i"><use href="#wa"/></svg></span>WhatsApp · 120 сообщений</div></div><span class="mo"><svg class="i"><use href="#more"/></svg></span></div>
+   <div class="fact target"><div class="ft"><p>Живёшь в Валенсии, район Russafa</p><div class="from"><span class="ch xs mail"><svg class="i"><use href="#mail"/></svg></span>Почта и ещё 2 источника</div></div><span class="mo"><svg class="i"><use href="#more"/></svg></span></div>
+   <div class="fact"><div class="ft"><p>Испанский — A2, английский — свободно</p><div class="from"><span class="ch xs tr"><img src="mark.svg" alt=""></span>Переводчик · 38 разговоров</div></div><span class="mo"><svg class="i"><use href="#more"/></svg></span></div>
+   <div class="fact"><div class="ft"><p>Работаешь дизайнером, удалённо</p><div class="from"><span class="ch xs tg"><svg class="i"><use href="#tg"/></svg></span>Telegram · 6 сообщений</div></div><span class="mo"><svg class="i"><use href="#more"/></svg></span></div>
+  </div>
+  <div class="grp">Как к тебе обращаться</div>
+  <div class="facts">
+   <div class="fact"><div class="ft"><p>По-испански — на «tú», по имени Anna</p><div class="from"><span class="ch xs mail"><svg class="i"><use href="#mail"/></svg></span>Почта · 14 писем</div></div><span class="mo"><svg class="i"><use href="#more"/></svg></span></div>
+  </div>
+  <div class="never"><svg class="i"><use href="#shield"/></svg><div>Не запоминаю пароли, карты, NIE и темы здоровья. <b>Подробнее</b></div></div>
+ </div>
+ <div class="home"><i></i></div>
+
+ <div class="ovl" data-ov="fact"><div class="dim"></div>
+  <div class="sheet"><i class="grab"></i>
+   <div class="shh"><div><h4>Откуда я это знаю</h4><p>Факт собран из 3 источников</p></div><span class="x"><svg class="i"><use href="#close"/></svg></span></div>
+   <div class="qt">Живёшь в Валенсии, район Russafa</div>
+   <div class="srcs">
+    <div><span class="ch xs mail" style="margin-top:2px"><svg class="i"><use href="#mail"/></svg></span><div><b>Счёт Iberdrola · 14 нояб.</b><span>Адрес: c/ Sueca, <mark>Russafa</mark></span></div><svg class="i s chev"><use href="#chev"/></svg></div>
+    <div><span class="ch xs wa" style="margin-top:2px"><svg class="i"><use href="#wa"/></svg></span><div><b>Хавьер · 2 нояб.</b><span>«…el piso de <mark>Russafa</mark>…»</span></div><svg class="i s chev"><use href="#chev"/></svg></div>
+    <div><span class="ch xs doc" style="margin-top:2px"><svg class="i"><use href="#doc"/></svg></span><div><b>Письмо из мэрии · вчера</b><span>Адрес получателя</span></div><svg class="i s chev"><use href="#chev"/></svg></div>
+   </div>
+   <div class="btns"><span class="btn sec"><svg class="i"><use href="#pen"/></svg>Исправить</span><span class="btn sec red"><svg class="i"><use href="#trash"/></svg>Забыть</span></div>
+   <p class="hint">Забуду факт — пересоберу портрет. Сами сообщения останутся в «Моих данных».</p>
+   <div class="home"><i></i></div>
+  </div></div>
+</section>
+
+<!-- ===================== 5 · МОИ ДАННЫЕ ===================== -->
+<section class="scr" id="s-data">
+ <div class="nav"><span class="ib bk"><svg class="i l"><use href="#back"/></svg></span><span class="tt"></span><span class="ib"><svg class="i"><use href="#more"/></svg></span></div>
+ <div class="lt">Мои данные<small>Всё, что Parrlo хранит. Видишь только ты.</small></div>
+ <div class="srch" style="margin-top:0"><svg class="i"><use href="#search"/></svg>Поиск по всем данным</div>
+ <div class="fchips"><span class="chp on">Все</span><span class="chp">Каналы<svg class="i" style="color:var(--sec)"><use href="#chevd"/></svg></span><span class="chp">Люди<svg class="i" style="color:var(--sec)"><use href="#chevd"/></svg></span><span class="chp">Даты<svg class="i" style="color:var(--sec)"><use href="#chevd"/></svg></span></div>
+ <div class="scroll" style="padding-top:4px">
+  <div class="stat"><div><b>12 480</b><span>записей</span></div><div><b>5</b><span>каналов</span></div><div><b>12 мес.</b><span>потом удаляю</span></div></div>
+  <div class="dh">Сегодня</div>
+  <div class="raw">
+   <div class="ri"><span class="ch sm wa"><svg class="i"><use href="#wa"/></svg></span><div class="rt"><div class="r1"><b>Хавьер</b><time>11:05</time></div><p>Hola Anna, el lunes a las 10 paso a revisar…</p></div></div>
+   <div class="ri"><span class="ch sm mail"><svg class="i"><use href="#mail"/></svg></span><div class="rt"><div class="r1"><b>Iberdrola</b><time>09:12</time></div><p>Factura de noviembre: 64,20 €</p></div></div>
+   <div class="ri"><span class="ch sm tg"><svg class="i"><use href="#tg"/></svg></span><div class="rt"><div class="r1"><b>Мама</b><time>08:40</time></div><p>Как прошло в мэрии?</p></div></div>
+  </div>
+  <div class="dh">Вчера</div>
+  <div class="raw">
+   <div class="ri"><span class="ch sm doc"><svg class="i"><use href="#doc"/></svg></span><div class="rt"><div class="r1"><b>Фото письма</b><time>18:22</time></div><p>Ajuntament de València · Notificación</p></div></div>
+   <div class="ri"><span class="ch sm mail"><svg class="i"><use href="#mail"/></svg></span><div class="rt"><div class="r1"><b>BBVA</b><time>14:03</time></div><p>Pago con tarjeta <span class="lk"><svg class="i"><use href="#lock"/></svg>•••• 1234</span> · 23,40 €</p></div></div>
+   <div class="ri"><span class="ch sm tr"><img src="mark.svg" alt=""></span><div class="rt"><div class="r1"><b>Разговор в аптеке</b><time>12:40</time></div><p>¿Lo tomo con comida?</p></div></div>
+  </div>
+ </div>
+ <div class="dock"><div class="btns"><span class="btn sec"><svg class="i"><use href="#down"/></svg>Экспорт</span><span class="btn sec red"><svg class="i"><use href="#trash"/></svg>Удалить…</span></div></div>
+ <div class="home"><i></i></div>
+
+ <div class="ovl" data-ov="export"><div class="dim"></div>
+  <div class="sheet"><i class="grab"></i>
+   <div class="shh"><div><h4>Скачать мои данные</h4><p>Архив со всем, что я храню</p></div><span class="x"><svg class="i"><use href="#close"/></svg></span></div>
+   <div class="set" style="background:var(--sf2)">
+    <div class="st"><div><b>JSON</b><span>Для программ и переноса</span></div><span class="tgl on"></span></div>
+    <div class="st"><div><b>Читаемый вид</b><span>Страницы — открой в браузере</span></div><span class="tgl on"></span></div>
+    <div class="st"><div><b>Период</b></div><span class="val">Всё время<svg class="i s"><use href="#chev"/></svg></span></div>
+    <div class="st"><div><b>Каналы</b></div><span class="val">Все 5<svg class="i s"><use href="#chev"/></svg></span></div>
+   </div>
+   <div class="note" style="margin-bottom:14px"><svg class="i"><use href="#clock"/></svg>Соберу за пару минут и пришлю уведомление. Ссылка работает 7 дней.</div>
+   <div class="btn">Собрать архив</div>
+   <div class="home"><i></i></div>
+  </div></div>
+
+ <div class="ovl" data-ov="delete"><div class="dim"></div>
+  <div class="sheet"><i class="grab"></i>
+   <div class="shh"><div><h4>Что удалить</h4><p>Удаляю навсегда — и из портрета тоже</p></div><span class="x"><svg class="i"><use href="#close"/></svg></span></div>
+   <div class="opts">
+    <div class="opt"><span class="oi"><svg class="i"><use href="#range"/></svg></span><div><b>За период</b><span>Например, весь октябрь</span></div><svg class="i s chev"><use href="#chev"/></svg></div>
+    <div class="opt"><span class="oi"><svg class="i"><use href="#day"/></svg></span><div><b>За день</b><span>Один день целиком</span></div><svg class="i s chev"><use href="#chev"/></svg></div>
+    <div class="opt on"><span class="oi"><svg class="i"><use href="#word"/></svg></span><div><b>По слову</b><span>Сначала покажу, что нашёл</span></div><svg class="i s chev"><use href="#chev"/></svg></div>
+    <div class="opt"><span class="oi"><svg class="i"><use href="#user"/></svg></span><div><b>По человеку</b><span>Всё про Хавьера, маму…</span></div><svg class="i s chev"><use href="#chev"/></svg></div>
+    <div class="opt"><span class="oi"><svg class="i"><use href="#apps"/></svg></span><div><b>По каналу</b><span>Например, только WhatsApp</span></div><svg class="i s chev"><use href="#chev"/></svg></div>
+    <div class="opt danger"><span class="oi"><svg class="i"><use href="#trash"/></svg></span><div><b>Всё</b><span>Все каналы и портрет</span></div><svg class="i s chev"><use href="#chev"/></svg></div>
+   </div>
+   <p class="hint">Один факт — забудь его в «Что Parrlo обо мне знает»</p>
+   <div class="home"><i></i></div>
+  </div></div>
+</section>
+
+<!-- ===================== 5d · УДАЛЕНИЕ ПО СЛОВУ ===================== -->
+<section class="scr" id="s-word">
+ <div class="nav"><span class="ib bk"><svg class="i l"><use href="#back"/></svg></span><span class="tt">Удалить по слову</span><span class="ib"></span></div>
+ <div class="scroll" style="padding-top:8px">
+  <div class="fld">ипотека<i class="car"></i><span class="cl"><svg class="i xs"><use href="#close"/></svg></span></div>
+  <div class="note" style="margin:8px 4px 0"><svg class="i"><use href="#globe"/></svg>Ищу и на других языках: hipoteca, mortgage</div>
+  <div class="found"><span class="n">23</span><div><b>Найдено 23 записи</b><span>За всё время, во всех каналах</span>
+   <div class="bars"><span class="tag">WhatsApp · 9</span><span class="tag">Почта · 12</span><span class="tag">Документы · 2</span></div></div></div>
+  <div class="dh">Что удалю</div>
+  <div class="raw">
+   <div class="ri"><span class="ch sm wa"><svg class="i"><use href="#wa"/></svg></span><div class="rt"><div class="r1"><b>Лена</b><time>12 окт.</time></div><p>…смотрели квартиру, <mark>ипотека</mark> выходит 900…</p></div></div>
+   <div class="ri"><span class="ch sm mail"><svg class="i"><use href="#mail"/></svg></span><div class="rt"><div class="r1"><b>Banco Sabadell</b><time>3 окт.</time></div><p>Tu simulación de <mark>hipoteca</mark> está lista</p></div></div>
+   <div class="ri"><span class="ch sm doc"><svg class="i"><use href="#doc"/></svg></span><div class="rt"><div class="r1"><b>Фото документа</b><time>28 сент.</time></div><p>Oferta vinculante de <mark>hipoteca</mark></p></div></div>
+   <div class="more">Ещё <span class="nse">20</span><span class="ose">21</span><svg class="i s"><use href="#chev"/></svg></div>
+  </div>
+  <div class="affect"><svg class="i"><use href="#warn"/></svg><div>Портрет изменится: забуду факт <b>«Думаешь о покупке квартиры»</b></div></div>
+ </div>
+ <div class="dock"><div class="btn del"><svg class="i"><use href="#trash"/></svg>Удалить 23 записи</div><p class="hint">Отменить будет нельзя</p></div>
+ <div class="home"><i></i></div>
+</section>
+
+<!-- ===================== 5e · КВИТАНЦИЯ ===================== -->
+<section class="scr" id="s-receipt">
+ <div class="nav"><span class="ib"></span><span class="tt">Квитанция</span><span class="ib"><svg class="i"><use href="#share"/></svg></span></div>
+ <div class="scroll" style="padding-top:8px">
+  <div class="rc">
+   <div class="top"><span class="ok"><svg class="i"><use href="#check"/></svg></span><h3>Удалено 23 записи</h3><p>По слову «ипотека» · сегодня, 12:52</p></div>
+   <div class="rows">
+    <div><span class="ic"><svg class="i"><use href="#check"/></svg></span><div><b>Сообщения и письма</b><span>WhatsApp — 9, почта — 12, документы — 2</span></div></div>
+    <div><span class="ic"><svg class="i"><use href="#check"/></svg></span><div><b>Портрет пересобран</b><span>Убран факт «Думаешь о покупке квартиры»</span></div></div>
+    <div><span class="ic" style="background:var(--sf3);color:var(--sec)"><svg class="i"><use href="#clock"/></svg></span><div><b>Резервные копии</b><span>Сотрутся до 28 декабря, через 30 дней</span></div></div>
+    <div><span class="ic"><svg class="i"><use href="#check"/></svg></span><div><b>Журнал удалений</b><span>Записан только факт удаления, без текста</span></div></div>
+   </div>
+   <div class="id"><span>№ D-2811-7F3A</span><span>Сервер в ЕС</span></div>
+  </div>
+ </div>
+ <div class="dock"><div class="btns"><span class="btn sec"><svg class="i"><use href="#down"/></svg>Сохранить PDF</span><span class="btn">Готово</span></div></div>
+ <div class="home"><i></i></div>
+</section>
+
+<!-- ===================== 6a · ПОДКЛЮЧИТЬ КАНАЛ ===================== -->
+<section class="scr" id="s-connect">
+ <div class="nav"><span class="ib bk"><svg class="i l"><use href="#back"/></svg></span><span class="tt"></span><span class="ib"></span></div>
+ <div class="lt">Подключить канал<small>Ассистент один, каналов — сколько нужно</small></div>
+ <div class="scroll">
+  <div class="grp">Напрямую · вижу новое сам</div>
+  <div class="cat">
+   <div class="cr hl"><span class="ch sm mail"><svg class="i"><use href="#mail"/></svg></span><div><b>Почта</b><span>Gmail, Outlook, iCloud</span></div><svg class="i s chev"><use href="#chev"/></svg></div>
+   <div class="cr"><span class="ch sm tg"><svg class="i"><use href="#tg"/></svg></span><div><b>Telegram</b><span>Подключён</span></div><span class="tag g"><svg class="i xs"><use href="#check"/></svg>Есть</span></div>
+  </div>
+  <div class="grp">Через «Поделиться» и клавиатуру</div>
+  <div class="cat">
+   <div class="cr"><span class="ch sm wa"><svg class="i"><use href="#wa"/></svg></span><div><b>WhatsApp</b><span>Экспорт чата или одно сообщение</span></div><span class="tag g"><svg class="i xs"><use href="#check"/></svg>Есть</span></div>
+   <div class="cr"><span class="ch sm im"><svg class="i"><use href="#im"/></svg></span><div><b>iMessage и SMS</b><span>Поделись сообщением</span></div><span class="tag g"><svg class="i xs"><use href="#check"/></svg>Есть</span></div>
+   <div class="cr"><span class="ch sm" style="background:var(--sf3)"><svg class="i"><use href="#apps"/></svg></span><div><b>Signal, Viber, Instagram</b><span>Поделись — разберу и отвечу</span></div><svg class="i s chev"><use href="#chev"/></svg></div>
+  </div>
+  <div class="grp">На телефоне</div>
+  <div class="cat">
+   <div class="cr"><span class="ch sm" style="background:var(--sf3)"><svg class="i"><use href="#cal"/></svg></span><div><b>Календарь и контакты</b><span>Чтобы помнить сроки и имена</span></div><svg class="i s chev"><use href="#chev"/></svg></div>
+  </div>
+ </div>
+ <div class="home"><i></i></div>
+</section>
+
+<!-- ===================== 6b · ПОЧТА ===================== -->
+<section class="scr" id="s-mail">
+ <div class="nav"><span class="ib bk"><svg class="i l"><use href="#back"/></svg></span><span class="tt"></span><span class="ib"></span></div>
+ <div class="scroll" style="padding-top:0">
+  <div class="hero"><div class="big"><svg class="i"><use href="#mail"/></svg></div><h2>Подключи почту</h2><p>Разберу письма и подготовлю ответы. Отправляешь всегда ты.</p></div>
+  <div class="prov">
+   <div class="pv on"><span class="lg" style="background:#F2F5F7;color:#0E1116">G</span><div><b>Gmail</b></div><span class="rd"><svg class="i xs"><use href="#check"/></svg></span></div>
+   <div class="pv"><span class="lg" style="background:#0F6CBD">O</span><div><b>Outlook</b></div><span class="rd"></span></div>
+   <div class="pv"><span class="lg" style="background:#5B6472"><svg class="i s"><use href="#mail"/></svg></span><div><b>iCloud</b><span>Нужен пароль приложения — подскажу</span></div><span class="rd"></span></div>
+   <div class="pv"><span class="lg" style="background:var(--sf3)">@</span><div><b>Другая почта</b><span>IMAP</span></div><span class="rd"></span></div>
+  </div>
+  <div class="can">
+   <div><svg class="i"><use href="#check"/></svg>Читаю новые письма и разбираю их</div>
+   <div><svg class="i"><use href="#check"/></svg>Готовлю ответы — отправляешь ты</div>
+   <div class="no"><svg class="i"><use href="#close"/></svg>Не удаляю и не отправляю сам</div>
+   <div class="no"><svg class="i"><use href="#lock"/></svg>Пароли, коды и карты скрываю</div>
+  </div>
+ </div>
+ <div class="dock"><div class="btn">Продолжить с Gmail</div><p class="hint">Дальше — вход в Google</p></div>
+ <div class="home"><i></i></div>
+</section>
+
+<!-- ===================== 6c · ПОЧТА ПОДКЛЮЧЕНА ===================== -->
+<section class="scr" id="s-maildone">
+ <div class="nav"><span class="ib bk"><svg class="i l"><use href="#back"/></svg></span><span class="tt">Gmail</span><span class="ib"></span></div>
+ <div class="scroll" style="padding-top:8px">
+  <div class="acc"><span class="ch sm mail"><svg class="i"><use href="#mail"/></svg></span><div><b>anna.petrova@gmail.com</b><span>Загружаю письма: 412 из 1 380</span><div class="prog"><i></i></div></div></div>
+  <div class="set">
+   <div class="st wrap"><div><b>Взять прошлые письма</b><span>Чтобы понимать контекст</span></div><span class="sg3"><span>1 мес.</span><span class="on">3 мес.</span><span>1 год</span></span></div>
+   <div class="st"><div><b>Разбирать новые письма</b></div><span class="tgl on"></span></div>
+   <div class="st"><div><b>Брать факты в портрет</b><span>Имена, адреса, дела</span></div><span class="tgl on"></span></div>
+   <div class="st"><div><b>Напоминать о сроках</b></div><span class="tgl on"></span></div>
+   <div class="st"><div><b>Пропускать рассылки</b><span>Реклама и новости</span></div><span class="tgl on"></span></div>
+  </div>
+  <div class="note"><svg class="i"><use href="#shield"/></svg>Письма хранятся на серверах в ЕС. Отключить почту можно в любой момент.</div>
+ </div>
+ <div class="dock"><div class="btn">Готово</div></div>
+ <div class="home"><i></i></div>
+</section>
+
+<script>
+// состояние: ?s=<экран>&d=se|pm (iPhone SE 375×667 / 17 Pro Max 440×956)
+const STATES={
+ 'home':['home'],'wa':['wa'],'wa-kb':['wa-kb'],'docs':['docs'],
+ 'about':['about'],'about-fact':['about','fact'],
+ 'data':['data'],'data-export':['data','export'],'data-delete':['data','delete'],
+ 'data-word':['word'],'data-receipt':['receipt'],
+ 'connect':['connect'],'connect-mail':['mail'],'connect-done':['maildone']
+};
+const q=new URLSearchParams(location.search);
+const st=STATES[q.get('s')]||STATES.home;
+const dev=q.get('d')||(innerHeight<760?'se':'pm');
+document.body.classList.add(dev);
+const sbHTML=dev==='se'
+ ?'<div class="sb"><span>9:41</span><span class="r"><i class="sig"></i><i class="bat"><i></i></i></span></div>'
+ :'<div class="sb"><span>9:41</span><i class="isl"></i><span class="r"><i class="sig"></i><i class="bat"><i></i></i></span></div>';
+const scr=document.getElementById('s-'+st[0]);
+scr.classList.add('on');
+scr.insertAdjacentHTML('afterbegin',sbHTML);
+scr.querySelectorAll('.ovl').forEach(o=>o.style.display=o.dataset.ov===st[1]?'block':'none');
+if(st[1]==='fact')scr.querySelector('.fact.target').classList.add('sel');
+// неразрывный пробел после коротких слов — без висячих предлогов и союзов
+const SHORT=/(^|[\s«(—])(в|во|с|со|к|ко|о|об|и|а|у|я|на|по|до|из|за|не|ни|от|без|для|при|про|что|как|или|но|ты|его|её|это|все|всё|раз|в|—)\s/gi;
+const w=document.createTreeWalker(scr,NodeFilter.SHOW_TEXT);let n;
+while(n=w.nextNode()){let t=n.nodeValue,p;do{p=t;t=t.replace(SHORT,(m,a,b)=>a+b+' ')}while(t!==p);n.nodeValue=t.replace(/ —/g,' —').replace(/(\d) (?=[а-яa-z€%])/gi,'$1 ')}
+document.title='Parrlo · '+q.get('s');
+</script>
+</body>
+</html>

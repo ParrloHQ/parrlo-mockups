@@ -1,0 +1,13 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><title>Parrlo v3 · лист</title><link rel="stylesheet" href="tokens.css">
+<style>*{box-sizing:border-box;margin:0}body{background:var(--sheetbg,#E9E3D8);font:400 15px/1.4 var(--p-font-ui);color:#2A2119;padding:36px 36px 40px;display:inline-block}
+h1{font:600 34px/1.2 var(--p-font-voice)}p.s{color:#6F6253;margin:4px 0 22px;font-size:16px}
+.r{display:flex;gap:18px;margin-bottom:22px;align-items:flex-start}.lab{writing-mode:vertical-rl;transform:rotate(180deg);font:600 13px var(--p-font-ui);letter-spacing:.1em;text-transform:uppercase;color:#6F6253;align-self:center}
+figure{margin:0}img{display:block;border-radius:26px;box-shadow:0 0 0 6px #14110F,0 14px 30px rgba(40,25,10,.25)}figcaption{font:600 13px var(--p-font-ui);text-align:center;margin-top:12px;color:#4A3F35}</style></head><body>
+<h1 id="h"></h1><p class="s" id="s"></p><div id="g"></div>
+<script>if(new URLSearchParams(location.search).get('dir')==='png-v4')document.body.style.setProperty('--sheetbg','#DCEDEA');
+const S=[['home','Лента'],['translator','Переводчик'],['wa','WhatsApp'],['wa-kb','Клавиатура'],['docs','Документы'],['about','Портрет'],['about-fact','Источник факта'],['data','Мои данные'],['data-export','Экспорт'],['data-delete','Что удалить'],['data-word','По слову'],['data-receipt','Квитанция'],['connect','Каналы'],['connect-mail','Почта'],['connect-done','Почта подключена']];
+const q=new URLSearchParams(location.search),d=q.get('d'),p=+q.get('p'),dir=q.get('dir')||'png',v4=dir==='png-v4';const N=[['onboarding','Первый запуск'],['memory','Согласие на память'],['subscription','Подписка · без цен'],['settings','Настройки'],['empty','Пусто: новый пользователь'],['offline','Нет сети']];const ss=p===3?N:p===1?S.slice(0,8):S.slice(8);const w=d==='se'?300:300;
+document.getElementById('h').textContent=`Parrlo ${v4?'v4 «Собеседник · Бирюза»':'v3 «Собеседник»'} · ${d==='se'?'iPhone SE':'iPhone 17 Pro Max'} ${p===3?'· недостающие экраны':'· лист '+p+' из 2'}`;
+document.getElementById('s').textContent=(v4?'Бирюза со свечением фона · ':'')+'Экраны M3-B: светлая тема сверху, тёмная снизу · ru · 28.11.2026 · макет';
+document.getElementById('g').innerHTML=['light','dark'].map(t=>`<div class="r"><span class="lab">${t==='light'?'Светлая':'Тёмная'}</span>${ss.map(([s,n])=>`<figure><img style="width:${w}px" src="${dir}/${s}--${d}--${t}.png"><figcaption>${n}</figcaption></figure>`).join('')}</div>`).join('');
+</script></body></html>

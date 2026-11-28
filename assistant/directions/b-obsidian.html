@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Parrlo · направление Б «Обсидиан»</title>
+<link rel="stylesheet" href="common.css">
+<style>
+/* Б · «Обсидиан» — тёмный премиальный. Manrope, крупные цифры, карточка-сводка, круглые быстрые действия, монохромные иконки. */
+body{font-family:Manrope,Inter,sans-serif;--sw:1.9;
+ --bg:#07080A;--card:#121418;--card2:#1A1D22;--tx:#F5F7FA;--sec:#7D8590;--sep:rgba(255,255,255,.06);--edge:rgba(255,255,255,.07);
+ --acc:#4BF0B0;--onacc:#03130C;--grad:linear-gradient(140deg,#0E3B2C 0%,#0B1F2E 55%,#141A2B 100%);--warn:#FFC857;--ico:#1C2026}
+body.light{--bg:#F3F4F6;--card:#FFFFFF;--card2:#F3F4F6;--tx:#0B0C0E;--sec:#6B7280;--sep:rgba(0,0,0,.06);--edge:rgba(0,0,0,.04);
+ --acc:#00A36C;--onacc:#FFFFFF;--grad:linear-gradient(140deg,#13D493 0%,#0FA6A0 55%,#2563EB 120%);--warn:#B45309;--ico:#F1F2F4}
+.top{flex:none;display:flex;align-items:center;gap:10px;padding:6px 16px 0;height:52px}
+.top .av{width:40px;height:40px;border-radius:50%;background:linear-gradient(135deg,#B7A3FF,#6E56CF);color:#fff;font:800 16px/40px Manrope;text-align:center}
+.top .sr{flex:1;height:40px;border-radius:20px;background:var(--card);box-shadow:inset 0 0 0 1px var(--edge);display:flex;align-items:center;gap:8px;padding:0 14px;color:var(--sec);font:500 15px Manrope}
+.top .sr .i{width:18px;height:18px}
+.top .ib{width:40px;height:40px;border-radius:50%;background:var(--card);box-shadow:inset 0 0 0 1px var(--edge);display:flex;align-items:center;justify-content:center}
+.top .ib .i{width:20px;height:20px}
+.body{flex:1;min-height:0;overflow:hidden;padding:12px 16px 0}
+.sum{border-radius:28px;background:var(--grad);padding:22px 22px 20px;color:#fff;position:relative;overflow:hidden;margin-bottom:18px}
+.sum::after{content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;background:radial-gradient(closest-side,rgba(75,240,176,.28),transparent)}
+.sum .k{font:600 13px Manrope;opacity:.72;letter-spacing:.02em}
+.sum .n{font:800 46px/52px Manrope;letter-spacing:-.03em;margin-top:4px}
+.sum .n small{font:700 20px Manrope;opacity:.7;letter-spacing:-.01em;margin-left:6px}
+.sum .d{display:inline-flex;align-items:center;gap:6px;margin-top:10px;height:30px;border-radius:15px;background:rgba(255,255,255,.14);padding:0 12px;font:700 13px Manrope;backdrop-filter:blur(10px)}
+.sum .d i{width:7px;height:7px;border-radius:50%;background:#FFC857}
+.qa{display:flex;justify-content:space-between;padding:0 6px;margin-bottom:22px}
+.qa span{display:flex;flex-direction:column;align-items:center;gap:8px;font:600 12px Manrope;color:var(--tx);width:76px}
+.qa i{width:56px;height:56px;border-radius:50%;background:var(--card);box-shadow:inset 0 0 0 1px var(--edge);display:flex;align-items:center;justify-content:center;font-style:normal}
+.qa i.p{background:var(--acc);color:var(--onacc);box-shadow:none}
+.qa .i{width:24px;height:24px}
+.qa img{width:26px;height:30px}
+.hd{display:flex;justify-content:space-between;align-items:baseline;margin:0 4px 10px;font:800 20px Manrope;letter-spacing:-.02em}
+.hd span{font:600 14px Manrope;color:var(--acc);letter-spacing:0}
+.list{background:var(--card);border-radius:24px;box-shadow:inset 0 0 0 1px var(--edge);padding:6px 0}
+.row{display:flex;align-items:center;gap:14px;padding:10px 16px}
+.row .ci{width:44px;height:44px;border-radius:50%;background:var(--ico);display:flex;align-items:center;justify-content:center;flex:none;color:var(--tx);position:relative}
+.row .ci .i{width:22px;height:22px}
+.row .ci img{width:24px;height:28px}
+.row .ci .dt{position:absolute;right:-1px;bottom:-1px;width:14px;height:14px;border-radius:50%;border:2.5px solid var(--card)}
+.row .tx{flex:1;min-width:0}
+.l1{display:flex;align-items:baseline;gap:8px}
+.l1 b{font:700 16px/21px Manrope;letter-spacing:-.01em}
+.l1 time{margin-left:auto;font:600 13px Manrope;color:var(--sec)}
+.l2{display:flex;gap:10px;align-items:center;margin-top:2px}
+.l2 p{flex:1;min-width:0;font:500 14px/19px Manrope;color:var(--sec);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cnt{min-width:22px;height:22px;border-radius:11px;background:var(--acc);color:var(--onacc);font:800 12px/22px Manrope;text-align:center;padding:0 7px;flex:none}
+.due{font:800 12px/22px Manrope;color:var(--warn);flex:none}
+.tab{flex:none;margin:8px 16px 0;height:64px;border-radius:32px;background:var(--card);box-shadow:inset 0 0 0 1px var(--edge),0 10px 30px rgba(0,0,0,.25);display:flex;align-items:center;justify-content:space-around}
+.tab span{display:flex;flex-direction:column;align-items:center;gap:2px;font:700 10px Manrope;color:var(--sec)}
+.tab span.on{color:var(--tx)}
+.tab .i{width:24px;height:24px}
+/* about */
+.nav{flex:none;display:flex;align-items:center;justify-content:space-between;padding:4px 16px 0;height:52px}
+.nav .ib{width:40px;height:40px;border-radius:50%;background:var(--card);box-shadow:inset 0 0 0 1px var(--edge);display:flex;align-items:center;justify-content:center}
+.prof{display:flex;flex-direction:column;align-items:center;padding:6px 0 18px}
+.ring{width:112px;height:112px;border-radius:50%;background:conic-gradient(var(--acc) 0 72%,var(--card2) 72% 100%);display:flex;align-items:center;justify-content:center}
+.ring>div{width:100px;height:100px;border-radius:50%;background:var(--bg);display:flex;align-items:center;justify-content:center}
+.ring .av{width:88px;height:88px;border-radius:50%;background:linear-gradient(135deg,#B7A3FF,#6E56CF);color:#fff;font:800 36px/88px Manrope;text-align:center}
+.prof h1{font:800 28px/34px Manrope;letter-spacing:-.025em;margin-top:12px}
+.prof p{font:600 14px Manrope;color:var(--sec);margin-top:2px}
+.prof p b{color:var(--acc)}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:18px}
+.tile{border-radius:22px;background:var(--card);box-shadow:inset 0 0 0 1px var(--edge);padding:14px 16px}
+.tile.on{background:var(--acc);color:var(--onacc);box-shadow:none}
+.tile .i{width:22px;height:22px}
+.tile b{display:block;font:800 26px/30px Manrope;letter-spacing:-.02em;margin-top:10px}
+.tile span{font:700 13px Manrope;opacity:.7}
+.fct{display:flex;gap:12px;align-items:center;padding:12px 16px}
+.fct+.fct{border-top:1px solid var(--sep)}
+.fct>div{flex:1;min-width:0}
+.fct p{font:600 15px/20px Manrope}
+.fct span{display:block;font:600 12px Manrope;color:var(--sec);margin-top:2px}
+.fct .ch{color:var(--sec);width:18px;height:18px}
+</style></head>
+<body data-def="dark">
+<script src="icons.js"></script>
+
+<section class="scr" id="s-home">
+ <div class="top"><span class="av">А</span><div class="sr"><svg class="i"><use href="#search"/></svg>Поиск</div><span class="ib"><svg class="i"><use href="#bell"/></svg></span></div>
+ <div class="body">
+  <div class="sum"><div class="k">Сегодня ждут ответа</div><div class="n">6<small>сообщений</small></div><span class="d"><i></i>padrón — осталось 14 дней</span></div>
+  <div class="qa">
+   <span><i class="p"><svg class="i"><use href="#mic"/></svg></i>Сказать</span>
+   <span><i><svg class="i"><use href="#tr"/></svg></i>Перевести</span>
+   <span><i><svg class="i"><use href="#cam"/></svg></i>Документ</span>
+   <span><i><svg class="i"><use href="#plus"/></svg></i>Канал</span>
+  </div>
+  <div class="hd">Каналы<span>Все</span></div>
+  <div class="list">
+   <div class="row"><span class="ci"><img data-mark alt=""></span><div class="tx"><div class="l1"><b>Переводчик</b><time>12:40</time></div><div class="l2"><p>«С едой или без?» — ¿Con o sin comida?</p></div></div></div>
+   <div class="row"><span class="ci"><svg class="i"><use href="#wa"/></svg><i class="dt" style="background:#25D366"></i></span><div class="tx"><div class="l1"><b>WhatsApp</b><time>11:05</time></div><div class="l2"><p>Хавьер: зайду в понедельник в 10</p><span class="cnt">2</span></div></div></div>
+   <div class="row"><span class="ci"><svg class="i"><use href="#tg"/></svg><i class="dt" style="background:#2AABEE"></i></span><div class="tx"><div class="l1"><b>Telegram</b><time>10:48</time></div><div class="l2"><p>Мама: Как прошло в мэрии?</p><span class="cnt">1</span></div></div></div>
+   <div class="row"><span class="ci"><svg class="i"><use href="#mail"/></svg><i class="dt" style="background:#4C8DFF"></i></span><div class="tx"><div class="l1"><b>Почта</b><time>09:12</time></div><div class="l2"><p>Iberdrola: 64,20 € спишут 5 декабря</p><span class="cnt">3</span></div></div></div>
+   <div class="row"><span class="ci"><svg class="i"><use href="#doc"/></svg><i class="dt" style="background:#FF8A3D"></i></span><div class="tx"><div class="l1"><b>Документы и фото</b><time>Вчера</time></div><div class="l2"><p>Письмо из ayuntamiento</p><span class="due">12 дек.</span></div></div></div>
+  </div>
+ </div>
+ <div class="tab"><span class="on"><svg class="i"><use href="#chats"/></svg>Каналы</span><span><svg class="i"><use href="#tasks"/></svg>Дела</span><span><svg class="i"><use href="#user"/></svg>Обо мне</span><span><svg class="i"><use href="#lock"/></svg>Данные</span></div>
+ <div class="hm"><i></i></div>
+</section>
+
+<section class="scr" id="s-about">
+ <div class="nav"><span class="ib"><svg class="i"><use href="#back"/></svg></span><span class="ib"><svg class="i"><use href="#more"/></svg></span></div>
+ <div class="body" style="padding-top:0">
+  <div class="prof"><div class="ring"><div><span class="av">А</span></div></div><h1>Что Parrlo знает</h1><p>Портрет собран на <b>72%</b> · 5 каналов</p></div>
+  <div class="tiles">
+   <div class="tile on"><svg class="i"><use href="#user"/></svg><b>14</b><span>Ты</span></div>
+   <div class="tile"><svg class="i"><use href="#people"/></svg><b>9</b><span>Люди</span></div>
+   <div class="tile"><svg class="i"><use href="#brief"/></svg><b>5</b><span>Дела</span></div>
+   <div class="tile"><svg class="i"><use href="#pen"/></svg><b>7</b><span>Стиль</span></div>
+  </div>
+  <div class="hd">Ты<span>Все 14</span></div>
+  <div class="list">
+   <div class="fct"><div><p>Живёшь в Валенсии, Russafa</p><span>Почта · ещё 2 источника</span></div><svg class="i ch"><use href="#chev"/></svg></div>
+   <div class="fct"><div><p>Испанский — A2, английский свободно</p><span>Переводчик · 38 разговоров</span></div><svg class="i ch"><use href="#chev"/></svg></div>
+   <div class="fct"><div><p>Дизайнер, работаешь удалённо</p><span>Telegram · 6 сообщений</span></div><svg class="i ch"><use href="#chev"/></svg></div>
+  </div>
+ </div>
+ <div class="hm"><i></i></div>
+</section>
+<script src="common.js"></script>
+</body></html>

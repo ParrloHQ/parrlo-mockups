@@ -1,0 +1,39 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><title>Parrlo v3 · сравнение палитр</title><link rel="stylesheet" href="../tokens.css">
+<style>*{box-sizing:border-box;margin:0}body{background:#E8E8EC;color:#1E2228;font:400 15px/1.45 var(--p-font-ui);padding:40px;display:inline-block}
+h1{font:600 38px/1.15 var(--p-font-voice)}p.s{color:#555A66;margin:6px 0 24px;font-size:17px;max-width:1700px}
+.cols{display:flex;gap:24px;align-items:flex-start}
+.col{border-radius:30px;padding:18px}
+.ph{background:#fff;border-radius:20px;padding:14px 16px;margin-bottom:14px}
+.ph h2{font:600 22px/1.2 var(--p-font-voice)}.ph p{color:#555A66;font-size:13px;margin:2px 0 10px}
+.sw{display:flex;gap:5px}.sw i{flex:1;height:30px;border-radius:8px;box-shadow:inset 0 0 0 1px rgba(0,0,0,.08)}
+.row{display:flex;gap:12px;margin-bottom:14px}
+figure{margin:0}img{display:block;border-radius:22px;box-shadow:0 0 0 5px #14110F,0 10px 22px rgba(0,0,0,.22)}figcaption{text-align:center;font:600 12px var(--p-font-ui);margin-top:9px;color:#3a3f48}
+.lab{font:600 13px var(--p-font-ui);letter-spacing:.1em;text-transform:uppercase;color:#555A66;margin:6px 4px 8px}
+table.g{border-collapse:separate;border-spacing:18px 18px;margin:-18px}
+table.g th{font:600 18px var(--p-font-voice);text-align:left;padding:0 6px}
+table.g td.p{vertical-align:middle;width:220px}
+.cell{border-radius:26px;padding:14px;display:flex;gap:10px}
+</style></head><body><div id="root"></div>
+<script>
+// Добавить палитру: одна строка в P (файл palettes/<id>.css, цвета для шапки)
+const P=[
+ {id:'saffron',n:'Шафран · v3',st:'утверждён',bg:'#F1E7D6',sw:['#FAF5EC','#F3EADB','#2B6E47','#F2A93B','#2A2119','#1A1613']},
+ {id:'teal',n:'Бирюза',st:'проба',bg:'#D3EEEA',sw:['#F7FFFD','#E0F7F4','#A8DADC','#2A9D8F','#187C81','#0F4C5C']},
+ {id:'indigo',n:'Индиго',st:'проба',bg:'#DEE3FA',sw:['#F8FAFF','#E0E7FF','#A5B4FC','#6366F1','#4338CA','#1E1B4B']},
+];
+const q=new URLSearchParams(location.search),m=q.get('m')||'pal';
+const sw=p=>`<div class="sw">${p.sw.map(c=>`<i style="background:${c}"></i>`).join('')}</div>`;
+const img=(p,s,t,g,w)=>`<img style="width:${w}px" src="../png/pal-${p}-${s}-${t}${g?'-glow':''}.png">`;
+let H='';
+if(m==='pal'){
+ const S=[['home','Лента'],['translator','Переводчик'],['about','Что Parrlo знает']];
+ H=`<h1>«Собеседник» в трёх палитрах</h1><p class="s">Шрифты, формы и экраны одинаковые — меняется только файл palettes/&lt;имя&gt;.css. iPhone 17 Pro Max. Светлая тема сверху, тёмная снизу. Контраст текста ≥ 4,5:1 во всех парах (palettes/check.py).</p><div class="cols">`+
+ P.map(p=>`<div class="col" style="background:${p.bg}"><div class="ph"><h2>${p.n}</h2><p>${p.st} · ${p.sw.join(' · ')}</p>${sw(p)}</div>`+
+ ['light','dark'].map(t=>`<p class="lab">${t==='light'?'Светлая':'Тёмная'}</p><div class="row">${S.map(([s,l])=>`<figure>${img(p.id,s,t,0,190)}<figcaption>${l}</figcaption></figure>`).join('')}</div>`).join('')+`</div>`).join('')+`</div>`;
+}else{
+ const S=[['home','Лента'],['translator','Переводчик']];
+ H=`<h1>Свечение фона: без и со свечением</h1><p class="s">Два размытых пятна из цветов палитры за контентом (токены --p-glow-*). Карточки непрозрачные, текст на свечении проверен по пику: ≥ 4,5:1 во всех палитрах. При «Уменьшении прозрачности» в iOS фон ровный. iPhone 17 Pro Max.</p><table class="g"><tr><th></th><th>Без свечения</th><th>Со свечением</th></tr>`+
+ P.map(p=>`<tr><td class="p"><div class="ph"><h2>${p.n}</h2><p>${p.st}</p>${sw(p)}</div></td>`+[0,1].map(g=>`<td><div class="cell" style="background:${p.bg}">${['light','dark'].map(t=>S.map(([s,l])=>`<figure>${img(p.id,s,t,g,170)}<figcaption>${l} · ${t==='light'?'светлая':'тёмная'}</figcaption></figure>`).join('')).join('')}</div></td>`).join('')+`</tr>`).join('')+`</table>`;
+}
+document.getElementById('root').innerHTML=H;
+</script></body></html>

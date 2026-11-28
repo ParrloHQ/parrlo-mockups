@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Parrlo v3 «Собеседник» · экраны M3-B</title><meta name="robots" content="noindex,nofollow">
+<link rel="stylesheet" href="tokens.css">
+<style>*{box-sizing:border-box}body{margin:0;background:var(--p-bg);color:var(--p-text);font:400 16px/1.5 var(--p-font-ui);padding:32px 16px 80px}main{max-width:1240px;margin:0 auto}
+h1{font:600 40px/1.15 var(--p-font-voice);margin:0 0 8px}h2{font:600 24px/1.2 var(--p-font-voice);margin:48px 0 4px}p{color:var(--p-text2);max-width:780px}a{color:var(--p-leaf)}
+.grid{display:flex;flex-wrap:wrap;gap:28px 22px;margin-top:16px}figure{margin:0;width:330px}.pair{display:flex;gap:6px;align-items:flex-end}
+img{display:block;border-radius:14px;box-shadow:0 0 0 1px var(--p-line)}img.se{width:72px}img.pm{width:88px}
+figcaption{margin-top:10px;font-size:14px;color:var(--p-text2)}figcaption b{display:block;color:var(--p-text);font:600 16px/1.3 var(--p-font-voice)}</style></head>
+<body><main><h1>Parrlo v4 «Собеседник · Бирюза» — экраны M3-B</h1>
+<p>Все экраны M3-B и Переводчик как канал. Светлая и тёмная тема, iPhone SE и 17 Pro Max, ru. На каждой карточке: SE светлая · SE тёмная · Pro Max светлая · Pro Max тёмная. <a href="brandbook.html">Брендбук v4</a> · <a href="palettes/compare.html">Палитры</a> · <a href="icon/sheet.html">Иконка</a> · сравнительные листы — в <code>png/sheet-*.png</code>.</p>
+<div class="grid" id="g"></div></main>
+<script>
+const S=[['home','1 · Лента каналов'],['translator','1b · Переводчик как канал'],['wa','2a · WhatsApp: перевод, смысл, варианты'],['wa-kb','2b · Отправка через клавиатуру'],['docs','3 · Письмо из ayuntamiento'],['about','4a · Что Parrlo обо мне знает'],['about-fact','4b · Откуда я это знаю'],['data','5a · Мои данные'],['data-export','5b · Экспорт'],['data-delete','5c · Что удалить'],['data-word','5d · По слову: найдено 23'],['data-receipt','5e · Квитанция'],['connect','6a · Подключить канал'],['connect-mail','6b · Почта: провайдер и права'],['connect-done','6c · Почта подключена'],['onboarding','7a · Первый запуск'],['memory','7b · Согласие на память'],['subscription','7c · Подписка · без цен'],['settings','7d · Настройки'],['empty','7e · Пусто: новый пользователь'],['offline','7f · Нет сети']];
+document.getElementById('g').innerHTML=S.map(([s,t])=>`<figure><div class="pair">${['se--light','se--dark','pm--light','pm--dark'].map(v=>`<a href="app.html?s=${s}&d=${v.split('--')[0]}&t=${v.split('--')[1]}"><img class="${v.split('--')[0]}" src="png-v4/${s}--${v}.png" loading="lazy" alt="${t}"></a>`).join('')}</div><figcaption><b>${t}</b><code>${s}</code></figcaption></figure>`).join('');
+</script></body></html>

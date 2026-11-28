@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Parrlo · брендбук v3 «Собеседник»</title>
+<link rel="stylesheet" href="tokens.css">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--p-bg);color:var(--p-text);font:var(--p-t-body);-webkit-font-smoothing:antialiased}
+.dk{
+ --p-bg:#082A33;--p-card:#0E3A45;--p-card2:#134653;--p-line:#1E5866;--p-sep:#154452;
+ --p-text:#F7FFFD;--p-text2:#A8DADC;--p-text3:#6E9AA0;
+ --p-leaf:#A8DADC;--p-onLeaf:#082A33;--p-leafSoft:#0F4C5C;
+ --p-sun:#2A9D8F;--p-onSun:#082A33;--p-sunSoft:#0F4C5C;
+ --p-bubbleOwn:#187C81;--p-onBubbleOwn:#F7FFFD;--p-bubbleOther:#134653;--p-onBubbleOther:#F7FFFD;
+ --p-warn:#F2B04A;--p-warnSoft:#3A3520;
+ --p-error:#FF8A7A;--p-onError:#082A33;--p-errorSoft:#3B2A2A;
+ --p-info:#A8DADC;--p-infoSoft:#0F4C5C;
+ --p-scrim:rgba(3,16,20,.62);--p-shadow:0 8px 24px rgba(0,0,0,.3);--p-shadow-sheet:0 -12px 40px rgba(0,0,0,.5);
+ --p-kb:#0B2F38;--p-key:#1E5866;--p-key2:#134653;
+ --p-glow-a:#2A9D8F;--p-glow-a-op:.3;--p-glow-b:#187C81;--p-glow-b-op:.4;--p-glow-blur:90px;
+}
+.dk{background:var(--p-bg);color:var(--p-text)}
+main{max-width:1120px;margin:0 auto;padding:56px 24px 96px}
+.eb{font:var(--p-t-caption);letter-spacing:.1em;text-transform:uppercase;color:var(--p-text2)}
+h1{font:600 52px/58px var(--p-font-voice);letter-spacing:-.02em;margin:8px 0 12px}
+h1 i{font-style:normal;color:var(--p-leaf)}
+.lead{font:400 20px/30px var(--p-font-voice);max-width:760px;color:var(--p-text)}
+h2{font:600 32px/38px var(--p-font-voice);letter-spacing:-.01em;margin:72px 0 6px}
+h2 small{font:var(--p-t-caption);letter-spacing:.1em;text-transform:uppercase;color:var(--p-text2);display:block;margin-bottom:6px}
+h3{font:600 20px/26px var(--p-font-voice);margin:32px 0 10px}
+p.d{color:var(--p-text2);max-width:760px;margin-bottom:16px;font:var(--p-t-callout)}
+.grid{display:grid;gap:16px}.g2{grid-template-columns:1fr 1fr}.g3{grid-template-columns:repeat(3,1fr)}
+.card{background:var(--p-card);border-radius:var(--p-r-group);box-shadow:inset 0 0 0 1px var(--p-line);padding:24px}
+.pane{border-radius:var(--p-r-group);padding:24px;box-shadow:inset 0 0 0 1px var(--p-line)}
+.pane.lt{background:#F7FFFD}
+.sws{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:10px}
+.sw{display:flex;flex-direction:column;gap:2px;font:var(--p-t-footnote)}
+.sw i{display:block;height:56px;border-radius:14px;box-shadow:inset 0 0 0 1px rgba(127,110,90,.25);margin-bottom:6px}
+.sw b{font-weight:600}.sw span{font-family:ui-monospace,Menlo,monospace;font-size:12px;color:var(--p-text2)}
+table{width:100%;border-collapse:collapse;font:var(--p-t-subhead)}
+th{text-align:left;font:var(--p-t-caption);letter-spacing:.06em;text-transform:uppercase;color:var(--p-text2);padding:8px 10px;border-bottom:1px solid var(--p-line)}
+td{padding:7px 10px;border-bottom:1px solid var(--p-sep);vertical-align:middle}
+.mono{font-family:ui-monospace,Menlo,monospace;font-size:13px}
+.chipc{display:inline-block;padding:3px 10px;border-radius:8px;font:600 15px var(--p-font-ui);box-shadow:inset 0 0 0 1px rgba(127,110,90,.25)}
+td.ok{color:var(--p-leaf);font-weight:700}td.no{color:var(--p-error);font-weight:700}
+.ty .r{display:flex;align-items:baseline;gap:24px;padding:12px 0;border-bottom:1px solid var(--p-sep)}
+.ty .r span:first-child{width:180px;flex:none;font:var(--p-t-footnote);color:var(--p-text2)}
+.specimen{font:400 44px/52px var(--p-font-voice)}.specimen.ui{font-family:var(--p-font-ui)}
+.cov{font:var(--p-t-callout);line-height:1.7;word-break:break-all}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.btn{height:var(--p-btn-h);border-radius:var(--p-r-pill);display:inline-flex;align-items:center;gap:8px;padding:0 24px;font:var(--p-t-button);font-size:17px}
+.btn.p{background:var(--p-sun);color:var(--p-onSun)}.btn.p.pr{filter:brightness(.92);transform:scale(.98)}
+.btn.l{background:var(--p-leaf);color:var(--p-onLeaf)}
+.btn.s{background:var(--p-card);box-shadow:inset 0 0 0 1px var(--p-line);color:var(--p-text)}
+.btn.g{color:var(--p-leaf);padding:0 8px}
+.btn.d{background:var(--p-error);color:var(--p-onError)}
+.btn.x{background:var(--p-card2);color:var(--p-text3)}
+.btn.sm{height:var(--p-btn-h-s);padding:0 14px;font-size:14px}
+.fld{height:48px;border-radius:var(--p-r-field);background:var(--p-card);box-shadow:inset 0 0 0 1px var(--p-line);display:flex;align-items:center;padding:0 16px;color:var(--p-text2);width:280px}
+.fld.f{box-shadow:inset 0 0 0 2px var(--p-leaf);color:var(--p-text)}.fld.e{box-shadow:inset 0 0 0 2px var(--p-error);color:var(--p-text)}
+.err{font:var(--p-t-footnote);color:var(--p-error);margin-top:4px}
+.tgl{width:51px;height:31px;border-radius:16px;background:var(--p-line);position:relative;display:inline-block}
+.tgl::after{content:"";position:absolute;left:2px;top:2px;width:27px;height:27px;border-radius:50%;background:#fff;box-shadow:0 2px 4px rgba(0,0,0,.25)}
+.tgl.on{background:var(--p-leaf)}.tgl.on::after{left:22px}
+.chip{height:38px;border-radius:19px;padding:0 16px;display:inline-flex;align-items:center;font:600 15px var(--p-font-ui);background:var(--p-card);box-shadow:inset 0 0 0 1px var(--p-line)}.chip.on{background:var(--p-text);color:var(--p-bg);box-shadow:none}
+.cnt{min-width:24px;height:24px;border-radius:12px;background:var(--p-leaf);color:var(--p-onLeaf);font:700 13px/24px var(--p-font-ui);text-align:center;padding:0 7px;display:inline-block}
+.tagw{font:600 12px/22px var(--p-font-ui);padding:0 8px;border-radius:7px;background:var(--p-warnSoft);color:var(--p-warn)}
+.bubp{background:var(--p-card2);border-radius:22px 22px 22px 6px;padding:14px 16px;max-width:340px}
+.bubp h4{font:var(--p-t-title2);font-size:20px}.bubp p{font:var(--p-t-subhead);margin-top:4px}
+.bubo{background:var(--p-bubbleOwn);color:var(--p-onBubbleOwn);border-radius:20px 20px 6px 20px;padding:10px 14px;max-width:260px;margin-left:auto}
+.bubi{background:var(--p-bubbleOther);color:var(--p-onBubbleOther);border-radius:20px 20px 20px 6px;padding:10px 14px;max-width:260px}
+.letter{background:var(--p-card);border-radius:var(--p-r-group);box-shadow:inset 0 0 0 1px var(--p-line);padding:18px;font:var(--p-t-letter)}
+.letter u{text-decoration:none;background:linear-gradient(transparent 62%,var(--p-sunSoft) 62%);border-bottom:1.5px dotted var(--p-sun)}
+.lrow{display:flex;align-items:center;gap:14px;background:var(--p-card);border-radius:var(--p-r-group);box-shadow:inset 0 0 0 1px var(--p-line);padding:12px 16px}
+.lrow .t{width:48px;height:48px;border-radius:var(--p-r-tile);background:#DDEFD9;color:#2E7D3A;display:flex;align-items:center;justify-content:center}
+.lrow b{display:block;font:var(--p-t-headline)}.lrow span{font:var(--p-t-subhead);color:var(--p-text2)}
+.ics{display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:10px}
+.ics div{display:flex;flex-direction:column;align-items:center;gap:8px;font:var(--p-t-footnote);color:var(--p-text2);padding:14px 0;border-radius:16px;background:var(--p-card);box-shadow:inset 0 0 0 1px var(--p-line)}
+.ics svg{width:24px;height:24px;fill:none;stroke:var(--p-text);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.tiles{display:flex;gap:12px;flex-wrap:wrap}.tiles span{width:48px;height:48px;border-radius:17px;display:flex;align-items:center;justify-content:center}
+.tiles svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.sp{display:flex;align-items:flex-end;gap:14px}.sp div{text-align:center;font:var(--p-t-footnote);color:var(--p-text2)}.sp i{display:block;background:var(--p-sun);border-radius:3px;margin:0 auto 6px}
+.rad{display:flex;gap:16px;flex-wrap:wrap}.rad div{text-align:center;font:var(--p-t-footnote);color:var(--p-text2)}.rad i{display:block;width:84px;height:64px;background:var(--p-leafSoft);box-shadow:inset 0 0 0 2px var(--p-leaf);margin-bottom:6px}
+.mo td:first-child{font-weight:600}
+.dots{display:inline-flex;gap:5px}.dots i{width:8px;height:8px;border-radius:50%;background:var(--p-leaf);animation:b 1s var(--p-ease) infinite}.dots i:nth-child(2){animation-delay:.15s}.dots i:nth-child(3){background:var(--p-sun);animation-delay:.3s}
+@keyframes b{0%,60%,100%{transform:translateY(0);opacity:.6}30%{transform:translateY(-4px);opacity:1}}
+ul.l{padding-left:20px;color:var(--p-text);font:var(--p-t-callout);line-height:1.6}ul.l li{margin:4px 0}
+.mark{width:72px;height:82px}
+.hdr{display:flex;align-items:center;gap:20px}
+</style></head><body>
+<main>
+<div class="hdr"><img class="mark" src="../directions/mark-light.svg" alt=""><div><p class="eb">Parrlo · брендбук v4 · Бирюза со свечением · 28 ноября 2026</p><h1>Pa<i>rr</i>lo — «Собеседник»</h1></div></div>
+<p class="lead">Не приложение, а знакомый, который всё помнит и говорит за тебя по-человечески. Палитра «Бирюза»: светлая мята и глубокая бирюза, мягкое свечение за контентом. Голос Parrlo — Literata, интерфейс — Onest. Тема светлая или тёмная — по настройке iPhone, обе равноправны.</p>
+
+
+<h2><small>0 · Решения Мурата · 28.11.2026</small>Утверждено</h2>
+<div class="grid g3">
+<div class="card"><h3 style="margin-top:0">Палитра — Бирюза, свечение включено</h3><p class="d">Решение 28.11: Бирюза заменила Шафран. Главная кнопка — #0F4C5C с белым (светлая) и #2A9D8F с тёмным текстом (тёмная). Свечение фона — по умолчанию.</p><div class="row"><span class="btn p">Ответить Хавьеру</span></div></div>
+<div class="card"><h3 style="margin-top:0">Приветствие на ленте — всегда</h3><p class="d">Parrlo здоровается и называет следующий шаг: кто ждёт ответа, какой срок ближе. На iPhone SE — короткий вид без кнопок.</p><div class="bubp"><h4>Доброе утро, Анна</h4><p>Хавьер ждёт ответа про котёл.</p></div></div>
+<div class="card"><h3 style="margin-top:0">Иконка — попугай на бумаге</h3><p class="d">Знак на бумажном фоне #FAF5EC, утверждён как есть. Шафрановый клюв — дополнительный цвет к бирюзе; проверка в icon/check-teal.html. Раздел 9.</p><img src="icon/icon-light.png" style="width:96px;border-radius:22.37%;box-shadow:0 8px 20px rgba(40,25,10,.18)"></div>
+</div>
+
+<h2><small>1 · Характер</small>Как звучит и выглядит Parrlo</h2>
+<div class="grid g3">
+<div class="card"><h3 style="margin-top:0">Тёплый</h3><p class="d">Бумага вместо белого, мягкие формы, «реплики» вместо панелей. Parrlo здоровается и предлагает следующий шаг.</p></div>
+<div class="card"><h3 style="margin-top:0">Внимательный</h3><p class="d">Говорит то, что знает о тебе, и честно показывает, откуда знает. Сроки и риски — заметно, но без паники.</p></div>
+<div class="card"><h3 style="margin-top:0">Короткий</h3><p class="d">На «ты». Одна мысль — одна фраза. Без висячих предлогов, без капслока и смайлов в интерфейсе.</p></div>
+</div>
+<h3>Что сохраняем из v2.3</h3>
+<ul class="l"><li>Знак-попугай без изменений: цветной на светлом, вариант для тёмного (#0B8F5E → #1DB37A).</li><li>Знак и его цвета не меняются; шафран клюва — единственный тёплый акцент бренда, в интерфейсе его роль играет бирюза.</li><li>Правила знака (охранное поле, минимум 24 px) — из v2.3.</li></ul>
+
+<h2><small>2 · Цвет</small>Токены светлой и тёмной темы</h2>
+<p class="d">Главное действие — глубокая бирюза (токен sun = «главная кнопка»). Акцент (leaf) — ссылки, счётчики, переключатели; свой пузырь — #187C81. Сроки и ошибки остаются тёплыми (янтарь, красный), чтобы не терялись на бирюзе. Имена токенов сохранены с v3 для совместимости. Нейтральные — прохладные, с мятным подтоном. Файлы: <b>tokens.css</b> (переменные <code>--p-*</code>, тема через <code>prefers-color-scheme</code> или <code>[data-theme]</code>) и <b>tokens.json</b>.</p>
+<div class="grid g2">
+<div class="pane lt"><h3 style="margin-top:0">Светлая</h3><div class="sws"><div class="sw"><i style="background:#F7FFFD"></i><b>bg</b><span>#F7FFFD</span></div><div class="sw"><i style="background:#FFFFFF"></i><b>card</b><span>#FFFFFF</span></div><div class="sw"><i style="background:#E0F7F4"></i><b>card2</b><span>#E0F7F4</span></div><div class="sw"><i style="background:#C6E6E2"></i><b>line</b><span>#C6E6E2</span></div><div class="sw"><i style="background:#0B2E36"></i><b>text</b><span>#0B2E36</span></div><div class="sw"><i style="background:#3E6168"></i><b>text2</b><span>#3E6168</span></div><div class="sw"><i style="background:#6E9096"></i><b>text3</b><span>#6E9096</span></div><div class="sw"><i style="background:#146B70"></i><b>leaf (акцент)</b><span>#146B70</span></div><div class="sw"><i style="background:#E0F7F4"></i><b>leafSoft</b><span>#E0F7F4</span></div><div class="sw"><i style="background:#0F4C5C"></i><b>sun (главная кнопка)</b><span>#0F4C5C</span></div><div class="sw"><i style="background:#A8DADC"></i><b>sunSoft</b><span>#A8DADC</span></div><div class="sw"><i style="background:#187C81"></i><b>bubbleOwn</b><span>#187C81</span></div><div class="sw"><i style="background:#8A5300"></i><b>warn</b><span>#8A5300</span></div><div class="sw"><i style="background:#B3261E"></i><b>error</b><span>#B3261E</span></div><div class="sw"><i style="background:#FBE3DF"></i><b>errorSoft</b><span>#FBE3DF</span></div><div class="sw"><i style="background:#0F4C5C"></i><b>info</b><span>#0F4C5C</span></div><div class="sw"><i style="background:#E0F7F4"></i><b>infoSoft</b><span>#E0F7F4</span></div><div class="sw"><i style="background:#A8DADC"></i><b>glow-a</b><span>#A8DADC</span></div><div class="sw"><i style="background:#2A9D8F"></i><b>glow-b</b><span>#2A9D8F</span></div></div></div>
+<div class="pane dk"><h3 style="margin-top:0">Тёмная</h3><div class="sws"><div class="sw"><i style="background:#082A33"></i><b>bg</b><span>#082A33</span></div><div class="sw"><i style="background:#0E3A45"></i><b>card</b><span>#0E3A45</span></div><div class="sw"><i style="background:#134653"></i><b>card2</b><span>#134653</span></div><div class="sw"><i style="background:#1E5866"></i><b>line</b><span>#1E5866</span></div><div class="sw"><i style="background:#F7FFFD"></i><b>text</b><span>#F7FFFD</span></div><div class="sw"><i style="background:#A8DADC"></i><b>text2</b><span>#A8DADC</span></div><div class="sw"><i style="background:#6E9AA0"></i><b>text3</b><span>#6E9AA0</span></div><div class="sw"><i style="background:#A8DADC"></i><b>leaf (акцент)</b><span>#A8DADC</span></div><div class="sw"><i style="background:#0F4C5C"></i><b>leafSoft</b><span>#0F4C5C</span></div><div class="sw"><i style="background:#2A9D8F"></i><b>sun (главная кнопка)</b><span>#2A9D8F</span></div><div class="sw"><i style="background:#0F4C5C"></i><b>sunSoft</b><span>#0F4C5C</span></div><div class="sw"><i style="background:#187C81"></i><b>bubbleOwn</b><span>#187C81</span></div><div class="sw"><i style="background:#F2B04A"></i><b>warn</b><span>#F2B04A</span></div><div class="sw"><i style="background:#FF8A7A"></i><b>error</b><span>#FF8A7A</span></div><div class="sw"><i style="background:#3B2A2A"></i><b>errorSoft</b><span>#3B2A2A</span></div><div class="sw"><i style="background:#A8DADC"></i><b>info</b><span>#A8DADC</span></div><div class="sw"><i style="background:#0F4C5C"></i><b>infoSoft</b><span>#0F4C5C</span></div><div class="sw"><i style="background:#2A9D8F"></i><b>glow-a</b><span>#2A9D8F</span></div><div class="sw"><i style="background:#187C81"></i><b>glow-b</b><span>#187C81</span></div></div></div>
+</div>
+<h3>Каналы: мягкие плитки</h3>
+<div class="grid g2"><div class="pane lt"><div class="tiles">
+<span style="background:#DDEFD9;color:#2E7D3A"><svg><path d="M4 20l1.3-4.1A8 8 0 1 1 8.2 18.8z"/></svg></span><span style="background:#DCEAF3;color:#2D6E99"><svg><path d="M21 4L3 11l6.5 2L12 20l3.5-4.5L19 18z"/></svg></span><span style="background:#E5E2F3;color:#5B4FA8"><svg><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3.5 7l8.5 6 8.5-6"/></svg></span><span style="background:#DDF0E2;color:#2F8A4A"><svg><path d="M12 4c5 0 9 3.1 9 7s-4 7-9 7c-1 0-2-.1-2.9-.4L5 19.5l1-3.4C4.2 14.8 3 13 3 11c0-3.9 4-7 9-7z"/></svg></span><span style="background:#F7DFCF;color:#A9532A"><svg><path d="M6 3h8l5 5v13H6z"/><path d="M14 3v5h5"/></svg></span><span style="background:#E4EFE3"><img src="../directions/mark-light.svg" style="width:28px;height:32px"></span></div></div>
+<div class="pane dk"><div class="tiles">
+<span style="background:#24331F;color:#8FD08A"><svg><path d="M4 20l1.3-4.1A8 8 0 1 1 8.2 18.8z"/></svg></span><span style="background:#1F2C35;color:#86BFE6"><svg><path d="M21 4L3 11l6.5 2L12 20l3.5-4.5L19 18z"/></svg></span><span style="background:#2A2638;color:#B3A8F0"><svg><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3.5 7l8.5 6 8.5-6"/></svg></span><span style="background:#22331F;color:#8FD8A0"><svg><path d="M12 4c5 0 9 3.1 9 7s-4 7-9 7c-1 0-2-.1-2.9-.4L5 19.5l1-3.4C4.2 14.8 3 13 3 11c0-3.9 4-7 9-7z"/></svg></span><span style="background:#3A2619;color:#F0A27A"><svg><path d="M6 3h8l5 5v13H6z"/><path d="M14 3v5h5"/></svg></span><span style="background:#22301F"><img src="../directions/mark-dark.svg" style="width:28px;height:32px"></span></div></div></div>
+<p class="d" style="margin-top:12px">Фирменные логотипы мессенджеров не используем — только свои пиктограммы и тон канала.</p>
+
+<h3>Контраст (WCAG 2.x, считает скрипт)</h3>
+<p class="d">Текст и иконки — не ниже 4,5:1; третичный цвет только для неактивных иконок и границ — не ниже 3:1. Все 54 пар проходят, включая текст поверх свечения в его пике; минимум для текста — 4,55:1. Данные: <b>palettes/contrast-teal.json</b>.</p>
+<div class="card" style="padding:8px 8px"><table><tr><th>Роль</th><th>Тема</th><th>Образец</th><th>Цвета</th><th>Контраст</th><th>Нужно</th><th></th></tr><tr><td>Основной текст</td><td>светлая</td><td><span class="chipc" style="background:#F7FFFD;color:#0B2E36">Аа Ññ</span></td><td class="mono">#0B2E36 / #F7FFFD</td><td class="mono">14.18:1</td><td>≥4.5</td><td class="ok">OK</td></tr><tr><td>Основной текст</td><td>тёмная</td><td><span class="chipc" style="background:#082A33;color:#F7FFFD">Аа Ññ</span></td><td class="mono">#F7FFFD / #082A33</td><td class="mono">14.88:1</td><td>≥4.5</td><td class="ok">OK</td></tr><tr><td>Текст на карточке</td><td>светлая</td><td><span class="chipc" style="background:#FFFFFF;color:#0B2E36">Аа Ññ</span></td><td class="mono">#0B2E36 / #FFFFFF</td><td class="mono">14.4:1</td><td>≥4.5</td><td class="ok">OK</td></tr><tr><td>Текст на карточке</td><td>тёмная</td><td><span class="chipc" style="background:#0E3A45;color:#F7FFFD">Аа Ññ</span></td><td class="mono">#F7FFFD / #0E3A45</td><td class="mono">12.09:1</td><td>≥4.5</td><td class="ok">OK</td></tr><tr><td>Текст в пузыре</td><td>светлая</td><td><span class="chipc" style="background:#E0F7F4;color:#0B2E36">Аа Ññ</span></td><td class="mono">#0B2E36 / #E0F7F4</td><td class="mono">12.88:1</td><td>≥4.5</td><td class="ok">OK</td></tr><tr><td>Текст в пузыре</td><td>тёмная</td><td><span class="chipc" style="background:#134653;color:#F7FFFD">Аа Ññ</span></td><td class="mono">#F7FFFD / #134653</td><td class="mono">10.19:1</td><td>≥4.5</td><td class="ok">OK</td></tr><tr><td>Вторичный</td><td>светлая</td><td><span class="chipc" style="background:#F7FFFD;color:#3E6168">Аа Ññ</span></td><td class="mono">#3E6168 / #F7FFFD</td><td class="mono">6.64:1</td><td>≥4.5</td><td class="ok">OK</td></tr><tr><td>Вторичный</td><td>тёмная</td><td><span class="chipc" style="background:#082A33;color:#A8DADC">Аа Ññ</span></td><td class="mono">#A8DADC / #082A33</td><td class="mono">9.88:1</td><td>≥4.5</td><td class="ok">OK</td></tr><tr><td>Вторичный на карточке</td><td>светлая</td><td><span class="chipc" style="background:#FFFFFF;color:#3E6168">Аа Ññ</span></td><td class="mono">#3E6168 / #FFFFFF</td><td class="mono">6.74:1</td><td>≥4.5</td><td class="ok">OK</td></tr><tr><td>Вторичный на карточке</td><td>тёмная</td><td><span class="chipc" style="background:#0E3A45;color:#A8DADC">Аа Ññ</span></td><td class="mono">#A8DADC / #0E3A45</td><td class="mono">8.03:1</td><td>≥4.5</td><td class="ok">OK</td></tr><tr><td>Вторичный в пузыре</td><td>светлая</td><td><span class="chipc" style="background:#E0F7F4;color:#3E6168">Аа Ññ</span></td><td class="mono">#3E6168 / #E0F7F4</td><td class="mono">6.03:1</td><td>≥4.5</td><td class="ok">OK</td></tr><tr><td>Вторичный в пузыре</td><td>тёмная</td><td><span class="chipc" style="background:#134653;color:#A8DADC">Аа Ññ</span></td><td class="mono">#A8DADC / #134653</td><td class="mono">6.77:1</td><td>≥4.5</td><td class="ok">OK</td></tr><tr><td>Акцент (ссылки, счётчики)</td><td>светлая</td><td><span class="chipc" style="background:#F7FFFD;color:#146B70">Аа Ññ</span></td><td class="mono">#146B70 / #F7FFFD</td><td class="mono">6.14:1</td><td>≥4.5</td><td class="ok">OK</td></tr><tr><td>Акцент (ссылки, счётчики)</td><td>тёмная</td><td><span class="chipc" style="background:#082A33;color:#A8DADC">Аа Ññ</span></td><td class="mono">#A8DADC / #082A33</td><td class="mono">9.88:1</td><td>≥4.5</td><td class="ok">OK</td></tr><tr><td>Акцент на карточке</td><td>светлая</td><td><span class="chipc" style="background:#FFFFFF;color:#146B70">Аа Ññ</span></td><td class="mono">#146B70 / #FFFFFF</td><td class="mono">6.24:1</td><td>≥4.5</td><td class="ok">OK</td></tr><tr><td>Акцент на карточке</td><td>тёмная</td><td><span class="chipc" style="background:#0E3A45;color:#A8DADC">Аа Ññ</span></td><td class="mono">#A8DADC / #0E3A45</td><td class="mono">8.03:1</td><td>≥4.5</td><td class="ok">OK</td></tr><tr><td>Акцент на мягком фоне</td><td>светлая</td><td><span class="chipc" style="background:#E0F7F4;color:#146B70">Аа Ññ</span></td><td class="mono">#146B70 / #E0F7F4</td><td class="mono">5.58:1</td><td>≥4.5</td><td class="ok">OK</td></tr><tr><td>Акцент на мягком фоне</td><td>тёмная</td><td><span class="chipc" style="background:#0F4C5C;color:#A8DADC">Аа Ññ</span></td><td class="mono">#A8DADC / #0F4C5C</td><td class="mono">6.22:1</td><td>≥4.5</td><td class="ok">OK</td></tr><tr><td>Главная кнопка</td><td>светлая</td><td><span class="chipc" style="background:#0F4C5C;color:#FFFFFF">Аа Ññ</span></td><td class="mono">#FFFFFF / #0F4C5C</td><td class="mono">9.51:1</td><td>≥4.5</td><td class="ok">OK</td></tr><tr><td>Главная кнопка</td><td>тёмная</td><td><span class="chipc" style="background:#2A9D8F;color:#082A33">Аа Ññ</span></td><td class="mono">#082A33 / #2A9D8F</td><td class="mono">4.55:1</td><td>≥4.5</td><td class="ok">OK</td></tr><tr><td>Кнопка-акцент</td><td>светлая</td><td><span class="chipc" style="background:#146B70;color:#FFFFFF">Аа Ññ</span></td><td class="mono">#FFFFFF / #146B70</td><td class="mono">6.24:1</td><td>≥4.5</td><td class="ok">OK</td></tr><tr><td>Кнопка-акцент</td><td>тёмная</td><td><span class="chipc" style="background:#A8DADC;color:#082A33">Аа Ññ</span></td><td class="mono">#082A33 / #A8DADC</td><td class="mono">9.88:1</td><td>≥4.5</td><td class="ok">OK</td></tr><tr><td>Свой пузырь</td><td>светлая</td><td><span class="chipc" style="background:#187C81;color:#FFFFFF">Аа Ññ</span></td><td class="mono">#FFFFFF / #187C81</td><td class="mono">4.95:1</td><td>≥4.5</td><td class="ok">OK</td></tr><tr><td>Свой пузырь</td><td>тёмная</td><td><span class="chipc" style="background:#187C81;color:#F7FFFD">Аа Ññ</span></td><td class="mono">#F7FFFD / #187C81</td><td class="mono">4.88:1</td><td>≥4.5</td><td class="ok">OK</td></tr><tr><td>Чужой пузырь</td><td>светлая</td><td><span class="chipc" style="background:#E0F7F4;color:#0B2E36">Аа Ññ</span></td><td class="mono">#0B2E36 / #E0F7F4</td><td class="mono">12.88:1</td><td>≥4.5</td><td class="ok">OK</td></tr><tr><td>Чужой пузырь</td><td>тёмная</td><td><span class="chipc" style="background:#134653;color:#F7FFFD">Аа Ññ</span></td><td class="mono">#F7FFFD / #134653</td><td class="mono">10.19:1</td><td>≥4.5</td><td class="ok">OK</td></tr><tr><td>Срок</td><td>светлая</td><td><span class="chipc" style="background:#FCEBCB;color:#8A5300">Аа Ññ</span></td><td class="mono">#8A5300 / #FCEBCB</td><td class="mono">5.39:1</td><td>≥4.5</td><td class="ok">OK</td></tr><tr><td>Срок</td><td>тёмная</td><td><span class="chipc" style="background:#3A3520;color:#F2B04A">Аа Ññ</span></td><td class="mono">#F2B04A / #3A3520</td><td class="mono">6.48:1</td><td>≥4.5</td><td class="ok">OK</td></tr><tr><td>Ошибка</td><td>светлая</td><td><span class="chipc" style="background:#F7FFFD;color:#B3261E">Аа Ññ</span></td><td class="mono">#B3261E / #F7FFFD</td><td class="mono">6.44:1</td><td>≥4.5</td><td class="ok">OK</td></tr><tr><td>Ошибка</td><td>тёмная</td><td><span class="chipc" style="background:#082A33;color:#FF8A7A">Аа Ññ</span></td><td class="mono">#FF8A7A / #082A33</td><td class="mono">6.6:1</td><td>≥4.5</td><td class="ok">OK</td></tr><tr><td>Ошибка на плашке</td><td>светлая</td><td><span class="chipc" style="background:#FBE3DF;color:#B3261E">Аа Ññ</span></td><td class="mono">#B3261E / #FBE3DF</td><td class="mono">5.34:1</td><td>≥4.5</td><td class="ok">OK</td></tr><tr><td>Ошибка на плашке</td><td>тёмная</td><td><span class="chipc" style="background:#3B2A2A;color:#FF8A7A">Аа Ññ</span></td><td class="mono">#FF8A7A / #3B2A2A</td><td class="mono">5.91:1</td><td>≥4.5</td><td class="ok">OK</td></tr><tr><td>Кнопка «Удалить»</td><td>светлая</td><td><span class="chipc" style="background:#B3261E;color:#FFFFFF">Аа Ññ</span></td><td class="mono">#FFFFFF / #B3261E</td><td class="mono">6.54:1</td><td>≥4.5</td><td class="ok">OK</td></tr><tr><td>Кнопка «Удалить»</td><td>тёмная</td><td><span class="chipc" style="background:#FF8A7A;color:#082A33">Аа Ññ</span></td><td class="mono">#082A33 / #FF8A7A</td><td class="mono">6.6:1</td><td>≥4.5</td><td class="ok">OK</td></tr><tr><td>Подсказка</td><td>светлая</td><td><span class="chipc" style="background:#E0F7F4;color:#0F4C5C">Аа Ññ</span></td><td class="mono">#0F4C5C / #E0F7F4</td><td class="mono">8.5:1</td><td>≥4.5</td><td class="ok">OK</td></tr><tr><td>Подсказка</td><td>тёмная</td><td><span class="chipc" style="background:#0F4C5C;color:#A8DADC">Аа Ññ</span></td><td class="mono">#A8DADC / #0F4C5C</td><td class="mono">6.22:1</td><td>≥4.5</td><td class="ok">OK</td></tr><tr><td>Текст на выделении</td><td>светлая</td><td><span class="chipc" style="background:#A8DADC;color:#0B2E36">Аа Ññ</span></td><td class="mono">#0B2E36 / #A8DADC</td><td class="mono">9.41:1</td><td>≥4.5</td><td class="ok">OK</td></tr><tr><td>Текст на выделении</td><td>тёмная</td><td><span class="chipc" style="background:#0F4C5C;color:#F7FFFD">Аа Ññ</span></td><td class="mono">#F7FFFD / #0F4C5C</td><td class="mono">9.36:1</td><td>≥4.5</td><td class="ok">OK</td></tr><tr><td>Третичный (иконки)</td><td>светлая</td><td><span class="chipc" style="background:#FFFFFF;color:#6E9096">Аа Ññ</span></td><td class="mono">#6E9096 / #FFFFFF</td><td class="mono">3.45:1</td><td>≥3.0</td><td class="ok">OK</td></tr><tr><td>Третичный (иконки)</td><td>тёмная</td><td><span class="chipc" style="background:#0E3A45;color:#6E9AA0">Аа Ññ</span></td><td class="mono">#6E9AA0 / #0E3A45</td><td class="mono">3.97:1</td><td>≥3.0</td><td class="ok">OK</td></tr><tr><td>Третичный в пузыре</td><td>светлая</td><td><span class="chipc" style="background:#E0F7F4;color:#6E9096">Аа Ññ</span></td><td class="mono">#6E9096 / #E0F7F4</td><td class="mono">3.08:1</td><td>≥3.0</td><td class="ok">OK</td></tr><tr><td>Третичный в пузыре</td><td>тёмная</td><td><span class="chipc" style="background:#134653;color:#6E9AA0">Аа Ññ</span></td><td class="mono">#6E9AA0 / #134653</td><td class="mono">3.35:1</td><td>≥3.0</td><td class="ok">OK</td></tr><tr><td>Текст на свечении (A, пик)</td><td>светлая</td><td><span class="chipc" style="background:#CCEBEB;color:#0B2E36">Аа Ññ</span></td><td class="mono">#0B2E36 / #CCEBEB</td><td class="mono">11.42:1</td><td>≥4.5</td><td class="ok">OK</td></tr><tr><td>Вторичный на свечении (A, пик)</td><td>светлая</td><td><span class="chipc" style="background:#CCEBEB;color:#3E6168">Аа Ññ</span></td><td class="mono">#3E6168 / #CCEBEB</td><td class="mono">5.35:1</td><td>≥4.5</td><td class="ok">OK</td></tr><tr><td>Акцент на свечении (A, пик)</td><td>светлая</td><td><span class="chipc" style="background:#CCEBEB;color:#146B70">Аа Ññ</span></td><td class="mono">#146B70 / #CCEBEB</td><td class="mono">4.95:1</td><td>≥4.5</td><td class="ok">OK</td></tr><tr><td>Текст на свечении (B, пик)</td><td>светлая</td><td><span class="chipc" style="background:#CEEBE7;color:#0B2E36">Аа Ññ</span></td><td class="mono">#0B2E36 / #CEEBE7</td><td class="mono">11.43:1</td><td>≥4.5</td><td class="ok">OK</td></tr><tr><td>Вторичный на свечении (B, пик)</td><td>светлая</td><td><span class="chipc" style="background:#CEEBE7;color:#3E6168">Аа Ññ</span></td><td class="mono">#3E6168 / #CEEBE7</td><td class="mono">5.35:1</td><td>≥4.5</td><td class="ok">OK</td></tr><tr><td>Акцент на свечении (B, пик)</td><td>светлая</td><td><span class="chipc" style="background:#CEEBE7;color:#146B70">Аа Ññ</span></td><td class="mono">#146B70 / #CEEBE7</td><td class="mono">4.95:1</td><td>≥4.5</td><td class="ok">OK</td></tr><tr><td>Текст на свечении (A, пик)</td><td>тёмная</td><td><span class="chipc" style="background:#124C4F;color:#F7FFFD">Аа Ññ</span></td><td class="mono">#F7FFFD / #124C4F</td><td class="mono">9.52:1</td><td>≥4.5</td><td class="ok">OK</td></tr><tr><td>Вторичный на свечении (A, пик)</td><td>тёмная</td><td><span class="chipc" style="background:#124C4F;color:#A8DADC">Аа Ññ</span></td><td class="mono">#A8DADC / #124C4F</td><td class="mono">6.32:1</td><td>≥4.5</td><td class="ok">OK</td></tr><tr><td>Акцент на свечении (A, пик)</td><td>тёмная</td><td><span class="chipc" style="background:#124C4F;color:#A8DADC">Аа Ññ</span></td><td class="mono">#A8DADC / #124C4F</td><td class="mono">6.32:1</td><td>≥4.5</td><td class="ok">OK</td></tr><tr><td>Текст на свечении (B, пик)</td><td>тёмная</td><td><span class="chipc" style="background:#0E4B52;color:#F7FFFD">Аа Ññ</span></td><td class="mono">#F7FFFD / #0E4B52</td><td class="mono">9.63:1</td><td>≥4.5</td><td class="ok">OK</td></tr><tr><td>Вторичный на свечении (B, пик)</td><td>тёмная</td><td><span class="chipc" style="background:#0E4B52;color:#A8DADC">Аа Ññ</span></td><td class="mono">#A8DADC / #0E4B52</td><td class="mono">6.39:1</td><td>≥4.5</td><td class="ok">OK</td></tr><tr><td>Акцент на свечении (B, пик)</td><td>тёмная</td><td><span class="chipc" style="background:#0E4B52;color:#A8DADC">Аа Ññ</span></td><td class="mono">#A8DADC / #0E4B52</td><td class="mono">6.39:1</td><td>≥4.5</td><td class="ok">OK</td></tr></table></div>
+
+<h2><small>3 · Шрифты</small>Literata — голос, Onest — интерфейс</h2>
+<div class="grid g2">
+<div class="card"><p class="specimen">Доброе утро, Анна</p><p class="d" style="margin-top:8px"><b>Literata</b> (TypeTogether для Google) · вариативный 200–900 и оптический размер · заголовки, приветствие, портрет «Что я о тебе знаю», крупные цифры.</p></div>
+<div class="card"><p class="specimen ui" style="font-weight:600">Подключить канал</p><p class="d" style="margin-top:8px"><b>Onest</b> (Simpals) · вариативный 100–900 · весь интерфейс: списки, кнопки, поля, подписи.</p></div>
+</div>
+<h3>Проверка языков (fontTools, полные наборы)</h3>
+<div class="card"><table>
+<tr><th>Набор</th><th>Literata</th><th>Onest</th></tr>
+<tr><td>Русский: А–Я, а–я, Ёё</td><td class="ok">полностью</td><td class="ok">полностью</td></tr>
+<tr><td>Испанский: Áá Éé Íí Óó Úú Üü Ññ ¿ ¡ º ª</td><td class="ok">полностью</td><td class="ok">полностью</td></tr>
+<tr><td>Каталанский: Àà Èè Òò Çç Ïï ·</td><td class="ok">полностью</td><td class="ok">полностью</td></tr>
+<tr><td>Знаки: « » — – … № € ₽ “ ” „</td><td class="ok">есть</td><td class="ok">есть</td></tr>
+<tr><td>Стрелки → ⇄, ✓</td><td class="no">нет</td><td>→ есть, ⇄ нет</td></tr>
+</table><p class="d" style="margin:10px 0 0">Стрелки и галочки — только иконками, не символами шрифта. В вебе — подмножества latin + cyrillic (₽ живёт в cyrillic-ext: подключить, если понадобится рубль).</p></div>
+<div class="grid g2" style="margin-top:16px">
+<div class="card"><p class="cov" style="font-family:var(--p-font-voice)">АБВГДЕЁЖЗИЙКЛМНОПРСТУФХЦЧШЩЪЫЬЭЮЯ<br>абвгдеёжзийклмнопрстуфхцчшщъыьэюя<br>¿Dónde está el ayuntamiento? ¡Añádelo! Català: plaça, col·legi</p></div>
+<div class="card"><p class="cov" style="font-family:var(--p-font-ui)">АБВГДЕЁЖЗИЙКЛМНОПРСТУФХЦЧШЩЪЫЬЭЮЯ<br>абвгдеёжзийклмнопрстуфхцчшщъыьэюя<br>¿Dónde está el ayuntamiento? ¡Añádelo! Català: plaça, col·legi</p></div></div>
+<h3>Лицензии</h3>
+<div class="card"><ul class="l"><li><b>Обе — SIL Open Font License 1.1</b> (Literata © 2017 The Literata Project Authors; Onest © 2021 The Onest Project Authors).</li><li>Разрешено: встраивать в приложение iOS/Android и сайт, коммерческое использование, подмножества.</li><li>Условия: положить текст лицензии и копирайт в «О приложении → Лицензии»; не продавать шрифт отдельно; изменённую версию не называть исходным именем.</li><li>В приложении берём полные TTF из репозиториев Google Fonts (googlefonts/literata, simpals/onest), в вебе — woff2.</li></ul></div>
+<h3>Шкала</h3>
+<div class="card ty">
+<div class="r"><span>Display · Literata 600 · 34/40</span><span style="font:var(--p-t-display)">Что я о тебе знаю</span></div>
+<div class="r"><span>Title 1 · Literata 600 · 28/34</span><span style="font:var(--p-t-title1)">Мои данные</span></div>
+<div class="r"><span>Title 2 · Literata 600 · 22/28</span><span style="font:var(--p-t-title2)">Откуда я это знаю</span></div>
+<div class="r"><span>Letter · Literata 400 · 19/30</span><span style="font:var(--p-t-letter)">Ты Анна, живёшь в Russafa.</span></div>
+<div class="r"><span>Headline · Onest 600 · 17/22</span><span style="font:var(--p-t-headline)">WhatsApp</span></div>
+<div class="r"><span>Body · Onest 400 · 17/24</span><span style="font:var(--p-t-body)">В понедельник в 10 зайду проверить котёл</span></div>
+<div class="r"><span>Callout · Onest 400 · 16/22</span><span style="font:var(--p-t-callout)">Уточни ответ или попроси другой</span></div>
+<div class="r"><span>Subhead · Onest 400 · 15/20</span><span style="font:var(--p-t-subhead)">Хавьер: зайду в понедельник</span></div>
+<div class="r"><span>Footnote · Onest 400 · 13/18</span><span style="font:var(--p-t-footnote)">Почта и ещё 2 источника</span></div>
+<div class="r"><span>Caption · Onest 600 · 12/16</span><span style="font:var(--p-t-caption);letter-spacing:.08em;text-transform:uppercase">Мои каналы</span></div>
+<div class="r"><span>Button · Onest 600 · 17</span><span style="font:var(--p-t-button);font-size:17px">Ответить Хавьеру</span></div>
+</div>
+<p class="d" style="margin-top:10px">Поддерживаем Dynamic Type: размеры — от «Large» iOS, растут вместе с настройкой. Literata не используем мельче 17 px.</p>
+
+<h2><small>4 · Форма</small>Отступы, радиусы, размеры</h2>
+<div class="grid g2">
+<div class="card"><h3 style="margin-top:0">Отступы · сетка 4</h3><div class="sp"><div><i style="width:4px;height:4px"></i>4</div><div><i style="width:8px;height:8px"></i>8</div><div><i style="width:12px;height:12px"></i>12</div><div><i style="width:16px;height:16px"></i>16</div><div><i style="width:20px;height:20px"></i>20</div><div><i style="width:24px;height:24px"></i>24</div><div><i style="width:32px;height:32px"></i>32</div><div><i style="width:40px;height:40px"></i>40</div><div><i style="width:56px;height:56px"></i>56</div></div><p class="d" style="margin-top:12px">Поля экрана 16, между группами 24, внутри карточки 14–18.</p></div>
+<div class="card"><h3 style="margin-top:0">Радиусы</h3><div class="rad"><div><i style="border-radius:6px"></i>хвост · 6</div><div><i style="border-radius:12px"></i>чип · 12</div><div><i style="border-radius:16px"></i>поле · 16</div><div><i style="border-radius:17px"></i>плитка · 17</div><div><i style="border-radius:22px"></i>карточка · 22</div><div><i style="border-radius:26px"></i>группа · 26</div><div><i style="border-radius:30px"></i>лист · 30</div><div><i style="border-radius:32px"></i>кнопка · pill</div></div></div>
+</div>
+<div class="card" style="margin-top:16px"><table><tr><th>Размер</th><th>Значение</th></tr><tr><td>Зона касания</td><td>≥ 44 × 44</td></tr><tr><td>Кнопка</td><td>52 (малая 38)</td></tr><tr><td>Плитка канала</td><td>48, в навигации 36, в подписи 22</td></tr><tr><td>Иконка</td><td>24, линия 1,8, скруглённые концы</td></tr><tr><td>Строка списка</td><td>≥ 64</td></tr></table></div>
+
+<h2><small>5 · Компоненты</small>Кнопки, поля, карточки</h2>
+<div class="grid g2">
+<div class="pane lt"><h3 style="margin-top:0">Светлая</h3>
+<div class="row"><span class="btn p">Ответить</span><span class="btn p pr">Нажата</span><span class="btn s">Позже</span><span class="btn g">Подробнее</span></div>
+<div class="row" style="margin-top:12px"><span class="btn l">Я говорю</span><span class="btn d">Удалить 23</span><span class="btn x">Недоступна</span><span class="btn p sm">Записаться</span></div>
+<div class="row" style="margin-top:16px"><span class="fld">Попроси Parrlo…</span><span class="fld f">ипотека|</span></div>
+<div style="margin-top:12px"><span class="fld e">anna@</span><p class="err">Проверь адрес: не хватает домена</p></div>
+<div class="row" style="margin-top:16px"><span class="tgl on"></span><span class="tgl"></span><span class="chip on">Ты</span><span class="chip">Люди</span><span class="cnt">3</span><span class="tagw">до 12 дек.</span></div>
+<div style="margin-top:16px" class="bubp"><h4>Доброе утро, Анна</h4><p>Хавьер ждёт ответа про котёл.</p></div>
+<div style="margin-top:12px;display:flex;flex-direction:column;gap:8px"><div class="bubi">Привет, Анна! В понедельник в 10 зайду.</div><div class="bubo">¡Perfecto! El lunes estaré en casa.</div></div>
+<div style="margin-top:12px" class="lrow"><span class="t"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 20l1.3-4.1A8 8 0 1 1 8.2 18.8z"/></svg></span><div style="flex:1"><b>WhatsApp</b><span>Хавьер: зайду в понедельник</span></div><span class="cnt">2</span></div>
+<div style="margin-top:12px" class="letter">Ты <u>Анна</u>, живёшь в <u>Russafa</u>.</div>
+</div>
+<div class="pane dk"><h3 style="margin-top:0">Тёмная</h3>
+<div class="row"><span class="btn p">Ответить</span><span class="btn p pr">Нажата</span><span class="btn s">Позже</span><span class="btn g">Подробнее</span></div>
+<div class="row" style="margin-top:12px"><span class="btn l">Я говорю</span><span class="btn d">Удалить 23</span><span class="btn x">Недоступна</span><span class="btn p sm">Записаться</span></div>
+<div class="row" style="margin-top:16px"><span class="fld">Попроси Parrlo…</span><span class="fld f">ипотека|</span></div>
+<div style="margin-top:12px"><span class="fld e">anna@</span><p class="err">Проверь адрес: не хватает домена</p></div>
+<div class="row" style="margin-top:16px"><span class="tgl on"></span><span class="tgl"></span><span class="chip on">Ты</span><span class="chip">Люди</span><span class="cnt">3</span><span class="tagw">до 12 дек.</span></div>
+<div style="margin-top:16px" class="bubp"><h4>Доброе утро, Анна</h4><p>Хавьер ждёт ответа про котёл.</p></div>
+<div style="margin-top:12px;display:flex;flex-direction:column;gap:8px"><div class="bubi">Привет, Анна! В понедельник в 10 зайду.</div><div class="bubo">¡Perfecto! El lunes estaré en casa.</div></div>
+<div style="margin-top:12px" class="lrow"><span class="t" style="background:#24331F;color:#8FD08A"><svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 20l1.3-4.1A8 8 0 1 1 8.2 18.8z"/></svg></span><div style="flex:1"><b>WhatsApp</b><span>Хавьер: зайду в понедельник</span></div><span class="cnt">2</span></div>
+<div style="margin-top:12px" class="letter">Ты <u>Анна</u>, живёшь в <u>Russafa</u>.</div>
+</div></div>
+<h3>Правила</h3>
+<ul class="l"><li>Одна главная кнопка на экран. Остальное — вторичные кнопки.</li><li>Акцент — для «моего» и подтверждённого: свой пузырь, «Я говорю», переключатели, счётчики.</li><li>Удаление — красная кнопка только на последнем шаге, с числом: «Удалить 23 записи».</li><li>Реплики Parrlo — карточки с хвостиком слева-снизу (радиус 6), текст Literata.</li><li>Факты о человеке в портрете подчёркнуты пунктиром акцента — нажатие показывает источник.</li></ul>
+
+<h2><small>6 · Иконки</small>Линия 1,8 на сетке 24</h2>
+<p class="d">Скруглённые концы и углы, цвет — currentColor. Знаков «ИИ» (искры, мозги) нет. Стрелки, галочки, ⇄ — только иконками.</p>
+<div class="ics" id="ics"></div>
+
+<h2><small>7 · Анимация</small>Спокойно и по делу</h2>
+<div class="card mo"><table><tr><th>Токен</th><th>Значение</th><th>Где</th></tr>
+<tr><td>--p-d-fast</td><td>120 ms · ease</td><td>нажатие кнопки (scale .98, затемнение 8%), переключатель</td></tr>
+<tr><td>--p-d-base</td><td>200 ms · cubic-bezier(.2,.8,.2,1)</td><td>появление реплики, раскрытие оригинала, смена вкладки</td></tr>
+<tr><td>--p-d-slow</td><td>320 ms · та же</td><td>переход между экранами, выбор варианта ответа</td></tr>
+<tr><td>--p-d-sheet</td><td>420 ms · spring (.34,1.4,.64,1)</td><td>шторки: «Откуда я это знаю», «Что удалить»</td></tr>
+<tr><td>«Печатает»</td><td>3 точки, 1 с, сдвиг 0,15 с</td><td><span class="dots"><i></i><i></i><i></i></span> бирюза, бирюза, янтарь — Parrlo думает</td></tr>
+<tr><td>Reduce Motion</td><td>длительности → 0</td><td>системная настройка iOS выключает анимации</td></tr></table>
+<p class="d" style="margin:10px 0 0">Удаление: строки уходят затуханием 200 ms, счётчик «23» считает вниз; квитанция появляется снизу. Без конфетти и тряски.</p></div>
+
+<h2><small>8 · Тексты</small>Голос</h2>
+<ul class="l"><li>На «ты», коротко, одна мысль во фразе. «Доброе утро, Анна», а не «Здравствуйте, пользователь».</li><li>Parrlo говорит от первого лица и мужского рода: «я запомнил», «откуда я это знаю».</li><li>Без висячих предлогов и союзов: неразрывный пробел после «в, с, к, о, и, а, на, по, до…».</li><li>Честно о границах: «проверь важное в оригинале», «отправляешь всегда ты».</li></ul>
+
+<h2><small>10 · Палитры и свечение</small>Один стиль — сменные палитры</h2>
+<p class="d">Шрифты, формы и компоненты общие; цвета живут в отдельном файле <b>palettes/&lt;имя&gt;.css</b> поверх <b>tokens.css</b>. Новую палитру добавляем за 10–15 минут: копия файла → замена hex → <b>python3 palettes/check.py &lt;имя&gt;</b> → экраны <code>app.html?p=&lt;имя&gt;</code>. Основная — Бирюза (с 28.11, в tokens.css); Шафран — прежняя основная (palettes/saffron.css); Индиго — проба.</p>
+<div class="card" style="padding:8px"><table><tr><th>Палитра</th><th>Файл</th><th>Контраст</th><th>Минимум текста</th></tr><tr><td><b>Шафран</b></td><td class="mono">palettes/saffron.css</td><td>54 пар · все OK</td><td class="mono">4,64:1</td></tr><tr><td><b>Бирюза</b></td><td class="mono">palettes/teal.css</td><td>54 пар · все OK</td><td class="mono">4,55:1</td></tr><tr><td><b>Индиго</b></td><td class="mono">palettes/indigo.css</td><td>54 пар · все OK</td><td class="mono">4,68:1</td></tr></table></div>
+<h3>Свечение фона</h3>
+<p class="d">Два размытых цветных пятна за контентом: тёплое сверху справа, второе снизу слева. Включается атрибутом <code>html[data-glow]</code>. Карточки и пузыри непрозрачные — свечение видно только в полях экрана.</p>
+<div class="card"><table>
+<tr><th>Токен</th><th>Смысл</th><th>Шафран свет / тьма</th><th>Бирюза</th><th>Индиго</th></tr>
+<tr><td class="mono">--p-glow-a</td><td>цвет пятна сверху</td><td class="mono">#F2A93B / #F2B04A</td><td class="mono">#A8DADC / #2A9D8F</td><td class="mono">#A5B4FC / #6366F1</td></tr>
+<tr><td class="mono">--p-glow-a-op</td><td>прозрачность</td><td class="mono">.26 / .16</td><td class="mono">.55 / .30</td><td class="mono">.50 / .40</td></tr>
+<tr><td class="mono">--p-glow-b</td><td>цвет пятна снизу</td><td class="mono">#2B6E47</td><td class="mono">#2A9D8F / #187C81</td><td class="mono">#6366F1 / #4338CA</td></tr>
+<tr><td class="mono">--p-glow-b-op</td><td>прозрачность</td><td class="mono">.10 / .38</td><td class="mono">.20 / .40</td><td class="mono">.16 / .45</td></tr>
+<tr><td class="mono">--p-glow-blur</td><td>размытие</td><td class="mono" colspan="3">90 px (пятна 115% и 105% ширины экрана)</td></tr>
+</table>
+<ul class="l" style="margin-top:12px"><li><b>Контраст:</b> check.py смешивает фон со свечением в его пике (без учёта размытия — худший случай) и проверяет основной, вторичный текст и акцент: ≥ 4,5:1 во всех трёх палитрах. Для Шафрана в светлой теме ради этого свечение слабее (.26 / .10).</li>
+<li><b>«Уменьшение прозрачности» в iOS</b> (<code>prefers-reduced-transparency</code>): пятна не рисуются, фон ровный — цвет <code>--p-bg</code>.</li>
+<li>Свечение статичное: не анимируем и не двигаем при скролле.</li></ul></div>
+
+<h2><small>9 · Иконка приложения</small>Попугай на бумаге</h2>
+<p class="d">1024 × 1024, без скруглений и альфа-канала (App Store). Тёмная — фон #1A1613, есть версия с прозрачным фоном. Tinted — оттенки серого на чёрном, iOS красит в цвет пользователя. Файлы: <b>icon/icon-light.png</b>, <b>icon-dark.png</b>, <b>icon-dark-transparent.png</b>, <b>icon-tinted.png</b>, исходники SVG рядом.</p>
+<div class="card"><div class="row" style="gap:28px;align-items:flex-end">
+<div style="text-align:center"><img src="icon/icon-light.png" style="width:180px;border-radius:22.37%;box-shadow:0 12px 28px rgba(40,25,10,.2)"><p class="d" style="margin:8px 0 0">Светлая</p></div>
+<div style="text-align:center"><img src="icon/icon-dark.png" style="width:180px;border-radius:22.37%;box-shadow:0 12px 28px rgba(40,25,10,.2)"><p class="d" style="margin:8px 0 0">Тёмная</p></div>
+<div style="text-align:center"><img src="icon/icon-tinted.png" style="width:180px;border-radius:22.37%;box-shadow:0 12px 28px rgba(40,25,10,.2)"><p class="d" style="margin:8px 0 0">Tinted</p></div>
+<ul class="l" style="flex:1;min-width:280px"><li>Знак — ~58% высоты, центр чуть выше середины.</li><li>Клюв — шафран: тёплый акцент к бирюзовому приложению; без текста, теней и обводки.</li><li>Читается до 40 px; ниже — упрощённый знак без блика.</li><li>Превью на домашнем экране — <b>icon/sheet.html</b>.</li></ul>
+</div></div>
+
+<p class="d" style="margin-top:24px">Экраны M3-B в этом стиле: <a href="index.html" style="color:var(--p-leaf)">assistant/v3/</a>.</p>
+</main>
+<script>
+const I={"Назад":'<path d="M15 5l-7 7 7 7"/>',"Поиск":'<circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/>',"Плюс":'<path d="M12 5v14M5 12h14"/>',"Микрофон":'<rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21"/>',"Перевод":'<path d="M3 5h9M7.5 3v2M10 5c-.5 4-3 7-6.5 8.5M5.5 9c1.2 2 3 3.5 5.5 4.5M13 21l4-9 4 9M14.4 18h5.2"/>',"Обмен":'<path d="M4 8h14l-3-3M20 16H6l3 3"/>',"Клавиатура":'<rect x="2.5" y="6" width="19" height="12" rx="2.5"/><path d="M6.5 10h.01M10 10h.01M14 10h.01M17.5 10h.01M8 14h8"/>',"Календарь":'<rect x="4" y="5" width="16" height="16" rx="2.5"/><path d="M4 10h16M9 3v4M15 3v4"/>',"Напомнить":'<path d="M6 16v-5a6 6 0 0 1 12 0v5l2 2H4z"/><path d="M10 21h4"/>',"Документ":'<path d="M6 3h8l5 5v13H6z"/><path d="M14 3v5h5M9 13h6M9 17h6"/>',"Камера":'<rect x="3" y="7" width="18" height="13" rx="2.5"/><path d="M9 7l1.5-3h3L15 7"/><circle cx="12" cy="13.5" r="3.5"/>',"Человек":'<circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/>',"Люди":'<circle cx="9" cy="8" r="3.5"/><path d="M2 20c.7-3.5 3.3-5.5 7-5.5s6.3 2 7 5.5M16 4.5a3.5 3.5 0 0 1 0 7M18 14.8c2 .7 3.4 2.5 4 5.2"/>',"Стиль":'<path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13 7l4 4"/>',"Замок":'<rect x="5" y="11" width="14" height="10" rx="2.5"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/>',"Защита":'<path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/>',"Удалить":'<path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"/>',"Скачать":'<path d="M12 4v11M7 10l5 5 5-5M5 20h14"/>',"Поделиться":'<path d="M12 15V4M8 8l4-4 4 4M5 12v7h14v-7"/>',"Почта":'<rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3.5 7l8.5 6 8.5-6"/>',"Готово":'<path d="M5 12.5l4.5 4.5L19 7"/>',"Закрыть":'<path d="M6 6l12 12M18 6L6 18"/>',"Время":'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',"Внимание":'<path d="M12 3l9.5 17h-19z"/><path d="M12 10v4M12 17h.01"/>'};
+document.getElementById('ics').innerHTML=Object.entries(I).map(([n,p])=>`<div><svg viewBox="0 0 24 24">${p}</svg>${n}</div>`).join('');
+</script>
+</body></html>

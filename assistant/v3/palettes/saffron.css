@@ -1,0 +1,29 @@
+/* Parrlo · палитра «Шафран» — основная до 28.11 (v3), теперь альтернатива. Подключается ПОСЛЕ tokens.css. */
+:root{
+ --p-bg:#FAF5EC;--p-card:#FFFDF8;--p-card2:#F3EADB;--p-line:#EADFCB;--p-sep:#F0E7D8;
+ --p-text:#2A2119;--p-text2:#6F6253;--p-text3:#8C7E6F;
+ --p-leaf:#2B6E47;--p-onLeaf:#FFFFFF;--p-leafSoft:#E4EFE3;
+ --p-sun:#F2A93B;--p-onSun:#2A2119;--p-sunSoft:#FCEBCB;
+ --p-bubbleOwn:#2B6E47;--p-onBubbleOwn:#FFFFFF;--p-bubbleOther:#F3EADB;--p-onBubbleOther:#2A2119;
+ --p-warn:#8A5300;--p-warnSoft:#FCEBCB;
+ --p-error:#B3261E;--p-onError:#FFFFFF;--p-errorSoft:#FBE3DF;
+ --p-info:#2D6E99;--p-infoSoft:#E3EEF6;
+ --p-scrim:rgba(42,33,25,.42);--p-shadow:0 8px 24px rgba(80,50,20,.08);--p-shadow-sheet:0 -12px 40px rgba(80,50,20,.16);
+ --p-kb:#D3D4D9;--p-key:#FFFFFF;--p-key2:#ABB0BA;
+ /* свечение фона: два пятна, размытие, прозрачность; включается html[data-glow] */
+ --p-glow-a:#F2A93B;--p-glow-a-op:.26;--p-glow-b:#2B6E47;--p-glow-b-op:.1;--p-glow-blur:90px;
+}
+:root[data-theme=dark]{
+ --p-bg:#1A1613;--p-card:#241F1A;--p-card2:#2C251F;--p-line:#3A3129;--p-sep:#2F2822;
+ --p-text:#F3EADF;--p-text2:#A8998A;--p-text3:#7A6D61;
+ --p-leaf:#7FCB98;--p-onLeaf:#1A1613;--p-leafSoft:#22301F;
+ --p-sun:#F2B04A;--p-onSun:#1A1613;--p-sunSoft:#3A2C17;
+ --p-bubbleOwn:#2F6B47;--p-onBubbleOwn:#F3EADF;--p-bubbleOther:#2C251F;--p-onBubbleOther:#F3EADF;
+ --p-warn:#F2B04A;--p-warnSoft:#3A2C17;
+ --p-error:#FF8A7A;--p-onError:#1A1613;--p-errorSoft:#3B2420;
+ --p-info:#86BFE6;--p-infoSoft:#1F2C35;
+ --p-scrim:rgba(8,6,5,.62);--p-shadow:0 8px 24px rgba(0,0,0,.3);--p-shadow-sheet:0 -12px 40px rgba(0,0,0,.5);
+ --p-glow-a:#F2B04A;--p-glow-a-op:.16;--p-glow-b:#2B6E47;--p-glow-b-op:.38;--p-glow-blur:90px;
+ --p-kb:#2A2622;--p-key:#46403A;--p-key2:#35302B;
+}
+.trn .pb.a{background:var(--p-leaf);color:var(--p-onLeaf)}
