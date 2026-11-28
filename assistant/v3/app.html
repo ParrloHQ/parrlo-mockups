@@ -516,7 +516,7 @@ const q=new URLSearchParams(location.search);
 const st=STATES[q.get('s')]||STATES.home;
 const dev=q.get('d')||(innerHeight<760?'se':'pm');
 document.body.classList.add(dev);
-const theme=q.get('t')||'light';document.documentElement.dataset.theme=theme;
+const theme=q.get('t')||'light';document.documentElement.dataset.theme=theme;if(q.get('g')==='1')document.documentElement.dataset.glow='';
 document.querySelectorAll('img[data-mark]').forEach(m=>m.src='../directions/mark-'+theme+'.svg');
 const sbHTML=dev==='se'
  ?'<div class="sb"><span>9:41</span><span class="r"><i class="sig"></i><i class="bat"><i></i></i></span></div>'

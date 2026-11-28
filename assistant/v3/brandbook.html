@@ -210,6 +210,23 @@ ul.l{padding-left:20px;color:var(--p-text);font:var(--p-t-callout);line-height:1
 <h2><small>8 · Тексты</small>Голос</h2>
 <ul class="l"><li>На «ты», коротко, одна мысль во фразе. «Доброе утро, Анна», а не «Здравствуйте, пользователь».</li><li>Parrlo говорит от первого лица и мужского рода: «я запомнил», «откуда я это знаю».</li><li>Без висячих предлогов и союзов: неразрывный пробел после «в, с, к, о, и, а, на, по, до…».</li><li>Честно о границах: «проверь важное в оригинале», «отправляешь всегда ты».</li></ul>
 
+<h2><small>10 · Палитры и свечение</small>Один стиль — сменные палитры</h2>
+<p class="d">Шрифты, формы и компоненты общие; цвета живут в отдельном файле <b>palettes/&lt;имя&gt;.css</b> поверх <b>tokens.css</b>. Новую палитру добавляем за 10–15 минут: копия файла → замена hex → <b>python3 palettes/check.py &lt;имя&gt;</b> → экраны <code>app.html?p=&lt;имя&gt;</code>. Основная — Шафран; Бирюза и Индиго — пробы.</p>
+<div class="card" style="padding:8px"><table><tr><th>Палитра</th><th>Файл</th><th>Контраст</th><th>Минимум текста</th></tr><tr><td><b>Шафран</b></td><td class="mono">palettes/saffron.css</td><td>54 пар · все OK</td><td class="mono">4,64:1</td></tr><tr><td><b>Бирюза</b></td><td class="mono">palettes/teal.css</td><td>54 пар · все OK</td><td class="mono">4,55:1</td></tr><tr><td><b>Индиго</b></td><td class="mono">palettes/indigo.css</td><td>54 пар · все OK</td><td class="mono">4,68:1</td></tr></table></div>
+<h3>Свечение фона</h3>
+<p class="d">Два размытых цветных пятна за контентом: тёплое сверху справа, второе снизу слева. Включается атрибутом <code>html[data-glow]</code>. Карточки и пузыри непрозрачные — свечение видно только в полях экрана.</p>
+<div class="card"><table>
+<tr><th>Токен</th><th>Смысл</th><th>Шафран свет / тьма</th><th>Бирюза</th><th>Индиго</th></tr>
+<tr><td class="mono">--p-glow-a</td><td>цвет пятна сверху</td><td class="mono">#F2A93B / #F2B04A</td><td class="mono">#A8DADC / #2A9D8F</td><td class="mono">#A5B4FC / #6366F1</td></tr>
+<tr><td class="mono">--p-glow-a-op</td><td>прозрачность</td><td class="mono">.26 / .16</td><td class="mono">.55 / .30</td><td class="mono">.50 / .40</td></tr>
+<tr><td class="mono">--p-glow-b</td><td>цвет пятна снизу</td><td class="mono">#2B6E47</td><td class="mono">#2A9D8F / #187C81</td><td class="mono">#6366F1 / #4338CA</td></tr>
+<tr><td class="mono">--p-glow-b-op</td><td>прозрачность</td><td class="mono">.10 / .38</td><td class="mono">.20 / .40</td><td class="mono">.16 / .45</td></tr>
+<tr><td class="mono">--p-glow-blur</td><td>размытие</td><td class="mono" colspan="3">90 px (пятна 115% и 105% ширины экрана)</td></tr>
+</table>
+<ul class="l" style="margin-top:12px"><li><b>Контраст:</b> check.py смешивает фон со свечением в его пике (без учёта размытия — худший случай) и проверяет основной, вторичный текст и акцент: ≥ 4,5:1 во всех трёх палитрах. Для Шафрана в светлой теме ради этого свечение слабее (.26 / .10).</li>
+<li><b>«Уменьшение прозрачности» в iOS</b> (<code>prefers-reduced-transparency</code>): пятна не рисуются, фон ровный — цвет <code>--p-bg</code>.</li>
+<li>Свечение статичное: не анимируем и не двигаем при скролле.</li></ul></div>
+
 <h2><small>9 · Иконка приложения</small>Попугай на бумаге</h2>
 <p class="d">1024 × 1024, без скруглений и альфа-канала (App Store). Тёмная — фон #1A1613, есть версия с прозрачным фоном. Tinted — оттенки серого на чёрном, iOS красит в цвет пользователя. Файлы: <b>icon/icon-light.png</b>, <b>icon-dark.png</b>, <b>icon-dark-transparent.png</b>, <b>icon-tinted.png</b>, исходники SVG рядом.</p>
 <div class="card"><div class="row" style="gap:28px;align-items:flex-end">

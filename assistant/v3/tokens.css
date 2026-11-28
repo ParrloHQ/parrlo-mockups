@@ -39,6 +39,8 @@
  --p-info:#2D6E99;--p-infoSoft:#E3EEF6;
  --p-scrim:rgba(42,33,25,.42);--p-shadow:0 8px 24px rgba(80,50,20,.08);--p-shadow-sheet:0 -12px 40px rgba(80,50,20,.16);
  --p-kb:#D3D4D9;--p-key:#FFFFFF;--p-key2:#ABB0BA;
+ /* свечение фона: два пятна, размытие, прозрачность; включается html[data-glow] */
+ --p-glow-a:#F2A93B;--p-glow-a-op:.26;--p-glow-b:#2B6E47;--p-glow-b-op:.1;--p-glow-blur:90px;
 }
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]){
  --p-bg:#1A1613;--p-card:#241F1A;--p-card2:#2C251F;--p-line:#3A3129;--p-sep:#2F2822;
@@ -50,6 +52,7 @@
  --p-error:#FF8A7A;--p-onError:#1A1613;--p-errorSoft:#3B2420;
  --p-info:#86BFE6;--p-infoSoft:#1F2C35;
  --p-scrim:rgba(8,6,5,.62);--p-shadow:0 8px 24px rgba(0,0,0,.3);--p-shadow-sheet:0 -12px 40px rgba(0,0,0,.5);
+ --p-glow-a:#F2B04A;--p-glow-a-op:.16;--p-glow-b:#2B6E47;--p-glow-b-op:.38;--p-glow-blur:90px;
  --p-kb:#2A2622;--p-key:#46403A;--p-key2:#35302B;
 }}
 :root[data-theme=dark]{
@@ -62,6 +65,9 @@
  --p-error:#FF8A7A;--p-onError:#1A1613;--p-errorSoft:#3B2420;
  --p-info:#86BFE6;--p-infoSoft:#1F2C35;
  --p-scrim:rgba(8,6,5,.62);--p-shadow:0 8px 24px rgba(0,0,0,.3);--p-shadow-sheet:0 -12px 40px rgba(0,0,0,.5);
+ --p-glow-a:#F2B04A;--p-glow-a-op:.16;--p-glow-b:#2B6E47;--p-glow-b-op:.38;--p-glow-blur:90px;
  --p-kb:#2A2622;--p-key:#46403A;--p-key2:#35302B;
 }
+/* «Уменьшение прозрачности» iOS — фон ровный, без свечения */
+@media (prefers-reduced-transparency:reduce){:root{--p-glow-a-op:0;--p-glow-b-op:0}}
 @media (prefers-reduced-motion:reduce){:root{--p-d-fast:0ms;--p-d-base:0ms;--p-d-slow:0ms;--p-d-sheet:0ms}}

@@ -256,3 +256,11 @@ body{font-family:var(--p-font-ui);--sw:1.8}
 .queue .i{width:13px;height:13px}
 .pa .card.err{box-shadow:inset 0 0 0 1px var(--line)}
 .cmp .f.dis{opacity:.7}
+
+/* ===== свечение фона (html[data-glow]) — два размытых пятна за контентом ===== */
+html[data-glow] .scr{isolation:isolate}
+html[data-glow] .scr::before,html[data-glow] .scr::after{content:"";position:absolute;z-index:-1;border-radius:50%;pointer-events:none;filter:blur(var(--p-glow-blur))}
+html[data-glow] .scr::before{width:115%;height:52%;right:-45%;top:-16%;background:var(--p-glow-a);opacity:var(--p-glow-a-op)}
+html[data-glow] .scr::after{width:105%;height:50%;left:-55%;bottom:-8%;background:var(--p-glow-b);opacity:var(--p-glow-b-op)}
+html[data-glow] .dock,html[data-glow] .hd{background:transparent}
+@media (prefers-reduced-transparency:reduce){html[data-glow] .scr::before,html[data-glow] .scr::after{display:none}}

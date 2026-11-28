@@ -1,0 +1,32 @@
+/* Parrlo v3 · палитра «Индиго» (проба 28.11). Подключается ПОСЛЕ tokens.css.
+   Исходная палитра: #1E1B4B · #4338CA · #6366F1 · #A5B4FC · #E0E7FF · #F8FAFF
+   Главная кнопка: светлая — #4338CA + белый (7,9:1); тёмная — #5F62F0 (≈#6366F1, чуть темнее для 4,5:1) + белый. */
+:root{
+ --p-bg:#F8FAFF;--p-card:#FFFFFF;--p-card2:#E0E7FF;--p-line:#CDD5F5;--p-sep:#E6EBFB;
+ --p-text:#1E1B4B;--p-text2:#4B4F7A;--p-text3:#6B70A0;
+ --p-leaf:#4338CA;--p-onLeaf:#FFFFFF;--p-leafSoft:#E0E7FF;
+ --p-sun:#4338CA;--p-onSun:#FFFFFF;--p-sunSoft:#C7D2FE;
+ --p-bubbleOwn:#4338CA;--p-onBubbleOwn:#FFFFFF;--p-bubbleOther:#E0E7FF;--p-onBubbleOther:#1E1B4B;
+ --p-warn:#8A5300;--p-warnSoft:#FCEBCB;
+ --p-error:#B3261E;--p-onError:#FFFFFF;--p-errorSoft:#FBE3DF;
+ --p-info:#4338CA;--p-infoSoft:#E0E7FF;
+ --p-scrim:rgba(30,27,75,.42);--p-shadow:0 8px 24px rgba(67,56,202,.08);--p-shadow-sheet:0 -12px 40px rgba(30,27,75,.16);
+ --p-kb:#D4D6DE;--p-key:#FFFFFF;--p-key2:#ADB1C2;
+ /* свечение */
+ --p-glow-a:#A5B4FC;--p-glow-a-op:.5;--p-glow-b:#6366F1;--p-glow-b-op:.16;--p-glow-blur:90px;
+}
+:root[data-theme=dark]{
+ --p-bg:#13112E;--p-card:#1E1B4B;--p-card2:#272463;--p-line:#34307A;--p-sep:#232058;
+ --p-text:#F8FAFF;--p-text2:#A5B4FC;--p-text3:#7A7FC0;
+ --p-leaf:#A5B4FC;--p-onLeaf:#13112E;--p-leafSoft:#272463;
+ --p-sun:#5F62F0;--p-onSun:#FFFFFF;--p-sunSoft:#34307A;
+ --p-bubbleOwn:#4338CA;--p-onBubbleOwn:#F8FAFF;--p-bubbleOther:#272463;--p-onBubbleOther:#F8FAFF;
+ --p-warn:#F2B04A;--p-warnSoft:#3A3126;
+ --p-error:#FF8A7A;--p-onError:#13112E;--p-errorSoft:#3B2433;
+ --p-info:#A5B4FC;--p-infoSoft:#272463;
+ --p-scrim:rgba(8,7,20,.62);--p-shadow:0 8px 24px rgba(0,0,0,.35);--p-shadow-sheet:0 -12px 40px rgba(0,0,0,.5);
+ --p-kb:#1A1840;--p-key:#34307A;--p-key2:#272463;
+ --p-glow-a:#6366F1;--p-glow-a-op:.4;--p-glow-b:#4338CA;--p-glow-b-op:.45;--p-glow-blur:90px;
+}
+.trn .pb.a{background:#C7D2FE;color:#1E1B4B}
+:root[data-theme=dark] .trn .pb.a{background:#A5B4FC;color:#13112E}
