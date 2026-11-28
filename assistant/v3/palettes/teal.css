@@ -1,0 +1,30 @@
+/* Parrlo v3 · палитра «Бирюза» (проба 28.11). Подключается ПОСЛЕ tokens.css и переопределяет только цвета.
+   Исходная палитра: #0F4C5C · #187C81 · #2A9D8F · #A8DADC · #E0F7F4 · #F7FFFD
+   Главная кнопка: светлая — #0F4C5C + белый; тёмная — #2A9D8F + тёмный текст. Контраст — check.py */
+:root{
+ --p-bg:#F7FFFD;--p-card:#FFFFFF;--p-card2:#E0F7F4;--p-line:#C6E6E2;--p-sep:#E2F2F0;
+ --p-text:#0B2E36;--p-text2:#3E6168;--p-text3:#6E9096;
+ --p-leaf:#146B70;--p-onLeaf:#FFFFFF;--p-leafSoft:#E0F7F4;
+ --p-sun:#0F4C5C;--p-onSun:#FFFFFF;--p-sunSoft:#A8DADC;
+ --p-bubbleOwn:#187C81;--p-onBubbleOwn:#FFFFFF;--p-bubbleOther:#E0F7F4;--p-onBubbleOther:#0B2E36;
+ --p-warn:#8A5300;--p-warnSoft:#FCEBCB;
+ --p-error:#B3261E;--p-onError:#FFFFFF;--p-errorSoft:#FBE3DF;
+ --p-info:#0F4C5C;--p-infoSoft:#E0F7F4;
+ --p-scrim:rgba(11,46,54,.42);--p-shadow:0 8px 24px rgba(15,76,92,.08);--p-shadow-sheet:0 -12px 40px rgba(15,76,92,.16);
+ --p-kb:#D3D7D9;--p-key:#FFFFFF;--p-key2:#AAB3B6;
+}
+:root[data-theme=dark]{
+ --p-bg:#082A33;--p-card:#0E3A45;--p-card2:#134653;--p-line:#1E5866;--p-sep:#154452;
+ --p-text:#F7FFFD;--p-text2:#A8DADC;--p-text3:#6E9AA0;
+ --p-leaf:#A8DADC;--p-onLeaf:#082A33;--p-leafSoft:#0F4C5C;
+ --p-sun:#2A9D8F;--p-onSun:#082A33;--p-sunSoft:#0F4C5C;
+ --p-bubbleOwn:#187C81;--p-onBubbleOwn:#F7FFFD;--p-bubbleOther:#134653;--p-onBubbleOther:#F7FFFD;
+ --p-warn:#F2B04A;--p-warnSoft:#3A3520;
+ --p-error:#FF8A7A;--p-onError:#082A33;--p-errorSoft:#3B2A2A;
+ --p-info:#A8DADC;--p-infoSoft:#0F4C5C;
+ --p-scrim:rgba(3,16,20,.62);--p-shadow:0 8px 24px rgba(0,0,0,.3);--p-shadow-sheet:0 -12px 40px rgba(0,0,0,.5);
+ --p-kb:#0B2F38;--p-key:#1E5866;--p-key2:#134653;
+}
+/* в Бирюзе обе кнопки Переводчика иначе сливаются (два тёмных бирюзовых): «Я говорю» — светлая #A8DADC */
+.trn .pb.a{background:#A8DADC;color:#0B2E36}
+:root[data-theme=dark] .trn .pb.a{background:#A8DADC;color:#082A33}

@@ -1,0 +1,31 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><title>Parrlo v3 · сравнение палитр</title><link rel="stylesheet" href="../tokens.css">
+<style>*{box-sizing:border-box;margin:0}body{background:#E6E9E8;color:#1E2628;font:400 15px/1.45 var(--p-font-ui);padding:40px;display:inline-block}
+h1{font:600 38px/1.15 var(--p-font-voice)}p.s{color:#56625F;margin:6px 0 24px;font-size:17px;max-width:1500px}
+.hd{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-bottom:26px}
+.pal{border-radius:24px;padding:20px 22px;background:#fff}
+.pal h2{font:600 24px/1.2 var(--p-font-voice);margin-bottom:4px}.pal p{color:#56625F;font-size:14px;margin-bottom:12px}
+.sw{display:flex;gap:6px}.sw div{flex:1;height:52px;border-radius:12px;display:flex;align-items:flex-end;padding:5px 7px;font:600 10.5px ui-monospace,Menlo,monospace;box-shadow:inset 0 0 0 1px rgba(0,0,0,.08)}
+.btns{display:flex;gap:10px;margin-top:12px;align-items:center;flex-wrap:wrap}.btns span{height:40px;border-radius:20px;padding:0 18px;display:inline-flex;align-items:center;font:600 14px var(--p-font-ui)}
+.row{display:flex;gap:16px;align-items:flex-start;margin-bottom:22px}
+.lab{writing-mode:vertical-rl;transform:rotate(180deg);font:600 13px var(--p-font-ui);letter-spacing:.1em;text-transform:uppercase;color:#56625F;align-self:center}
+.grp{display:flex;gap:14px;padding:14px;border-radius:30px}
+.grp.s{background:#F1E7D6}.grp.t{background:#D3EEEA}
+figure{margin:0}img{display:block;width:280px;border-radius:24px;box-shadow:0 0 0 5px #14110F,0 12px 26px rgba(0,0,0,.22)}figcaption{text-align:center;font:600 12px var(--p-font-ui);margin-top:10px;color:#3a4442}
+.gt{font:600 15px var(--p-font-voice);margin:0 0 8px 4px}
+</style></head><body>
+<h1>«Собеседник»: Шафран (утверждён) и Бирюза (проба)</h1>
+<p class="s">Одинаковые экраны, шрифты и формы — меняется только файл палитры (palettes/&lt;имя&gt;.css). iPhone 17 Pro Max, светлая тема сверху, тёмная снизу. Контраст текста считает palettes/check.py.</p>
+<div class="hd">
+<div class="pal"><h2>Шафран · v3</h2><p>Тёплая бумага, лист из знака, шафран из клюва. 42 пары, все проходят · минимум текста <b>4,69</b>:1</p>
+<div class="sw"><div style="background:#FAF5EC">#FAF5EC</div><div style="background:#F3EADB">#F3EADB</div><div style="background:#2B6E47;color:#fff">#2B6E47</div><div style="background:#F2A93B">#F2A93B</div><div style="background:#2A2119;color:#fff">#2A2119</div><div style="background:#1A1613;color:#fff">#1A1613</div></div>
+<div class="btns"><span style="background:#F2A93B;color:#2A2119">Ответить</span><span style="background:#1A1613;color:#1A1613;padding:0 6px"><span style="background:#F2B04A;color:#1A1613">Ответить</span></span><span style="color:#2B6E47">Подробнее</span></div></div>
+<div class="pal"><h2>Бирюза · проба</h2><p>#0F4C5C · #187C81 · #2A9D8F · #A8DADC · #E0F7F4 · #F7FFFD. 42 пары, все проходят · минимум текста <b>4,55</b>:1</p>
+<div class="sw"><div style="background:#F7FFFD">#F7FFFD</div><div style="background:#E0F7F4">#E0F7F4</div><div style="background:#A8DADC">#A8DADC</div><div style="background:#2A9D8F">#2A9D8F</div><div style="background:#187C81;color:#fff">#187C81</div><div style="background:#0F4C5C;color:#fff">#0F4C5C</div></div>
+<div class="btns"><span style="background:#0F4C5C;color:#fff">Ответить</span><span style="background:#082A33;padding:0 6px"><span style="background:#2A9D8F;color:#082A33">Ответить</span></span><span style="color:#146B70">Подробнее</span><span style="font-size:12px;color:#56625F;font-weight:400;padding:0">#146B70 и #082A33 — затемнённые оттенки палитры для контраста</span></div></div>
+</div>
+<div id="g"></div>
+<script>
+const S=[['home','Лента'],['translator','Переводчик'],['about','Что Parrlo обо мне знает']];
+fetch('contrast-saffron.json').catch(()=>{});
+document.getElementById('g').innerHTML=['light','dark'].map(t=>`<div class="row"><span class="lab">${t==='light'?'Светлая':'Тёмная'}</span>${[['saffron','s','Шафран'],['teal','t','Бирюза']].map(([p,c,n])=>`<div><p class="gt">${n}</p><div class="grp ${c}">${S.map(([s,l])=>`<figure><img src="../png/pal-${p}-${s}-${t}.png"><figcaption>${l}</figcaption></figure>`).join('')}</div></div>`).join('')}</div>`).join('');
+</script></body></html>
