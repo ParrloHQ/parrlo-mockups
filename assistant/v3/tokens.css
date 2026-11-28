@@ -1,4 +1,4 @@
-/* Parrlo · брендбук v3 «Собеседник» · токены. Тема — по настройке iPhone: [data-theme=light|dark] или prefers-color-scheme. */
+/* Parrlo · брендбук v4 «Собеседник · Бирюза» · токены (основная палитра — Бирюза, свечение включено; Шафран — palettes/saffron.css). Тема — по настройке iPhone: [data-theme=light|dark] или prefers-color-scheme. */
 @font-face{font-family:Onest;font-weight:100 900;font-display:swap;src:url(../directions/fonts/onest-cyrillic-wght-normal.woff2) format("woff2");unicode-range:U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
 @font-face{font-family:Onest;font-weight:100 900;font-display:swap;src:url(../directions/fonts/onest-latin-wght-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 @font-face{font-family:Literata;font-weight:200 900;font-display:swap;src:url(../directions/fonts/literata-cyrillic-wght-normal.woff2) format("woff2");unicode-range:U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
@@ -28,45 +28,45 @@
  /* анимация */
  --p-ease:cubic-bezier(.2,.8,.2,1);--p-ease-out:cubic-bezier(0,0,.2,1);--p-ease-spring:cubic-bezier(.34,1.4,.64,1);
  --p-d-fast:120ms;--p-d-base:200ms;--p-d-slow:320ms;--p-d-sheet:420ms;
- /* светлая тема (по умолчанию) */
- --p-bg:#FAF5EC;--p-card:#FFFDF8;--p-card2:#F3EADB;--p-line:#EADFCB;--p-sep:#F0E7D8;
- --p-text:#2A2119;--p-text2:#6F6253;--p-text3:#8C7E6F;
- --p-leaf:#2B6E47;--p-onLeaf:#FFFFFF;--p-leafSoft:#E4EFE3;
- --p-sun:#F2A93B;--p-onSun:#2A2119;--p-sunSoft:#FCEBCB;
- --p-bubbleOwn:#2B6E47;--p-onBubbleOwn:#FFFFFF;--p-bubbleOther:#F3EADB;--p-onBubbleOther:#2A2119;
+  /* светлая тема — палитра «Бирюза» (основная с 28.11) */
+ --p-bg:#F7FFFD;--p-card:#FFFFFF;--p-card2:#E0F7F4;--p-line:#C6E6E2;--p-sep:#E2F2F0;
+ --p-text:#0B2E36;--p-text2:#3E6168;--p-text3:#6E9096;
+ --p-leaf:#146B70;--p-onLeaf:#FFFFFF;--p-leafSoft:#E0F7F4;
+ --p-sun:#0F4C5C;--p-onSun:#FFFFFF;--p-sunSoft:#A8DADC;
+ --p-bubbleOwn:#187C81;--p-onBubbleOwn:#FFFFFF;--p-bubbleOther:#E0F7F4;--p-onBubbleOther:#0B2E36;
  --p-warn:#8A5300;--p-warnSoft:#FCEBCB;
  --p-error:#B3261E;--p-onError:#FFFFFF;--p-errorSoft:#FBE3DF;
- --p-info:#2D6E99;--p-infoSoft:#E3EEF6;
- --p-scrim:rgba(42,33,25,.42);--p-shadow:0 8px 24px rgba(80,50,20,.08);--p-shadow-sheet:0 -12px 40px rgba(80,50,20,.16);
- --p-kb:#D3D4D9;--p-key:#FFFFFF;--p-key2:#ABB0BA;
- /* свечение фона: два пятна, размытие, прозрачность; включается html[data-glow] */
- --p-glow-a:#F2A93B;--p-glow-a-op:.26;--p-glow-b:#2B6E47;--p-glow-b-op:.1;--p-glow-blur:90px;
+ --p-info:#0F4C5C;--p-infoSoft:#E0F7F4;
+ --p-scrim:rgba(11,46,54,.42);--p-shadow:0 8px 24px rgba(15,76,92,.08);--p-shadow-sheet:0 -12px 40px rgba(15,76,92,.16);
+ --p-kb:#D3D7D9;--p-key:#FFFFFF;--p-key2:#AAB3B6;
+ /* свечение фона: два пятна, размытие, прозрачность; включено по умолчанию (html[data-glow]) */
+ --p-glow-a:#A8DADC;--p-glow-a-op:.55;--p-glow-b:#2A9D8F;--p-glow-b-op:.2;--p-glow-blur:90px;
 }
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]){
- --p-bg:#1A1613;--p-card:#241F1A;--p-card2:#2C251F;--p-line:#3A3129;--p-sep:#2F2822;
- --p-text:#F3EADF;--p-text2:#A8998A;--p-text3:#7A6D61;
- --p-leaf:#7FCB98;--p-onLeaf:#1A1613;--p-leafSoft:#22301F;
- --p-sun:#F2B04A;--p-onSun:#1A1613;--p-sunSoft:#3A2C17;
- --p-bubbleOwn:#2F6B47;--p-onBubbleOwn:#F3EADF;--p-bubbleOther:#2C251F;--p-onBubbleOther:#F3EADF;
- --p-warn:#F2B04A;--p-warnSoft:#3A2C17;
- --p-error:#FF8A7A;--p-onError:#1A1613;--p-errorSoft:#3B2420;
- --p-info:#86BFE6;--p-infoSoft:#1F2C35;
- --p-scrim:rgba(8,6,5,.62);--p-shadow:0 8px 24px rgba(0,0,0,.3);--p-shadow-sheet:0 -12px 40px rgba(0,0,0,.5);
- --p-glow-a:#F2B04A;--p-glow-a-op:.16;--p-glow-b:#2B6E47;--p-glow-b-op:.38;--p-glow-blur:90px;
- --p-kb:#2A2622;--p-key:#46403A;--p-key2:#35302B;
+ --p-bg:#082A33;--p-card:#0E3A45;--p-card2:#134653;--p-line:#1E5866;--p-sep:#154452;
+ --p-text:#F7FFFD;--p-text2:#A8DADC;--p-text3:#6E9AA0;
+ --p-leaf:#A8DADC;--p-onLeaf:#082A33;--p-leafSoft:#0F4C5C;
+ --p-sun:#2A9D8F;--p-onSun:#082A33;--p-sunSoft:#0F4C5C;
+ --p-bubbleOwn:#187C81;--p-onBubbleOwn:#F7FFFD;--p-bubbleOther:#134653;--p-onBubbleOther:#F7FFFD;
+ --p-warn:#F2B04A;--p-warnSoft:#3A3520;
+ --p-error:#FF8A7A;--p-onError:#082A33;--p-errorSoft:#3B2A2A;
+ --p-info:#A8DADC;--p-infoSoft:#0F4C5C;
+ --p-scrim:rgba(3,16,20,.62);--p-shadow:0 8px 24px rgba(0,0,0,.3);--p-shadow-sheet:0 -12px 40px rgba(0,0,0,.5);
+ --p-kb:#0B2F38;--p-key:#1E5866;--p-key2:#134653;
+ --p-glow-a:#2A9D8F;--p-glow-a-op:.3;--p-glow-b:#187C81;--p-glow-b-op:.4;--p-glow-blur:90px;
 }}
 :root[data-theme=dark]{
- --p-bg:#1A1613;--p-card:#241F1A;--p-card2:#2C251F;--p-line:#3A3129;--p-sep:#2F2822;
- --p-text:#F3EADF;--p-text2:#A8998A;--p-text3:#7A6D61;
- --p-leaf:#7FCB98;--p-onLeaf:#1A1613;--p-leafSoft:#22301F;
- --p-sun:#F2B04A;--p-onSun:#1A1613;--p-sunSoft:#3A2C17;
- --p-bubbleOwn:#2F6B47;--p-onBubbleOwn:#F3EADF;--p-bubbleOther:#2C251F;--p-onBubbleOther:#F3EADF;
- --p-warn:#F2B04A;--p-warnSoft:#3A2C17;
- --p-error:#FF8A7A;--p-onError:#1A1613;--p-errorSoft:#3B2420;
- --p-info:#86BFE6;--p-infoSoft:#1F2C35;
- --p-scrim:rgba(8,6,5,.62);--p-shadow:0 8px 24px rgba(0,0,0,.3);--p-shadow-sheet:0 -12px 40px rgba(0,0,0,.5);
- --p-glow-a:#F2B04A;--p-glow-a-op:.16;--p-glow-b:#2B6E47;--p-glow-b-op:.38;--p-glow-blur:90px;
- --p-kb:#2A2622;--p-key:#46403A;--p-key2:#35302B;
+ --p-bg:#082A33;--p-card:#0E3A45;--p-card2:#134653;--p-line:#1E5866;--p-sep:#154452;
+ --p-text:#F7FFFD;--p-text2:#A8DADC;--p-text3:#6E9AA0;
+ --p-leaf:#A8DADC;--p-onLeaf:#082A33;--p-leafSoft:#0F4C5C;
+ --p-sun:#2A9D8F;--p-onSun:#082A33;--p-sunSoft:#0F4C5C;
+ --p-bubbleOwn:#187C81;--p-onBubbleOwn:#F7FFFD;--p-bubbleOther:#134653;--p-onBubbleOther:#F7FFFD;
+ --p-warn:#F2B04A;--p-warnSoft:#3A3520;
+ --p-error:#FF8A7A;--p-onError:#082A33;--p-errorSoft:#3B2A2A;
+ --p-info:#A8DADC;--p-infoSoft:#0F4C5C;
+ --p-scrim:rgba(3,16,20,.62);--p-shadow:0 8px 24px rgba(0,0,0,.3);--p-shadow-sheet:0 -12px 40px rgba(0,0,0,.5);
+ --p-kb:#0B2F38;--p-key:#1E5866;--p-key2:#134653;
+ --p-glow-a:#2A9D8F;--p-glow-a-op:.3;--p-glow-b:#187C81;--p-glow-b-op:.4;--p-glow-blur:90px;
 }
 /* «Уменьшение прозрачности» iOS — фон ровный, без свечения */
 @media (prefers-reduced-transparency:reduce){:root{--p-glow-a-op:0;--p-glow-b-op:0}}
