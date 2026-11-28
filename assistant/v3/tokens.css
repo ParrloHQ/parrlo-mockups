@@ -1,0 +1,67 @@
+/* Parrlo · брендбук v3 «Собеседник» · токены. Тема — по настройке iPhone: [data-theme=light|dark] или prefers-color-scheme. */
+@font-face{font-family:Onest;font-weight:100 900;font-display:swap;src:url(../directions/fonts/onest-cyrillic-wght-normal.woff2) format("woff2");unicode-range:U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:Onest;font-weight:100 900;font-display:swap;src:url(../directions/fonts/onest-latin-wght-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:Literata;font-weight:200 900;font-display:swap;src:url(../directions/fonts/literata-cyrillic-wght-normal.woff2) format("woff2");unicode-range:U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
+@font-face{font-family:Literata;font-weight:200 900;font-display:swap;src:url(../directions/fonts/literata-latin-wght-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+:root{
+ /* шрифты */
+ --p-font-voice:Literata,Georgia,serif;   /* голос Parrlo: заголовки, приветствие, портрет */
+ --p-font-ui:Onest,system-ui,sans-serif;  /* интерфейс */
+ /* шкала: размер/интерлиньяж */
+ --p-t-display:600 34px/40px var(--p-font-voice);
+ --p-t-title1:600 28px/34px var(--p-font-voice);
+ --p-t-title2:600 22px/28px var(--p-font-voice);
+ --p-t-letter:400 19px/30px var(--p-font-voice);
+ --p-t-headline:600 17px/22px var(--p-font-ui);
+ --p-t-body:400 17px/24px var(--p-font-ui);
+ --p-t-callout:400 16px/22px var(--p-font-ui);
+ --p-t-subhead:400 15px/20px var(--p-font-ui);
+ --p-t-footnote:400 13px/18px var(--p-font-ui);
+ --p-t-caption:600 12px/16px var(--p-font-ui);
+ --p-t-button:600 16px/20px var(--p-font-ui);
+ /* отступы (сетка 4) */
+ --p-s-1:4px;--p-s-2:8px;--p-s-3:12px;--p-s-4:16px;--p-s-5:20px;--p-s-6:24px;--p-s-7:32px;--p-s-8:40px;--p-s-9:56px;
+ /* радиусы */
+ --p-r-tail:6px;--p-r-chip:12px;--p-r-field:16px;--p-r-tile:17px;--p-r-card:22px;--p-r-group:26px;--p-r-sheet:30px;--p-r-pill:999px;
+ /* размеры */
+ --p-touch:44px;--p-btn-h:52px;--p-btn-h-s:38px;--p-tile:48px;--p-icon:24px;--p-icon-stroke:1.8px;
+ /* анимация */
+ --p-ease:cubic-bezier(.2,.8,.2,1);--p-ease-out:cubic-bezier(0,0,.2,1);--p-ease-spring:cubic-bezier(.34,1.4,.64,1);
+ --p-d-fast:120ms;--p-d-base:200ms;--p-d-slow:320ms;--p-d-sheet:420ms;
+ /* светлая тема (по умолчанию) */
+ --p-bg:#FAF5EC;--p-card:#FFFDF8;--p-card2:#F3EADB;--p-line:#EADFCB;--p-sep:#F0E7D8;
+ --p-text:#2A2119;--p-text2:#6F6253;--p-text3:#8C7E6F;
+ --p-leaf:#2B6E47;--p-onLeaf:#FFFFFF;--p-leafSoft:#E4EFE3;
+ --p-sun:#F2A93B;--p-onSun:#2A2119;--p-sunSoft:#FCEBCB;
+ --p-bubbleOwn:#2B6E47;--p-onBubbleOwn:#FFFFFF;--p-bubbleOther:#F3EADB;--p-onBubbleOther:#2A2119;
+ --p-warn:#8A5300;--p-warnSoft:#FCEBCB;
+ --p-error:#B3261E;--p-onError:#FFFFFF;--p-errorSoft:#FBE3DF;
+ --p-info:#2D6E99;--p-infoSoft:#E3EEF6;
+ --p-scrim:rgba(42,33,25,.42);--p-shadow:0 8px 24px rgba(80,50,20,.08);--p-shadow-sheet:0 -12px 40px rgba(80,50,20,.16);
+ --p-kb:#D3D4D9;--p-key:#FFFFFF;--p-key2:#ABB0BA;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){
+ --p-bg:#1A1613;--p-card:#241F1A;--p-card2:#2C251F;--p-line:#3A3129;--p-sep:#2F2822;
+ --p-text:#F3EADF;--p-text2:#A8998A;--p-text3:#7A6D61;
+ --p-leaf:#7FCB98;--p-onLeaf:#1A1613;--p-leafSoft:#22301F;
+ --p-sun:#F2B04A;--p-onSun:#1A1613;--p-sunSoft:#3A2C17;
+ --p-bubbleOwn:#2F6B47;--p-onBubbleOwn:#F3EADF;--p-bubbleOther:#2C251F;--p-onBubbleOther:#F3EADF;
+ --p-warn:#F2B04A;--p-warnSoft:#3A2C17;
+ --p-error:#FF8A7A;--p-onError:#1A1613;--p-errorSoft:#3B2420;
+ --p-info:#86BFE6;--p-infoSoft:#1F2C35;
+ --p-scrim:rgba(8,6,5,.62);--p-shadow:0 8px 24px rgba(0,0,0,.3);--p-shadow-sheet:0 -12px 40px rgba(0,0,0,.5);
+ --p-kb:#2A2622;--p-key:#46403A;--p-key2:#35302B;
+}}
+:root[data-theme=dark]{
+ --p-bg:#1A1613;--p-card:#241F1A;--p-card2:#2C251F;--p-line:#3A3129;--p-sep:#2F2822;
+ --p-text:#F3EADF;--p-text2:#A8998A;--p-text3:#7A6D61;
+ --p-leaf:#7FCB98;--p-onLeaf:#1A1613;--p-leafSoft:#22301F;
+ --p-sun:#F2B04A;--p-onSun:#1A1613;--p-sunSoft:#3A2C17;
+ --p-bubbleOwn:#2F6B47;--p-onBubbleOwn:#F3EADF;--p-bubbleOther:#2C251F;--p-onBubbleOther:#F3EADF;
+ --p-warn:#F2B04A;--p-warnSoft:#3A2C17;
+ --p-error:#FF8A7A;--p-onError:#1A1613;--p-errorSoft:#3B2420;
+ --p-info:#86BFE6;--p-infoSoft:#1F2C35;
+ --p-scrim:rgba(8,6,5,.62);--p-shadow:0 8px 24px rgba(0,0,0,.3);--p-shadow-sheet:0 -12px 40px rgba(0,0,0,.5);
+ --p-kb:#2A2622;--p-key:#46403A;--p-key2:#35302B;
+}
+@media (prefers-reduced-motion:reduce){:root{--p-d-fast:0ms;--p-d-base:0ms;--p-d-slow:0ms;--p-d-sheet:0ms}}
