@@ -30,7 +30,7 @@
  --p-d-fast:120ms;--p-d-base:200ms;--p-d-slow:320ms;--p-d-sheet:420ms;
   /* светлая тема — палитра «Бирюза» (основная с 28.11) */
  --p-bg:#F7FFFD;--p-card:#FFFFFF;--p-card2:#E0F7F4;--p-line:#C6E6E2;--p-sep:#E2F2F0;
- --p-text:#0B2E36;--p-text2:#3E6168;--p-text3:#6E9096;
+ --p-text:#0B2E36;--p-text2:#3E6168;--p-text3:#486A70;
  --p-leaf:#146B70;--p-onLeaf:#FFFFFF;--p-leafSoft:#E0F7F4;
  --p-sun:#0F4C5C;--p-onSun:#FFFFFF;--p-sunSoft:#A8DADC;
  --p-bubbleOwn:#187C81;--p-onBubbleOwn:#FFFFFF;--p-bubbleOther:#E0F7F4;--p-onBubbleOther:#0B2E36;
@@ -44,7 +44,7 @@
 }
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]){
  --p-bg:#082A33;--p-card:#0E3A45;--p-card2:#134653;--p-line:#1E5866;--p-sep:#154452;
- --p-text:#F7FFFD;--p-text2:#A8DADC;--p-text3:#6E9AA0;
+ --p-text:#F7FFFD;--p-text2:#A8DADC;--p-text3:#97BCC1;
  --p-leaf:#A8DADC;--p-onLeaf:#082A33;--p-leafSoft:#0F4C5C;
  --p-sun:#2A9D8F;--p-onSun:#082A33;--p-sunSoft:#0F4C5C;
  --p-bubbleOwn:#187C81;--p-onBubbleOwn:#F7FFFD;--p-bubbleOther:#134653;--p-onBubbleOther:#F7FFFD;
@@ -57,7 +57,7 @@
 }}
 :root[data-theme=dark]{
  --p-bg:#082A33;--p-card:#0E3A45;--p-card2:#134653;--p-line:#1E5866;--p-sep:#154452;
- --p-text:#F7FFFD;--p-text2:#A8DADC;--p-text3:#6E9AA0;
+ --p-text:#F7FFFD;--p-text2:#A8DADC;--p-text3:#97BCC1;
  --p-leaf:#A8DADC;--p-onLeaf:#082A33;--p-leafSoft:#0F4C5C;
  --p-sun:#2A9D8F;--p-onSun:#082A33;--p-sunSoft:#0F4C5C;
  --p-bubbleOwn:#187C81;--p-onBubbleOwn:#F7FFFD;--p-bubbleOther:#134653;--p-onBubbleOther:#F7FFFD;
