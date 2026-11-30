@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Parrlo · M3.6 · память и данные</title><meta name="robots" content="noindex,nofollow">
+<link rel="stylesheet" href="tokens.css">
+<style>*{box-sizing:border-box}body{margin:0;background:var(--p-bg);color:var(--p-text);font:400 16px/1.5 var(--p-font-ui);padding:32px 16px 80px}main{max-width:1240px;margin:0 auto}
+h1{font:600 36px/1.15 var(--p-font-voice);margin:0 0 8px}p{color:var(--p-text2);max-width:780px}a{color:var(--p-leaf)}.l{display:flex;gap:12px;margin:16px 0}.l a{padding:6px 14px;border-radius:99px;box-shadow:inset 0 0 0 1px var(--p-line);text-decoration:none}.l a.on{background:var(--p-text);color:var(--p-bg)}
+.grid{display:flex;flex-wrap:wrap;gap:28px 22px}figure{margin:0;width:330px}.pair{display:flex;gap:6px;align-items:flex-end}img{display:block;border-radius:14px;box-shadow:0 0 0 1px var(--p-line)}img.se{width:72px}img.pm{width:88px}
+figcaption{margin-top:10px;font-size:14px;color:var(--p-text2)}figcaption b{display:block;color:var(--p-text);font:600 16px/1.3 var(--p-font-voice)}</style></head>
+<body><main><h1>M3.6 · «Что Parrlo обо мне знает» и «Мои данные»</h1>
+<p>Кадры <code>mem--m36-*</code>. На карточке: SE светлая · SE тёмная · Pro Max светлая · Pro Max тёмная. Каналы — только Переводчик и Документы. <a href="TEXTS-M36.md">Тексты ru/es/en</a> · <a href="index.html">Все экраны</a></p>
+<div class="l" id="l"></div><div class="grid" id="g"></div></main>
+<script>
+const S=[["portrait", "1 · Портрет: только разделы с фактами"], ["portrait-empty", "1b · Портрет: пусто"], ["fact-src", "2 · Факт: откуда я знаю"], ["fact-edit", "2b · Факт: исправить"], ["data", "3 · Мои данные: по дням"], ["data-search", "3b · Поиск по слову"], ["filter-channels", "3c · Фильтр «Каналы»"], ["filter-dates", "3d · Фильтр «Даты»"], ["export", "4 · Выгрузка: подготовить"], ["export-busy", "4b · Выгрузка: готовлю"], ["export-ready", "4c · Файл готов"], ["export-share", "4d · Системный лист «Поделиться»"], ["delete", "5 · Удалить всё · шаг 1: что удалю"], ["delete-confirm", "5b · Удалить всё · шаг 2: подтверждение"], ["receipt", "6 · Квитанция · «Сохранить PDF»"], ["off", "7 · Память пока недоступна"]];
+const q=new URLSearchParams(location.search),lg=q.get('l')||'ru';
+document.getElementById('l').innerHTML=['ru','es','en'].map(x=>`<a class="${x===lg?'on':''}" href="?l=${x}">${x}</a>`).join('');
+const sfx=lg==='ru'?'':'--'+lg,dir=lg==='ru'?'png-v4/':'png-v4/i18n/';
+document.getElementById('g').innerHTML=S.map(([s,t])=>`<figure><div class="pair">${['se--light','se--dark','pm--light','pm--dark'].map(v=>`<a href="app.html?s=mem--m36-${s}&d=${v.split('--')[0]}&t=${v.split('--')[1]}&l=${lg}"><img class="${v.split('--')[0]}" src="${dir}mem--m36-${s}--${v}${sfx}.png" loading="lazy" alt="${t}"></a>`).join('')}</div><figcaption><b>${t}</b><code>mem--m36-${s}</code></figcaption></figure>`).join('');
+</script></body></html>

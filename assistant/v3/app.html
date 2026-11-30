@@ -10,6 +10,7 @@
 <link rel="stylesheet" href="tokens.css">
 <link rel="stylesheet" href="v3.css">
 <link rel="stylesheet" href="m33.css">
+<link rel="stylesheet" href="m36.css">
 <script>/* палитра: ?p=teal → palettes/teal.css поверх токенов */(function(){var p=new URLSearchParams(location.search).get('p');if(p&&/^[a-z0-9-]+$/.test(p))document.write('<link rel="stylesheet" href="palettes/'+p+'.css">')})()</script>
 </head>
 <body>
@@ -619,6 +620,9 @@
  <div class="home"><i></i></div>
 </section>
 
+<!-- ===================== M3.6 · ПАМЯТЬ И ДАННЫЕ (mem--m36-*, собирается m36.js) ===================== -->
+<section class="scr" id="s-m6"></section>
+
 <!-- ===================== НЕТ СЕТИ ===================== -->
 <section class="scr" id="s-offline">
  <div class="nav ln"><span class="ib bk"><svg class="i l"><use href="#back"/></svg></span>
@@ -639,9 +643,11 @@
 </section>
 
 <script src="m33.js"></script>
+<script src="m36.js"></script>
 <script>
 // состояние: ?s=<экран>&d=se|pm (iPhone SE 375×667 / 17 Pro Max 440×956)
 const STATES={
+ 'mem--m36-portrait':['m6','portrait'],'mem--m36-portrait-empty':['m6','portrait-empty'],'mem--m36-fact-src':['m6','fact-src'],'mem--m36-fact-edit':['m6','fact-edit'],'mem--m36-data':['m6','data'],'mem--m36-data-search':['m6','data-search'],'mem--m36-filter-channels':['m6','filter-channels'],'mem--m36-filter-dates':['m6','filter-dates'],'mem--m36-export':['m6','export'],'mem--m36-export-busy':['m6','export-busy'],'mem--m36-export-ready':['m6','export-ready'],'mem--m36-export-share':['m6','export-share'],'mem--m36-delete':['m6','delete'],'mem--m36-delete-confirm':['m6','delete-confirm'],'mem--m36-receipt':['m6','receipt'],'mem--m36-off':['m6','off'],
  'home':['home'],'translator':['tr'],'wa':['wa'],'wa-kb':['wa-kb'],'docs':['docs'],
  'about':['about'],'about-fact':['about','fact'],
  'data':['data'],'data-export':['data','export'],'data-delete':['data','delete'],
@@ -663,6 +669,7 @@ scr.insertAdjacentHTML('afterbegin',sbHTML);
 scr.querySelectorAll('.ovl').forEach(o=>o.style.display=o.dataset.ov===st[1]?'block':'none');
 if(st[1]==='fact')scr.querySelector('.fact.target').classList.add('sel');
 M33(scr,st,dev,q.get('l')||'ru');
+if(st[0]==='m6')M36(scr,st,dev,q.get('l')||'ru',theme);
 // неразрывный пробел после коротких слов — без висячих предлогов и союзов
 const SHORT=/(^|[\s«(—])(в|во|с|со|к|ко|о|об|и|а|у|я|на|по|до|из|за|не|ни|от|без|для|при|про|что|как|или|но|ты|его|её|это|все|всё|раз|в|—)\s/gi;
 const w=document.createTreeWalker(scr,NodeFilter.SHOW_TEXT);let n;
