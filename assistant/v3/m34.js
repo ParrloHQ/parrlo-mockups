@@ -4,7 +4,7 @@ Object.assign(T,{
  /* приветствие (В1): честное, без дел и кнопок */
  'm34.g.name':['Доброе утро, Анна','Buenos días, Ana','Good morning, Anna'],
  'm34.g.noname':['Доброе утро','Buenos días','Good morning'],
- 'm34.g.line':['Я здесь, когда нужно поговорить на другом языке.','Aquí estoy para cuando necesites hablar en otro idioma.','I’m here when you need to speak another language.'],
+ 'm34.g.line':['Я здесь, когда нужно поговорить на другом\u00a0языке.','Aquí estoy para cuando necesites hablar en otro\u00a0idioma.','I’m here when you need to speak another\u00a0language.'],
  /* кнопка (В2) */
  'm34.start':['Начать разговор','Empezar a hablar','Start a conversation'],
  /* лента */
@@ -24,7 +24,7 @@ Object.assign(T,{
  'm34.incs':['Parrlo не запомнит этот разговор','Parrlo no recordará esta conversación','Parrlo won’t remember this conversation'],
  /* пусто */
  'm34.eh':['Здесь пока тихо','Aquí todo está en calma','It’s quiet here'],
- 'm34.ep':['Начни первый разговор — я переведу вслух.','Empieza tu primera conversación: yo traduzco en voz alta.','Start your first conversation — I’ll translate out loud.'],
+ 'm34.ep':['Начни первый разговор — я переведу\u00a0вслух.','Empieza tu primera conversación: yo traduzco en voz\u00a0alta.','Start your first conversation — I’ll translate out\u00a0loud.'],
  /* нет сети */
  'm34.off':['Нет сети. Переводить смогу, когда она появится.','No hay conexión. Podré traducir cuando vuelva.','No connection. I can translate again once it’s back.'],
  'm34.offb':['Нет сети.','No hay conexión.','No connection.'],

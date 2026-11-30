@@ -9,13 +9,14 @@
 .list.v3 .row .t2 p{-webkit-line-clamp:2}
 .list.v3 .row .t2 p.mu{color:var(--sec);font-style:italic}
 .list.v3 .row .t2 p em{font-style:normal}
-.se .list.v3 .row .t2 p{-webkit-line-clamp:1}
+.list.v3 .row .t2 p,.se .list.v3 .row .t2 p{-webkit-line-clamp:2}
 /* «Начать разговор» вместо «Попроси Parrlo…» (В2) */
-.startw{flex:none;margin:auto 16px 0}
+.m34h .list{flex:none}
+.startw{flex:none;margin:auto 16px 0;padding-top:8px}
 .start{height:54px;border-radius:27px;background:var(--p-sun);color:var(--p-onSun);display:flex;align-items:center;justify-content:center;gap:10px;font:var(--p-t-button);font-size:17px;box-shadow:var(--p-shadow)}
 .start .i{width:22px;height:22px}
-.off .start{background:var(--p-card2);color:var(--p-text3);box-shadow:inset 0 0 0 1px var(--line)}
-.se .start{height:46px}.se .startw{margin-top:8px}
+.off .start{background:var(--p-card2);color:var(--p-text3);box-shadow:none}
+.se .start{height:46px}
 .off .offb{margin:0 16px 8px}
 .se .off .offb{margin-bottom:4px}
 /* пустая лента */
@@ -40,3 +41,6 @@
 .m34t .pair span span{height:auto;background:none;box-shadow:none;padding:0;border-radius:0;display:inline}
 .wsh .gi .av2,.wsh .gi .gic{background:var(--p-card)}
 .list.v3 .row .t2 p.mu,.se .list.v3 .row .t2 p.mu{white-space:normal;-webkit-line-clamp:2}
+/* приветствие: без одинокого слова в последней строке */
+.m34h .greet p{text-wrap:balance}
+.m34e .emp p{text-wrap:balance}
