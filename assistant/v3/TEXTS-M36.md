@@ -51,7 +51,7 @@
 | `fe.note` | Исправлю в портрете. Сами записи не изменятся. | Lo corrijo en el retrato. Los registros no cambian. | I’ll fix it in the portrait. The records won’t change. |
 | `fe.save` | Сохранить | Guardar | Save |
 | `d.title` | Мои данные | Mis datos | My data |
-| `d.sub` | 1 284 реплики и 38 документов. Видишь только ты. | 1284 frases y 38 documentos. Solo los ves tú. | 1,284 lines and 38 documents. Only you can see them. |
+| `d.sub` | Данные на серверах в ЕС, зашифрованы отдельным ключом для тебя | Tus datos están en servidores de la UE, cifrados con una clave solo para ti | Your data is on servers in the EU, encrypted with a key just for you |
 | `d.ph` | Поиск по слову | Buscar por palabra | Search by word |
 | `d.chan` | Каналы | Canales | Channels |
 | `d.dates` | Даты | Fechas | Dates |
@@ -66,7 +66,7 @@
 | `r4` | Магазин | Tienda | Shop |
 | `r4p` | Где оливковое масло? | ¿Dónde está el aceite de oliva? | Where’s the olive oil? |
 | `r5` | Договор аренды | Contrato de alquiler | Rental agreement |
-| `r5p` | 12 страниц · Valencia | 12 páginas · Valencia | 12 pages · Valencia |
+| `r5p` | 4 страницы · Valencia | 4 páginas · Valencia | 4 pages · Valencia |
 | `r6` | Банк | Banco | Bank |
 | `r6p` | Нужно открыть счёт | Necesito abrir una cuenta | I need to open an account |
 | `s.q` | padrón | padrón | padrón |
@@ -116,11 +116,11 @@
 | `da.eb1` | Шаг 1 из 2 | Paso 1 de 2 | Step 1 of 2 |
 | `da.h` | Что я удалю | Lo que voy a borrar | What I’ll delete |
 | `da.sub` | Всё, что Parrlo хранит о тебе. Подтвердишь на следующем шаге. | Todo lo que Parrlo guarda de ti. Lo confirmarás en el siguiente paso. | Everything Parrlo keeps about you. You’ll confirm on the next step. |
-| `da.note` | Аккаунт и подписка останутся | Tu cuenta y tu suscripción se quedan | Your account and subscription stay |
+| `da.note` | Аккаунт останется | Tu cuenta se queda | Your account stays |
 | `da.btn` | Дальше | Continuar | Continue |
 | `dc.eb` | Шаг 2 из 2 | Paso 2 de 2 | Step 2 of 2 |
 | `dc.h` | Удалить всё навсегда? | ¿Borrar todo para siempre? | Delete everything for good? |
-| `dc.p` | Реплики, документы, факты и портрет исчезнут с сервера, а из резервных копий — в течение 30 дней. Вернуть их не получится. | Las frases, los documentos, los datos y el retrato desaparecerán del servidor, y de las copias de seguridad en 30 días. No se podrá recuperar nada. | Your lines, documents, facts and portrait will be gone from the server, and from backups within 30 days. This can’t be undone. |
+| `dc.p` | Реплики, документы, факты и портрет исчезнут с сервера. Вернуть их не получится. | Las frases, los documentos, los datos y el retrato desaparecerán del servidor. No se podrá recuperar nada. | Your lines, documents, facts and portrait will be gone from the server. This can’t be undone. |
 | `dc.btn` | Удалить всё | Borrar todo | Delete everything |
 | `dc.keep` | Не удалять | No borrar | Keep my data |
 | `rc.nav` | Квитанция | Recibo | Receipt |

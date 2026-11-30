@@ -53,7 +53,7 @@ const T6={
  'fe.save':['Сохранить','Guardar','Save'],
  /* мои данные */
  'd.title':['Мои данные','Mis datos','My data'],
- 'd.sub':['1 284 реплики и 38 документов. Видишь только ты.','1284 frases y 38 documentos. Solo los ves tú.','1,284 lines and 38 documents. Only you can see them.'],
+ 'd.sub':['Данные на серверах в ЕС, зашифрованы отдельным ключом для тебя','Tus datos están en servidores de la UE, cifrados con una clave solo para ti','Your data is on servers in the EU, encrypted with a key just for you'],
  'd.ph':['Поиск по слову','Buscar por palabra','Search by word'],
  'd.chan':['Каналы','Canales','Channels'],
  'd.dates':['Даты','Fechas','Dates'],
@@ -68,7 +68,7 @@ const T6={
  'r4':['Магазин','Tienda','Shop'],
  'r4p':['Где оливковое масло?','¿Dónde está el aceite de oliva?','Where’s the olive oil?'],
  'r5':['Договор аренды','Contrato de alquiler','Rental agreement'],
- 'r5p':['12 страниц · Valencia','12 páginas · Valencia','12 pages · Valencia'],
+ 'r5p':['4 страницы · Valencia','4 páginas · Valencia','4 pages · Valencia'],
  'r6':['Банк','Banco','Bank'],
  'r6p':['Нужно открыть счёт','Necesito abrir una cuenta','I need to open an account'],
  /* поиск */
@@ -130,11 +130,11 @@ const T6={
  'da.n2':['38','38','38'],'da.l2':['документов','documentos','documents'],'da.d2':['письма, договоры, фото','cartas, contratos, fotos','letters, contracts, photos'],
  'da.n3':['23','23','23'],'da.l3':['факта','datos','facts'],'da.d3':['в «Что Parrlo обо мне знает»','en «Lo que Parrlo sabe de mí»','in “What Parrlo knows about me”'],
  'da.n4':['1','1','1'],'da.l4':['портрет','retrato','portrait'],'da.d4':['3 раздела: ты, дела, стиль','3 secciones: tú, tareas, estilo','3 sections: you, tasks, style'],
- 'da.note':['Аккаунт и подписка останутся','Tu cuenta y tu suscripción se quedan','Your account and subscription stay'],
+ 'da.note':['Аккаунт останется','Tu cuenta se queda','Your account stays'],
  'da.btn':['Дальше','Continuar','Continue'],
  'dc.eb':['Шаг 2 из 2','Paso 2 de 2','Step 2 of 2'],
  'dc.h':['Удалить всё навсегда?','¿Borrar todo para siempre?','Delete everything for good?'],
- 'dc.p':['Реплики, документы, факты и портрет исчезнут с сервера, а из резервных копий — в течение 30 дней. Вернуть их не получится.','Las frases, los documentos, los datos y el retrato desaparecerán del servidor, y de las copias de seguridad en 30 días. No se podrá recuperar nada.','Your lines, documents, facts and portrait will be gone from the server, and from backups within 30 days. This can’t be undone.'],
+ 'dc.p':['Реплики, документы, факты и портрет исчезнут с сервера. Вернуть их не получится.','Las frases, los documentos, los datos y el retrato desaparecerán del servidor. No se podrá recuperar nada.','Your lines, documents, facts and portrait will be gone from the server. This can’t be undone.'],
  'dc.btn':['Удалить всё','Borrar todo','Delete everything'],
  'dc.keep':['Не удалять','No borrar','Keep my data'],
  /* квитанция */
@@ -143,7 +143,6 @@ const T6={
  'rc.when':['30 нояб., 12:52','30 nov, 12:52','Nov 30, 12:52 PM'],
  'rc.1':['Реплики и документы','Frases y documentos','Lines and documents'],'rc.1s':['1 284 реплики и 38 документов','1284 frases y 38 documentos','1,284 lines and 38 documents'],
  'rc.2':['Факты и портрет','Datos y retrato','Facts and portrait'],'rc.2s':['23 факта и портрет — удалены','23 datos y el retrato, borrados','23 facts and the portrait, deleted'],
- 'rc.3':['Резервные копии','Copias de seguridad','Backups'],'rc.3s':['Сотрутся до 30 дек.','Se borrarán antes del 30 dic.','Erased by Dec 30'],
  'rc.4':['Журнал удалений','Registro de borrados','Deletion log'],'rc.4s':['Записан только факт удаления, без текста','Solo consta que se borró, sin el texto','Only the fact of deletion, no text'],
  'rc.id':['№ D-3011-7F3A','N.º D-3011-7F3A','No. D-3011-7F3A'],'rc.eu':['Сервер в ЕС','Servidor en la UE','EU server'],
  'rc.pdf':['Сохранить PDF','Guardar PDF','Save PDF'],
@@ -225,7 +224,7 @@ function M36(scr,st,dev,lang,theme){
  if(id==='delete-confirm')main=nav()+big('trash','err',t('dc.h'),t('dc.p')).replace('<div class="m6big">',`<div class="m6big"><span class="m6t" style="padding:0"><span class="eb">${t('dc.eb')}</span></span>`)+dock(t('dc.btn'),t('dc.keep'),'del');
  if(id==='receipt'){
   const rw=(k,w)=>`<div><span class="ic ${w?'w':''}">${I(w?'clock':'check')}</span><div><b>${t('rc.'+k)}</b><span>${t('rc.'+k+'s')}</span></div></div>`;
-  main=`<div class="nav"><span class="ib"></span><span class="tt">${t('rc.nav')}</span><span class="ib">${I('share')}</span></div><div class="m6s" style="padding-top:8px"><div class="m6c m6rc" style="margin:0"><div class="top"><span class="ok">${I('check')}</span><h3>${t('rc.h')}</h3><p>${t('rc.when')}</p></div><div class="rows">${rw(1)}${rw(2)}${rw(3,1)}${rw(4)}</div><div class="id"><span>${t('rc.id')}</span><span>${t('rc.eu')}</span></div></div></div>`+dock(t('rc.pdf'),t('done'),'',I('down'));}
+  main=`<div class="nav"><span class="ib"></span><span class="tt">${t('rc.nav')}</span><span class="ib">${I('share')}</span></div><div class="m6s" style="padding-top:8px"><div class="m6c m6rc" style="margin:0"><div class="top"><span class="ok">${I('check')}</span><h3>${t('rc.h')}</h3><p>${t('rc.when')}</p></div><div class="rows">${rw(1)}${rw(2)}${rw(4)}</div><div class="id"><span>${t('rc.id')}</span><span>${t('rc.eu')}</span></div></div></div>`+dock(t('rc.pdf'),t('done'),'',I('down'));}
  if(id==='off')main=nav(I('more'))+title(t('p.title'),t('o.sub'))+big('lock','',t('o.h'),t('o.p'))+dock(t('o.btn'),t('o.sub2'));
 
  const root=document.createElement('div');root.className='m6';root.style.cssText='flex:1;min-height:0;display:flex;flex-direction:column';
