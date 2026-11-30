@@ -135,3 +135,7 @@ html[data-glow] .dcd{background:transparent}
 .row .tag.w,.row .tag.d{font-size:12px}
 .row.docr .t1 b{font:600 17px/22px var(--p-font-ui)}
 .row.docr .t2 p{-webkit-line-clamp:1}
+/* без висячих слов: короткие строки — balance, длинные абзацы — pretty */
+.dc{text-wrap:balance}
+.dc .x_tl,.dc .x_og,.dcc>p,.dcx p,.x_lead{text-wrap:pretty}
+.dcx h2{max-width:none}

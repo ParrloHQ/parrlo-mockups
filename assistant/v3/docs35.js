@@ -69,7 +69,7 @@ Object.assign(T,{
  'x1.btn':['Переснять','Hacer otra foto','Retake'],
  'x2.h':['Нет сети. Документ сохранён','Sin conexión. Documento guardado','No connection. Document saved'],
  'x2.p':['Разберу его, как только появится сеть, и напишу, что там.','Lo analizaré en cuanto haya conexión y te diré qué dice.','I’ll work through it as soon as you’re online and tell you what it says.'],
- 'x2.q':['Письмо из мэрии','Carta del ayuntamiento','Letter from the city hall'],'x2.qs':['Сегодня, 9:41 · 2 стр.','Hoy, 9:41 · 2 págs.','Today, 9:41 · 2 pages'],'x2.tag':['Ждёт сети','Espera conexión','Waiting for network'],
+ 'x2.q':['Письмо из мэрии','Carta municipal','Letter from the city hall'],'x2.qs':['Сегодня, 9:41 · 2 стр.','Hoy, 9:41 · 2 págs.','Today, 9:41 · 2 pages'],'x2.tag':['Ждёт сети','Espera conexión','Waiting for network'],
  'x2.btn':['Хорошо','Vale','OK'],
  'x3.h':['Слишком длинный документ','Documento demasiado largo','This document is too long'],
  'x3.p':['В нём 7 страниц, а я читаю до 5. Выбери самые важные или раздели документ.','Tiene 7 páginas y yo leo hasta 5. Elige las más importantes o divide el documento.','It has 7 pages and I can read up to 5. Pick the most important ones or split the document.'],
