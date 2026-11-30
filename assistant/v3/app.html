@@ -10,6 +10,7 @@
 <link rel="stylesheet" href="tokens.css">
 <link rel="stylesheet" href="v3.css">
 <link rel="stylesheet" href="m33.css">
+<link rel="stylesheet" href="docs35.css">
 <script>/* палитра: ?p=teal → palettes/teal.css поверх токенов */(function(){var p=new URLSearchParams(location.search).get('p');if(p&&/^[a-z0-9-]+$/.test(p))document.write('<link rel="stylesheet" href="palettes/'+p+'.css">')})()</script>
 </head>
 <body>
@@ -182,36 +183,9 @@
  </div>
 </section>
 
-<!-- ===================== 3 · ДОКУМЕНТЫ И ФОТО ===================== -->
-<section class="scr" id="s-docs">
- <div class="nav ln"><span class="ib bk"><svg class="i l"><use href="#back"/></svg></span>
-  <div class="who"><span class="ch sm doc"><svg class="i"><use href="#doc"/></svg></span><div><b>Документы и фото</b><span>Письма, бланки, скриншоты</span></div></div>
-  <span class="ib"><svg class="i"><use href="#more"/></svg></span></div>
- <div class="msgs">
-  <span class="day">Вчера</span>
-  <div class="photo"><div class="paper">
-    <div class="hdr"><i class="crest"></i><span class="org">AJUNTAMENT<br>DE VALÈNCIA</span></div>
-    <h5>NOTIFICACIÓN · PADRÓN</h5>
-    <div class="ln" style="width:92%"></div><div class="ln" style="width:80%"></div>
-    <span class="nie"><svg class="i xs" style="width:9px;height:9px"><use href="#lock"/></svg>NIE скрыт</span>
-    <div class="ln" style="width:88%"></div><div class="ln" style="width:70%"></div><div class="ln" style="width:84%"></div>
-   </div><div class="cap"><span>Фото · 18:22</span><span>✓✓</span></div></div>
-  <div class="pa"><span class="ch sm bot"><img data-mark src="../directions/mark-light.svg" alt=""></span><div class="card">
-   <div class="k">Что это</div>
-   <p>Мэрия Валенсии просит продлить padrón — регистрацию по адресу. Для тебя это раз в 2 года.</p>
-   <div class="k">Срок</div>
-   <div class="due"><span class="d">12<small>дек</small></span><div><b>Осталось 14 дней</b><span>После срока регистрацию могут снять</span></div></div>
-   <div class="k">Что делать</div>
-   <ol class="steps"><li>Запишись на cita previa — помогу выбрать время</li><li>Возьми паспорт и NIE</li><li>Приходи в отделение OMAC в день записи</li></ol>
-   <div class="chips" style="margin-top:12px"><span class="chp on"><svg class="i"><use href="#cal"/></svg>Записаться</span><span class="chp"><svg class="i"><use href="#bell"/></svg>Напомнить 5 дек.</span><span class="chp"><svg class="i"><use href="#tr"/></svg>Весь перевод</span></div>
-   <div class="note" style="margin-top:10px"><svg class="i"><use href="#lock"/></svg>Номер NIE на фото скрыл и не храню</div>
-  </div></div>
- </div>
- <div class="dock">
-  <div class="cmp" style="margin-top:0"><span class="go"><svg class="i"><use href="#cam"/></svg></span><div class="f">Спроси про письмо</div><span class="go"><svg class="i"><use href="#mic"/></svg></span></div>
- </div>
- <div class="home"><i></i></div>
-</section>
+<!-- ===================== 3 · ДОКУМЕНТЫ (M3.5) · наполняется docs35.js ===================== -->
+<section class="scr" id="s-docs"></section>
+<section class="scr" id="s-feeddoc"></section>
 
 <!-- ===================== 4 · ЧТО PARRLO ОБО МНЕ ЗНАЕТ ===================== -->
 <section class="scr" id="s-about">
@@ -639,10 +613,11 @@
 </section>
 
 <script src="m33.js"></script>
+<script src="docs35.js"></script>
 <script>
 // состояние: ?s=<экран>&d=se|pm (iPhone SE 375×667 / 17 Pro Max 440×956)
 const STATES={
- 'home':['home'],'translator':['tr'],'wa':['wa'],'wa-kb':['wa-kb'],'docs':['docs'],
+ 'home':['home'],'translator':['tr'],'wa':['wa'],'wa-kb':['wa-kb'],'docs':['docs','card'],'docs--m35-empty':['docs','empty'],'docs--m35-work1':['docs','work1'],'docs--m35-work2':['docs','work2'],'docs--m35-work3':['docs','work3'],'docs--m35-card':['docs','card'],'docs--m35-plain':['docs','plain'],'docs--m35-multi':['docs','multi'],'docs--m35-full':['docs','full'],'docs--m35-err-read':['docs','err-read'],'docs--m35-err-net':['docs','err-net'],'docs--m35-err-long':['docs','err-long'],'docs--m35-consent':['docs','consent'],'docs--m35-feed':['feeddoc'],
  'about':['about'],'about-fact':['about','fact'],
  'data':['data'],'data-export':['data','export'],'data-delete':['data','delete'],
  'data-word':['word'],'data-receipt':['receipt'],
@@ -659,6 +634,7 @@ const sbHTML=dev==='se'
  :'<div class="sb"><span>9:41</span><i class="isl"></i><span class="r"><i class="sig"></i><i class="bat"><i></i></i></span></div>';
 const scr=document.getElementById('s-'+st[0]);
 scr.classList.add('on');
+if(st[0]==='docs')D35(scr,st,dev);if(st[0]==='feeddoc')F35(scr);scr.querySelectorAll('img[data-mark]').forEach(m=>m.src='../directions/mark-'+theme+'.svg');
 scr.insertAdjacentHTML('afterbegin',sbHTML);
 scr.querySelectorAll('.ovl').forEach(o=>o.style.display=o.dataset.ov===st[1]?'block':'none');
 if(st[1]==='fact')scr.querySelector('.fact.target').classList.add('sel');
