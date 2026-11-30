@@ -139,3 +139,5 @@ html[data-glow] .dcd{background:transparent}
 .dc{text-wrap:balance}
 .dc .x_tl,.dc .x_og,.dcc>p,.dcx p,.x_lead{text-wrap:pretty}
 .dcx h2{max-width:none}
+/* лента документов: заголовок секции виден и на SE — места хватает */
+.se #s-feeddoc .grph{display:block}

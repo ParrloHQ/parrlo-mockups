@@ -21,8 +21,8 @@ Object.assign(T,{
  'c.t1':['Продление регистрации (padrón)','Renovación del padrón','Padrón renewal'],'c.m1':['Мэрия Валенсии · 2 стр.','Ayuntamiento de València · 2 págs.','València City Hall · 2 pages'],
  'c.t2':['Памятка: сортировка мусора','Guía para separar la basura','Waste sorting guide'],'c.m2':['Мэрия Валенсии · 1 стр.','Ayuntamiento de València · 1 pág.','València City Hall · 1 page'],
  'c.t3':['Налоговое уведомление','Notificación de Hacienda','Tax notice'],'c.m3':['Agencia Tributaria · 3 стр.','Agencia Tributaria · 3 págs.','Agencia Tributaria · 3 pages'],
- 'c.t1f':['Продление padrón','Renovación del padrón','Padrón renewal'],'c.t2f':['Памятка про мусор','Guía de reciclaje','Recycling guide'],
- 'c.mem':['Не запоминать этот','No recordar este','Don’t remember this one'],'c.mems':['Не буду напоминать о сроках','No te recordaré los plazos','I won’t remind you about deadlines'],
+ 'c.t1f':['Продление padrón','Renovar padrón','Padrón renewal'],'c.t2f':['Памятка про мусор','Guía de reciclaje','Recycling guide'],
+ 'c.mem':['Не запоминать этот','No recordar este','Don’t remember this one'],'c.mems':['Parrlo не запомнит этот документ','Parrlo no recordará este documento','Parrlo won’t remember this document'],
  'c.k1':['Что это','Qué es','What it is'],'c.k2':['Срок','Plazo','Deadline'],'c.k2m':['Сроки','Plazos','Deadlines'],'c.k3':['Суммы','Importes','Amounts'],'c.k4':['Что делать','Qué hacer','What to do'],
  'c.w1':['Мэрия просит продлить padrón — регистрацию по адресу. Для тебя это раз в 2 года.','El ayuntamiento te pide renovar el padrón, el registro de tu domicilio. Para ti es cada 2 años.','The city hall asks you to renew your padrón, your address registration. For you it’s every 2 years.'],
  'c.w2':['Правила сортировки мусора в твоём районе: что в какой контейнер и когда его вывозят.','Normas para separar la basura en tu barrio: qué va en cada contenedor y cuándo lo recogen.','Waste-sorting rules for your neighbourhood: which bin is for what and when they’re emptied.'],
@@ -83,16 +83,8 @@ Object.assign(T,{
  's.yes':['Да, запоминай','Sí, recuerda','Yes, remember'],'s.no':['Нет','No','No'],
  's.fine':['Можно изменить в Настройках','Puedes cambiarlo en Ajustes','You can change this in Settings'],
  /* лента */
- 'h.hi':['Доброе утро, Анна','Buenos días, Anna','Good morning, Anna'],
- 'h.p':['Хавьер ждёт ответа про котёл. До 12 дек. нужно продлить padrón.','Javier espera tu respuesta sobre la caldera. Antes del 12 dic. hay que renovar el padrón.','Javier is waiting for your reply about the boiler. The padrón needs renewing by Dec 12.'],
- 'h.b':['Ответить Хавьеру','Responder a Javier','Reply to Javier'],
  'h.g':['Разговоры и документы','Conversaciones y documentos','Conversations and documents'],
- 'h.tr':['Переводчик','Traductor','Translator'],'h.tr1':['Аптека: «С едой или без?»','Farmacia: «¿Con o sin comida?»','Pharmacy: “With food or without?”'],
- 'h.wa1':['Хавьер: В понедельник в 10 зайду проверить котёл','Javier: El lunes a las 10 paso a revisar la caldera','Javier: I’ll come check the boiler Monday at 10'],
- 'h.mail':['Почта','Correo','Mail'],'h.mail1':['Iberdrola: счёт за ноябрь — 64,20 €','Iberdrola: factura de noviembre, 64,20 €','Iberdrola: November bill — €64.20'],
- 'h.ask':['Попроси Parrlo…','Pídeselo a Parrlo…','Ask Parrlo…'],
- 'h.due':['до 12 дек.','hasta el 12 dic.','by Dec 12'],'h.yd':['Вчера','Ayer','Yesterday'],
- 'h.nm':['Хавьер','Javier','Javier']
+ 'h.due':['до 12 дек.','hasta el 12 dic.','by Dec 12']
 });
 (function(){
  const s=document.querySelector('svg[aria-hidden]');
@@ -172,16 +164,11 @@ function D35(scr,st,dev){
 }
 function F35(scr){
  const k=x=>`<span data-i="${x}"></span>`;const I=n=>`<svg class="i"><use href="#${n}"/></svg>`;
- const row=(ch,ic,t,sub,r,cls='')=>`<div class="row ${cls}"><span class="ch ${ch}">${ic}</span><div class="tx"><div class="t1"><b>${t}</b>${r}</div><div class="t2"><p>${sub}</p></div></div></div>`;
+ const doc=(t,m,r)=>`<div class="row docr"><span class="ch doc">${I('doc')}</span><div class="tx"><div class="t1"><b>${k(t)}</b>${r}</div><div class="t2"><p>${k(m)}</p></div></div></div>`;
+ scr.classList.add('m34h');
  scr.insertAdjacentHTML('beforeend',`<div class="hd"><div class="wm">Pa<i>rr</i>lo</div><div class="acts"><span class="ib f">${I('search').replace('class="i"','class="i s"')}</span><span class="me">А</span></div></div>
-  <div class="home-wrap"><div class="greet"><img data-mark src="../directions/mark-light.svg" alt=""><div class="bb"><h2>${k('h.hi')}</h2><p>${k('h.p')}</p><div class="gc"><span class="gbtn p">${I('wa')}${k('h.b')}</span></div></div></div>
+  <div class="home-wrap"><div class="greet"><img data-mark src="../directions/mark-light.svg" alt=""><div class="bb"><h2>${k('m34.g.name')}</h2><p>${k('m34.g.line')}</p></div></div>
   <div class="grph">${k('h.g')}</div>
-  <div class="list v3">
-   ${row('tr','<img data-mark src="../directions/mark-light.svg" alt="">',k('h.tr'),`<em>${k('h.tr1')}</em>`,'<time>12:40</time>')}
-   ${row('wa',I('wa'),'WhatsApp',k('h.wa1'),'<time class="n">11:05</time>')}
-   ${row('doc',I('doc'),k('c.t1f'),k('c.m1'),`<span class="tag w" style="margin-left:auto">${k('h.due')}</span>`,'docr')}
-   ${row('mail',I('mail'),k('h.mail'),k('h.mail1'),'<time class="n">09:12</time>')}
-   ${row('doc',I('doc'),k('c.t2f'),k('c.m2'),`<time>${k('h.yd')}</time>`,'docr')}
-  </div>
-  <div class="ask"><span>${k('h.ask')}</span><i>${I('mic')}</i></div></div><div class="home"><i></i></div>`);
+  <div class="list v3">${M34R.named('n1','t1','p1')}${doc('c.t1f','c.m1',`<span class="tag w" style="margin-left:auto">${k('h.due')}</span>`)}${M34R.named('n2','t2','p2')}${doc('c.t2f','c.m2',`<time>${k('m34.t3')}</time>`)}</div>
+  <div class="startw"><div class="start">${I('mic')}${k('m34.start')}</div></div></div><div class="home"><i></i></div>`);
 }
