@@ -4,7 +4,7 @@ Object.assign(T,{
  't.nav':['Задачи','Tareas','Tasks'],'t.navs':['Сроки, о которых напомню','Plazos que te recordaré','Deadlines I’ll remind you of'],
  't.g1':['Сегодня','Hoy','Today'],'t.g2':['Скоро','Pronto','Soon'],'t.g3':['Готово','Hecho','Done'],
  't.urg':['Срочное','Urgente','Urgent'],
- 't.a':['Оплатить квитанцию за воду','Pagar el recibo del agua','Pay the water bill'],'t.as':['Документ · Aigües de València','Documento · Aigües de València','Document · Aigües de València'],'t.at':['9:00','9:00','9:00'],
+ 't.a':['Оплатить квитанцию за воду','Pagar el recibo del agua','Pay the water bill'],'t.as':['Документ · Aigües de València','Documento · Aigües de València','Document · Aigües de València'],'t.at':['18:00','18:00','18:00'],
  't.b':['Ответить Хавьеру про понедельник','Responder a Javier sobre el lunes','Reply to Javier about Monday'],'t.bs':['WhatsApp · до воскресенья','WhatsApp · hasta el domingo','WhatsApp · by Sunday'],'t.bd':['6 дек','6 dic','Dec 6'],
  't.c':['Продлить регистрацию (padrón)','Renovar el padrón','Renew your padrón'],'t.cs':['Документ · Мэрия Валенсии','Documento · Ayuntamiento de València','Document · València City Hall'],'t.cd':['12 дек','12 dic','Dec 12'],
  't.c2':['Оплатить сбор за padrón','Pagar la tasa del padrón','Pay the padrón fee'],'t.c2d':['20 дек','20 dic','Dec 20'],
@@ -13,7 +13,7 @@ Object.assign(T,{
  't.lf':['Напоминания приходят от телефона, сеть не нужна','Los avisos los envía tu móvil, sin conexión','Reminders come from your phone, no network needed'],
  /* пусто */
  't.eh':['Задач пока нет','Aún no hay tareas','No tasks yet'],
- 't.ep':['Нажми «Напомнить» у срока в документе, письме или сообщении — и задача появится здесь.','Pulsa «Recordarme» junto a un plazo en un documento, correo o mensaje y la tarea aparecerá aquí.','Tap “Remind me” next to a deadline in a document, email or message and the task will show up here.'],
+ 't.ep':['Нажми «Напомнить» у срока в документе, письме или сообщении — и задача появится здесь.','Pulsa «Recordarme» junto a un plazo en un documento, correo o mensaje y la tarea aparecerá aquí.','Tap “Remind me” next to a deadline in a document, email or message and the task will show up here.'],
  't.eb':['Открыть документы','Abrir documentos','Open documents'],'t.ef':['Задача появляется только после твоего касания','La tarea aparece solo cuando tú lo pides','A task appears only after you tap'],
  /* кнопка «Напомнить» */
  't.rm':['Напомнить','Recordarme','Remind me'],
@@ -22,6 +22,7 @@ Object.assign(T,{
  't.rmd2':['Напомню 17 и 20 декабря, в 9:00','Te aviso el 17 y el 20 de diciembre, a las 9:00','I’ll remind you Dec 17 and 20, at 9:00'],
  't.rmc':['Изменить','Cambiar','Change'],
  't.md':['Ответь до воскресенья','Responde antes del domingo','Reply by Sunday'],'t.mds':['6 декабря · через 5 дней','6 de diciembre · en 5 días','December 6 · in 5 days'],
+ 't.d12':['Осталось 11 дней','Quedan 11 días','11 days left'],
  't.dd1':['15 декабря · через 14 дней','15 de diciembre · en 14 días','December 15 · in 14 days'],
  /* карточка задачи */
  't.k2':['Напомню','Aviso','Reminders'],
@@ -48,7 +49,7 @@ Object.assign(T,{
  /* разрешение: свой экран, потом системный */
  't.ph':['Напоминать о сроках?','¿Quieres avisos de plazos?','Want deadline reminders?'],
  't.pp':['Чтобы напомнить, Parrlo нужно твоё разрешение на уведомления.','Para avisarte, Parrlo necesita tu permiso para enviar notificaciones.','To remind you, Parrlo needs your permission to send notifications.'],
- 't.pa':['Напомню за 3 дня и в день срока — время ты выберешь','Te aviso 3 días antes y el día del plazo; la hora la eliges tú','I remind you 3 days before and on the day; you pick the time'],
+ 't.pa':['Напомню за 3 дня и в день срока — время ты выберешь','Te aviso 3 días antes y el día del plazo; la hora la eliges tú','I remind you 3 days before and on the day; you pick the time'],
  't.pb':['На заблокированном экране — только «Срок по документу — завтра»','En la pantalla bloqueada, solo «Plazo del documento: mañana»','On the lock screen, only “Document deadline: tomorrow”'],
  't.pc':['Уведомления приходят от телефона, сеть не нужна','Los avisos los envía tu móvil, sin conexión','Notifications come from your phone, no network needed'],
  't.pbtn':['Разрешить уведомления','Permitir notificaciones','Allow notifications'],'t.pf':['Дальше появится системный запрос','Después aparecerá la solicitud del sistema','The system prompt comes next'],
@@ -83,10 +84,10 @@ function K6(scr,st,dev){
  const tag=(t,c)=>`<span class="tag ${c||''}">${k(t)}</span>`;
  const bx=on=>`<span class="x_rd sq ${on?'on':''}">${on?I('check'):''}</span>`;
  let nv=navT(),body='',dk_='',cls='',ovl='',extra='';
- const cardTask=()=>head('doc','doc','t.c','t.cs')+dk('c.k2')+`<div class="dcc">${due(12,'c.mo','c.d1b','c.d1s')}</div>`+dk('t.k2')
+ const cardTask=()=>head('doc','doc','t.c','t.cs')+dk('c.k2')+`<div class="dcc">${due(12,'c.mo','t.d12','c.d1s')}</div>`+dk('t.k2')
   +`<div class="own tkn">${I('bell')}<div><b>${k('t.nw')}</b><span>${k('t.nws')}</span></div>${I('chev')}</div><div class="dca"><span class="btn sec">${I('cal')}${k('t.cal')}</span></div>`;
  const docBody=(withBtn)=>head('doc','doc','c.t1','c.m1')+`<div class="x_mem">${I('lock')}<div><b>${k('c.mem')}</b><span>${k('c.mems')}</span></div><span class="x_sw"></span></div>`
-  +dk('c.k1')+`<div class="dcc"><p>${k('c.w1')}</p></div>`+dk('c.k2m')+`<div class="dcc">${due(12,'c.mo','c.d1b','c.d1s')}${rm()}${due(20,'c.mo','t.c2','t.c2s',1)}${rm('t.rmd2')}</div>`;
+  +dk('c.k1')+`<div class="dcc"><p>${k('c.w1')}</p></div>`+dk('c.k2m')+`<div class="dcc">${due(12,'c.mo','t.d12','c.d1s')}${rm()}${due(20,'c.mo','t.c2','t.c2s',1)}${rm('t.rmd2')}</div>`;
  if(v==='list'||v==='off'){
   const off=v==='off';
   const tm=(t,u)=>`<span class="rt">${off?I('bellx'):''}${u&&!off?tag('t.urg','w'):''}<b>${k(t)}</b></span>`;
