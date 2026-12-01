@@ -10,6 +10,9 @@
 <link rel="stylesheet" href="tokens.css">
 <link rel="stylesheet" href="v3.css">
 <link rel="stylesheet" href="m33.css">
+<link rel="stylesheet" href="docs35.css">
+<link rel="stylesheet" href="m4.css">
+<link rel="stylesheet" href="m34.css">
 <script>/* палитра: ?p=teal → palettes/teal.css поверх токенов */(function(){var p=new URLSearchParams(location.search).get('p');if(p&&/^[a-z0-9-]+$/.test(p))document.write('<link rel="stylesheet" href="palettes/'+p+'.css">')})()</script>
 </head>
 <body>
@@ -182,36 +185,11 @@
  </div>
 </section>
 
-<!-- ===================== 3 · ДОКУМЕНТЫ И ФОТО ===================== -->
-<section class="scr" id="s-docs">
- <div class="nav ln"><span class="ib bk"><svg class="i l"><use href="#back"/></svg></span>
-  <div class="who"><span class="ch sm doc"><svg class="i"><use href="#doc"/></svg></span><div><b>Документы и фото</b><span>Письма, бланки, скриншоты</span></div></div>
-  <span class="ib"><svg class="i"><use href="#more"/></svg></span></div>
- <div class="msgs">
-  <span class="day">Вчера</span>
-  <div class="photo"><div class="paper">
-    <div class="hdr"><i class="crest"></i><span class="org">AJUNTAMENT<br>DE VALÈNCIA</span></div>
-    <h5>NOTIFICACIÓN · PADRÓN</h5>
-    <div class="ln" style="width:92%"></div><div class="ln" style="width:80%"></div>
-    <span class="nie"><svg class="i xs" style="width:9px;height:9px"><use href="#lock"/></svg>NIE скрыт</span>
-    <div class="ln" style="width:88%"></div><div class="ln" style="width:70%"></div><div class="ln" style="width:84%"></div>
-   </div><div class="cap"><span>Фото · 18:22</span><span>✓✓</span></div></div>
-  <div class="pa"><span class="ch sm bot"><img data-mark src="../directions/mark-light.svg" alt=""></span><div class="card">
-   <div class="k">Что это</div>
-   <p>Мэрия Валенсии просит продлить padrón — регистрацию по адресу. Для тебя это раз в 2 года.</p>
-   <div class="k">Срок</div>
-   <div class="due"><span class="d">12<small>дек</small></span><div><b>Осталось 14 дней</b><span>После срока регистрацию могут снять</span></div></div>
-   <div class="k">Что делать</div>
-   <ol class="steps"><li>Запишись на cita previa — помогу выбрать время</li><li>Возьми паспорт и NIE</li><li>Приходи в отделение OMAC в день записи</li></ol>
-   <div class="chips" style="margin-top:12px"><span class="chp on"><svg class="i"><use href="#cal"/></svg>Записаться</span><span class="chp"><svg class="i"><use href="#bell"/></svg>Напомнить 5 дек.</span><span class="chp"><svg class="i"><use href="#tr"/></svg>Весь перевод</span></div>
-   <div class="note" style="margin-top:10px"><svg class="i"><use href="#lock"/></svg>Номер NIE на фото скрыл и не храню</div>
-  </div></div>
- </div>
- <div class="dock">
-  <div class="cmp" style="margin-top:0"><span class="go"><svg class="i"><use href="#cam"/></svg></span><div class="f">Спроси про письмо</div><span class="go"><svg class="i"><use href="#mic"/></svg></span></div>
- </div>
- <div class="home"><i></i></div>
-</section>
+<!-- ===================== 3 · ДОКУМЕНТЫ (M3.5) · наполняется docs35.js ===================== -->
+<section class="scr" id="s-docs"></section>
+<section class="scr" id="s-feeddoc"></section>
+<section class="scr" id="s-ch"></section>
+<section class="scr" id="s-chfeed"></section>
 
 <!-- ===================== 4 · ЧТО PARRLO ОБО МНЕ ЗНАЕТ ===================== -->
 <section class="scr" id="s-about">
@@ -638,15 +616,70 @@
  <div class="home"><i></i></div>
 </section>
 
+<!-- ===================== M3.4 · ЛЕНТА: приветствие, разговоры, «Начать разговор», пусто, нет сети ===================== -->
+<section class="scr" id="s-m34h">
+ <div class="hd"><div class="wm">Pa<i>rr</i>lo</div>
+  <div class="acts"><span class="ib f"><svg class="i s"><use href="#search"/></svg></span><span class="me">А</span></div></div>
+ <div class="home-wrap">
+  <div class="greet" data-v="named anon incog noname offline"><img data-mark src="../directions/mark-light.svg" alt=""><div class="bb"><h2 data-i="m34.g.name" data-v="named anon incog offline">Доброе утро, Анна</h2><h2 data-i="m34.g.noname" data-v="noname">Доброе утро</h2><p data-i="m34.g.line">Я здесь, когда нужно поговорить на другом языке.</p></div></div>
+  <div class="offb" data-v="offline"><svg class="i"><use href="#wifioff"/></svg><div><b data-i="m34.offb">Нет сети.</b> <span data-i="m34.offt">Переводить смогу, когда она появится.</span></div></div>
+  <div class="grph" data-v="named anon incog noname offline" data-i="m34.hist">Разговоры</div>
+  <div class="list v3" data-v="named anon incog noname offline" data-list></div>
+  <div class="m34e emp-w" data-v="empty" style="flex:1;min-height:0;display:flex;flex-direction:column"><div class="emp">
+   <div class="ill"><img data-mark src="../directions/mark-light.svg" alt=""><span class="zz">…</span></div>
+   <h2 data-i="m34.eh">Здесь пока тихо</h2>
+   <p data-i="m34.ep">Начни первый разговор — я переведу вслух.</p></div></div>
+  <div class="startw"><div class="start"><svg class="i"><use href="#mic"/></svg><span data-i="m34.start">Начать разговор</span></div></div>
+ </div>
+ <div class="home"><i></i></div>
+</section>
+
+<!-- ===================== M3.4 · ПЕРЕВОДЧИК: чип «Кто собеседник?» и лист выбора ===================== -->
+<section class="scr trn m34t" id="s-m34t">
+ <div class="top"><span class="cb"><svg class="i"><use href="#back"/></svg></span><div class="pair"><span><span data-i="m34.l1">RU</span><svg class="i"><use href="#swap"/></svg><span data-i="m34.l2">ES</span></span></div><span class="cb"><svg class="i"><use href="#more"/></svg></span></div>
+ <div class="body">
+  <span class="who-chip" data-v="chip sheet"><svg class="i"><use href="#user"/></svg><span data-i="m34.chip">Кто собеседник?</span><svg class="i d"><use href="#chevd"/></svg></span>
+  <span class="who-chip set" data-v="named"><svg class="i"><use href="#user"/></svg><span data-i="m34.chipn">Хавьер</span><svg class="i d"><use href="#chevd"/></svg></span>
+  <div class="b mine" data-i="m34.c1">Добрый день! Мне нужно что-то от кашля для дочки.</div>
+  <div class="b es"><span data-i="m34.c2">¡Buenos días! Necesito algo para la tos para mi hija.</span><span class="spk"><svg class="i"><use href="#spk"/></svg></span></div>
+  <span class="meta r" data-i="m34.me">Ты · 12:39</span>
+  <div class="b them"><span data-i="m34.c3">¿Lo toma con comida o sin comida?</span><small data-i="m34.c3t">Перевод: Принимать с едой или без?</small></div>
+  <span class="meta" data-i="m34.them" data-v="chip sheet">Собеседник · 12:40</span><span class="meta" data-i="m34.themn" data-v="named">Хавьер · 12:40</span>
+ </div>
+ <div class="hint" data-i="m34.hint">Положи телефон между вами и говорите по очереди</div>
+ <div class="btns2"><span class="pb a"><span class="r"><svg class="i"><use href="#mic"/></svg><span data-i="m34.ba">Я говорю</span></span><small data-i="m34.bas">по-русски</small></span><span class="pb b"><span class="r"><svg class="i"><use href="#mic"/></svg><span data-i="m34.bb">Yo hablo</span></span><small data-i="m34.bbs">en español</small></span></div>
+ <div class="ovl wsh" data-ov="sheet"><div class="dim"></div>
+  <div class="sheet"><i class="grab"></i>
+   <div class="shh"><div><h4 data-i="m34.sh">Кто собеседник?</h4><p data-i="m34.ss">Покажу имя в разговоре и в ленте</p></div><span class="x"><svg class="i"><use href="#close"/></svg></span></div>
+   <div class="fld"><i class="car"></i><span class="ph" data-i="m34.fph">Имя собеседника</span></div>
+   <div class="gph" data-i="m34.rec">Недавние</div>
+   <div class="set">
+    <div class="gi"><span class="av2" data-i="m34.n1i">Х</span><div><b data-i="m34.n1">Хавьер</b></div></div>
+    <div class="gi"><span class="av2" data-i="m34.n2i">Л</span><div><b data-i="m34.n2">Лена</b></div></div>
+   </div>
+   <div class="set">
+    <div class="gi"><span class="gic"><svg class="i"><use href="#user"/></svg></span><div><b data-i="m34.none">Без имени</b><span data-i="m34.nones">Переводить я буду так же</span></div></div>
+    <div class="gi"><span class="gic"><svg class="i"><use href="#moon"/></svg></span><div><b data-i="m34.incsh">Инкогнито</b><span data-i="m34.incsub">Parrlo не запомнит этот разговор</span></div></div>
+   </div>
+   <div class="home"><i></i></div>
+  </div></div>
+</section>
+
 <script src="m33.js"></script>
+<script src="m34.js"></script>
+<script src="docs35.js"></script>
+<script src="m4.js"></script>
 <script>
 // состояние: ?s=<экран>&d=se|pm (iPhone SE 375×667 / 17 Pro Max 440×956)
 const STATES={
- 'home':['home'],'translator':['tr'],'wa':['wa'],'wa-kb':['wa-kb'],'docs':['docs'],
+ 'home':['home'],'translator':['tr'],'wa':['wa'],'wa-kb':['wa-kb'],'docs':['docs','card'],'docs--m35-empty':['docs','empty'],'docs--m35-work1':['docs','work1'],'docs--m35-work2':['docs','work2'],'docs--m35-work3':['docs','work3'],'docs--m35-card':['docs','card'],'docs--m35-plain':['docs','plain'],'docs--m35-multi':['docs','multi'],'docs--m35-full':['docs','full'],'docs--m35-err-read':['docs','err-read'],'docs--m35-err-net':['docs','err-net'],'docs--m35-err-long':['docs','err-long'],'docs--m35-consent':['docs','consent'],'docs--m35-feed':['feeddoc'],
  'about':['about'],'about-fact':['about','fact'],
  'data':['data'],'data-export':['data','export'],'data-delete':['data','delete'],
  'data-word':['word'],'data-receipt':['receipt'],
- 'connect':['connect'],'connect-mail':['mail'],'connect-done':['maildone'],'onboarding':['ob1'],'memory':['ob2'],'mic':['ob3'],'mic-alert':['ob3','alert'],'prep-download':['prep','dl'],'prep':['prep','npu'],'prep-done':['prep','done'],'kb':['kb','abc'],'kb-translate':['kb','tr'],'kb-voice':['kb','mic'],'chat-list':['cl'],'chat-thread':['ct'],'chat-voice':['cv'],'subscription':['plus'],'settings':['settings'],'empty':['empty'],'offline':['offline']
+ 'connect':['connect'],'connect-mail':['mail'],'connect-done':['maildone'],'onboarding':['ob1'],'memory':['ob2'],'mic':['ob3'],'mic-alert':['ob3','alert'],'prep-download':['prep','dl'],'prep':['prep','npu'],'prep-done':['prep','done'],'kb':['kb','abc'],'kb-translate':['kb','tr'],'kb-voice':['kb','mic'],'chat-list':['cl'],'chat-thread':['ct'],'chat-voice':['cv'],'subscription':['plus'],'settings':['settings'],'empty':['empty'],'offline':['offline'],
+ 'home--m34-named':['m34h','named'],'home--m34-anon':['m34h','anon'],'home--m34-incognito':['m34h','incog'],'home--m34-noname':['m34h','noname'],'home--m34-empty':['m34h','empty'],'home--m34-offline':['m34h','offline'],
+ 'ch--m4-connect':['ch','connect'],'ch--m4-mem-wa':['ch','mem-wa'],'ch--m4-mem-mail':['ch','mem-mail'],'ch--m4-wa-empty':['ch','wa-empty'],'ch--m4-wa-msg':['ch','wa-msg'],'ch--m4-wa-voice':['ch','wa-voice'],'ch--m4-wa-export':['ch','wa-export'],'ch--m4-wa-own':['ch','wa-own'],'ch--m4-wa-reply':['ch','wa-reply'],'ch--m4-wa-kb':['ch','wa-kb'],'ch--m4-wa-kb-done':['ch','wa-kb-done'],'ch--m4-mail-signin':['ch','mail-signin'],'ch--m4-mail-card':['ch','mail-card'],'ch--m4-mail-reply':['ch','mail-reply'],'ch--m4-mail-draft':['ch','mail-draft'],'ch--m4-err-net-wa':['ch','err-net-wa'],'ch--m4-err-net-mail':['ch','err-net-mail'],'ch--m4-err-export':['ch','err-export'],'ch--m4-err-revoked':['ch','err-revoked'],'ch--m4-feed':['chfeed'],
+ 'home--m34-who-chip':['m34t','chip'],'home--m34-who-named':['m34t','named'],'home--m34-who-sheet':['m34t','sheet']
 };
 const q=new URLSearchParams(location.search);
 const st=STATES[q.get('s')]||STATES.home;
@@ -659,14 +692,18 @@ const sbHTML=dev==='se'
  :'<div class="sb"><span>9:41</span><i class="isl"></i><span class="r"><i class="sig"></i><i class="bat"><i></i></i></span></div>';
 const scr=document.getElementById('s-'+st[0]);
 scr.classList.add('on');
+if(st[0]==='docs')D35(scr,st,dev);if(st[0]==='ch')C4(scr,st,dev);if(st[0]==='chfeed')C4feed(scr);if(st[0]==='feeddoc')F35(scr);scr.querySelectorAll('img[data-mark]').forEach(m=>m.src='../directions/mark-'+theme+'.svg');
 scr.insertAdjacentHTML('afterbegin',sbHTML);
 scr.querySelectorAll('.ovl').forEach(o=>o.style.display=o.dataset.ov===st[1]?'block':'none');
+if(st[0]==='m34h'){M34(scr,st[1]);M34home(scr,st[1])}
+if(st[0]==='m34t')M34(scr,st[1]);
 if(st[1]==='fact')scr.querySelector('.fact.target').classList.add('sel');
 M33(scr,st,dev,q.get('l')||'ru');
 // неразрывный пробел после коротких слов — без висячих предлогов и союзов
 const SHORT=/(^|[\s«(—])(в|во|с|со|к|ко|о|об|и|а|у|я|на|по|до|из|за|не|ни|от|без|для|при|про|что|как|или|но|ты|его|её|это|все|всё|раз|в|—)\s/gi;
 const w=document.createTreeWalker(scr,NodeFilter.SHOW_TEXT);let n;
 while(n=w.nextNode()){let t=n.nodeValue,p;do{p=t;t=t.replace(SHORT,(m,a,b)=>a+b+' ')}while(t!==p);n.nodeValue=t.replace(/ —/g,' —').replace(/(\d) (?=[а-яa-z€%])/gi,'$1 ')}
+if(st[0]==='ch'||st[0]==='chfeed')C4nb(scr);
 document.title='Parrlo · '+q.get('s');
 </script>
 </body>
