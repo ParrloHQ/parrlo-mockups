@@ -13,6 +13,7 @@
 <link rel="stylesheet" href="docs35.css">
 <link rel="stylesheet" href="m4.css">
 <link rel="stylesheet" href="m34.css">
+<link rel="stylesheet" href="m6.css">
 <script>/* палитра: ?p=teal → palettes/teal.css поверх токенов */(function(){var p=new URLSearchParams(location.search).get('p');if(p&&/^[a-z0-9-]+$/.test(p))document.write('<link rel="stylesheet" href="palettes/'+p+'.css">')})()</script>
 </head>
 <body>
@@ -190,6 +191,7 @@
 <section class="scr" id="s-feeddoc"></section>
 <section class="scr" id="s-ch"></section>
 <section class="scr" id="s-chfeed"></section>
+<section class="scr" id="s-tk"></section>
 
 <!-- ===================== 4 · ЧТО PARRLO ОБО МНЕ ЗНАЕТ ===================== -->
 <section class="scr" id="s-about">
@@ -669,6 +671,7 @@
 <script src="m34.js"></script>
 <script src="docs35.js"></script>
 <script src="m4.js"></script>
+<script src="m6.js"></script>
 <script>
 // состояние: ?s=<экран>&d=se|pm (iPhone SE 375×667 / 17 Pro Max 440×956)
 const STATES={
@@ -679,6 +682,7 @@ const STATES={
  'connect':['connect'],'connect-mail':['mail'],'connect-done':['maildone'],'onboarding':['ob1'],'memory':['ob2'],'mic':['ob3'],'mic-alert':['ob3','alert'],'prep-download':['prep','dl'],'prep':['prep','npu'],'prep-done':['prep','done'],'kb':['kb','abc'],'kb-translate':['kb','tr'],'kb-voice':['kb','mic'],'chat-list':['cl'],'chat-thread':['ct'],'chat-voice':['cv'],'subscription':['plus'],'settings':['settings'],'empty':['empty'],'offline':['offline'],
  'home--m34-named':['m34h','named'],'home--m34-anon':['m34h','anon'],'home--m34-incognito':['m34h','incog'],'home--m34-noname':['m34h','noname'],'home--m34-empty':['m34h','empty'],'home--m34-offline':['m34h','offline'],
  'ch--m4-connect':['ch','connect'],'ch--m4-mem-wa':['ch','mem-wa'],'ch--m4-mem-mail':['ch','mem-mail'],'ch--m4-wa-empty':['ch','wa-empty'],'ch--m4-wa-msg':['ch','wa-msg'],'ch--m4-wa-voice':['ch','wa-voice'],'ch--m4-wa-export':['ch','wa-export'],'ch--m4-wa-own':['ch','wa-own'],'ch--m4-wa-reply':['ch','wa-reply'],'ch--m4-wa-kb':['ch','wa-kb'],'ch--m4-wa-kb-done':['ch','wa-kb-done'],'ch--m4-mail-signin':['ch','mail-signin'],'ch--m4-mail-card':['ch','mail-card'],'ch--m4-mail-reply':['ch','mail-reply'],'ch--m4-mail-draft':['ch','mail-draft'],'ch--m4-err-net-wa':['ch','err-net-wa'],'ch--m4-err-net-mail':['ch','err-net-mail'],'ch--m4-err-export':['ch','err-export'],'ch--m4-err-revoked':['ch','err-revoked'],'ch--m4-feed':['chfeed'],
+ 'task--m6-list':['tk','list'],'task--m6-empty':['tk','empty'],'task--m6-card':['tk','card'],'task--m6-when':['tk','when'],'task--m6-cal':['tk','cal'],'task--m6-rm-doc':['tk','rm-doc'],'task--m6-rm-mail':['tk','rm-mail'],'task--m6-rm-msg':['tk','rm-msg'],'task--m6-perm':['tk','perm'],'task--m6-sys':['tk','sys'],'task--m6-lock':['tk','lock'],'task--m6-off':['tk','off'],'task--m6-delete':['tk','delete'],
  'home--m34-who-chip':['m34t','chip'],'home--m34-who-named':['m34t','named'],'home--m34-who-sheet':['m34t','sheet']
 };
 const q=new URLSearchParams(location.search);
@@ -692,7 +696,7 @@ const sbHTML=dev==='se'
  :'<div class="sb"><span>9:41</span><i class="isl"></i><span class="r"><i class="sig"></i><i class="bat"><i></i></i></span></div>';
 const scr=document.getElementById('s-'+st[0]);
 scr.classList.add('on');
-if(st[0]==='docs')D35(scr,st,dev);if(st[0]==='ch')C4(scr,st,dev);if(st[0]==='chfeed')C4feed(scr);if(st[0]==='feeddoc')F35(scr);scr.querySelectorAll('img[data-mark]').forEach(m=>m.src='../directions/mark-'+theme+'.svg');
+if(st[0]==='docs')D35(scr,st,dev);if(st[0]==='ch')C4(scr,st,dev);if(st[0]==='chfeed')C4feed(scr);if(st[0]==='tk')K6(scr,st,dev);if(st[0]==='feeddoc')F35(scr);scr.querySelectorAll('img[data-mark]').forEach(m=>m.src='../directions/mark-'+theme+'.svg');
 scr.insertAdjacentHTML('afterbegin',sbHTML);
 scr.querySelectorAll('.ovl').forEach(o=>o.style.display=o.dataset.ov===st[1]?'block':'none');
 if(st[0]==='m34h'){M34(scr,st[1]);M34home(scr,st[1])}
@@ -703,7 +707,7 @@ M33(scr,st,dev,q.get('l')||'ru');
 const SHORT=/(^|[\s«(—])(в|во|с|со|к|ко|о|об|и|а|у|я|на|по|до|из|за|не|ни|от|без|для|при|про|что|как|или|но|ты|его|её|это|все|всё|раз|в|—)\s/gi;
 const w=document.createTreeWalker(scr,NodeFilter.SHOW_TEXT);let n;
 while(n=w.nextNode()){let t=n.nodeValue,p;do{p=t;t=t.replace(SHORT,(m,a,b)=>a+b+' ')}while(t!==p);n.nodeValue=t.replace(/ —/g,' —').replace(/(\d) (?=[а-яa-z€%])/gi,'$1 ')}
-if(st[0]==='ch'||st[0]==='chfeed')C4nb(scr);
+if(st[0]==='ch'||st[0]==='chfeed'||st[0]==='tk')C4nb(scr);
 document.title='Parrlo · '+q.get('s');
 </script>
 </body>
