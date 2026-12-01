@@ -1,0 +1,46 @@
+/* Parrlo · M3.4 · T0 · только токены tokens.css, без новых цветов и шрифтов */
+[hidden]{display:none!important}
+/* лента-разговоры */
+.ch.pn{background:var(--p-leafSoft);color:var(--p-leaf);font:600 22px/1 var(--p-font-voice)}
+.ch.pn.u,.ch.pn.inc{background:var(--p-card2);color:var(--sec)}
+.ch.pn .i{width:24px;height:24px}
+.tag.inc{background:var(--p-sunSoft);color:var(--tx);gap:4px}.tag.inc .i{width:12px;height:12px}
+.list.v3 .row .t1{align-items:center}
+.list.v3 .row .t2 p{-webkit-line-clamp:2}
+.list.v3 .row .t2 p.mu{color:var(--sec);font-style:italic}
+.list.v3 .row .t2 p em{font-style:normal}
+.list.v3 .row .t2 p,.se .list.v3 .row .t2 p{-webkit-line-clamp:2}
+/* «Начать разговор» вместо «Попроси Parrlo…» (В2) */
+.m34h .list{flex:none}
+.startw{flex:none;margin:auto 16px 0;padding-top:8px}
+.start{height:54px;border-radius:27px;background:var(--p-sun);color:var(--p-onSun);display:flex;align-items:center;justify-content:center;gap:10px;font:var(--p-t-button);font-size:17px;box-shadow:var(--p-shadow)}
+.start .i{width:22px;height:22px}
+.off .start{background:var(--p-card2);color:var(--p-text3);box-shadow:none}
+.se .start{height:46px}
+.off .offb{margin:0 16px 8px}
+.se .off .offb{margin-bottom:4px}
+/* пустая лента */
+.m34e .emp{flex:1}
+.m34e .emp p{margin-bottom:0}
+/* Переводчик: чип собеседника (В5) */
+.m34t .body{gap:8px}
+.who-chip{align-self:center;display:inline-flex;align-items:center;gap:6px;height:36px;padding:0 12px 0 10px;border-radius:18px;background:var(--p-card);box-shadow:inset 0 0 0 1px var(--p-leaf);color:var(--p-leaf);font:600 14px/1 var(--p-font-ui);margin:6px 0 auto}
+.who-chip .i{width:17px;height:17px}.who-chip .i.d{width:15px;height:15px}
+.who-chip.set{background:var(--p-leafSoft);box-shadow:none}
+/* лист выбора собеседника */
+.wsh .fld{height:48px;margin-bottom:12px}
+.wsh .fld .ph{color:var(--p-text3)}
+.wsh .gph{font:600 12px/16px var(--p-font-ui);letter-spacing:.08em;text-transform:uppercase;color:var(--sec);margin:2px 6px 6px}
+.wsh .set{border-radius:18px;overflow:hidden;margin-bottom:10px}
+.wsh .gi{min-height:52px}
+.wsh .gi .av2{width:32px;height:32px;border-radius:10px;background:var(--p-leafSoft);color:var(--p-leaf);display:flex;align-items:center;justify-content:center;font:600 17px var(--p-font-voice);flex:none}
+.wsh .gi div{flex:1;min-width:0}
+.wsh .gi div b{display:block;font:400 16px/21px var(--p-font-ui);flex:none}
+.wsh .gi div span{display:block;font:400 13px/17px var(--p-font-ui);color:var(--sec)}
+.se .wsh .gi{min-height:46px}
+.m34t .pair span span{height:auto;background:none;box-shadow:none;padding:0;border-radius:0;display:inline}
+.wsh .gi .av2,.wsh .gi .gic{background:var(--p-card)}
+.list.v3 .row .t2 p.mu,.se .list.v3 .row .t2 p.mu{white-space:normal;-webkit-line-clamp:2}
+/* приветствие: без одинокого слова в последней строке */
+.m34h .greet p{text-wrap:balance}
+.m34e .emp p{text-wrap:balance}

@@ -1,0 +1,80 @@
+/* Parrlo · M4 «Каналы» — WhatsApp и Почта. Только токены v4 «Бирюза»; база — docs35.css (кнопка внизу в .dcd, как в M3.5). */
+.c4 .nav .who .ch.sm{width:36px;height:36px}
+.x_ill.wa,.x_ill.mail{background:var(--ch-wa);color:var(--g-wa)}
+.x_ill.mail{background:var(--ch-mail);color:var(--g-mail)}
+.dce .x_ill .i{width:36px;height:36px}.se .dce .x_ill .i{width:28px;height:28px}
+.x_opt .x_ch{color:var(--p-text3);flex:none}.x_opt .x_ch .i{width:18px;height:18px}
+.x_opt .x_ic{background:var(--ch-wa);color:var(--g-wa)}
+.x_opt:nth-child(2) .x_ic{background:var(--ch-mail);color:var(--g-mail)}
+.x_opts .x_opt:has(.x_ic .i use[href="#chats"]) .x_ic,.x_opts .x_opt:has(use[href="#mic"]) .x_ic,.x_opts .x_opt:has(use[href="#import"]) .x_ic{background:var(--p-leafSoft);color:var(--p-leaf)}
+.x_opt.on{background:var(--sel)}
+.x_opt>div>b{text-wrap:balance}.x_opt>div>span{text-wrap:pretty}
+/* лист памяти: главная кнопка — «Не запоминать» (по умолчанию выключено) */
+.cs .x_ic2.wa{background:var(--ch-wa);color:var(--g-wa)}.cs .x_ic2.mail{background:var(--ch-mail);color:var(--g-mail)}
+.cs .btn{margin-bottom:8px}
+.se .cs .btn{height:46px}
+/* сообщение / голосовое */
+.via{display:flex;align-items:center;gap:6px;font:500 12.5px/16px var(--p-font-ui);color:var(--p-text2);padding:0 4px}
+.via .i{width:14px;height:14px;color:var(--p-leaf)}
+.plr{display:flex;align-items:center;gap:10px;background:var(--p-card);box-shadow:inset 0 0 0 1px var(--line);border-radius:var(--p-r-field);padding:8px 14px 8px 8px}
+.plr .pl{width:36px;height:36px;border-radius:50%;background:var(--p-leaf);color:var(--p-onLeaf);display:flex;align-items:center;justify-content:center;flex:none}
+.plr .pl .i{width:17px;height:17px;fill:currentColor;stroke:none}
+.plr .wv{flex:1;display:flex;align-items:center;gap:2.5px;height:26px;min-width:0;overflow:hidden}
+.plr .wv i{width:3px;border-radius:2px;background:var(--p-leaf);flex:none}.plr .wv i.q{background:var(--p-line)}
+.plr b{font:500 13px/1 var(--p-font-ui);color:var(--p-text2);font-variant-numeric:tabular-nums}
+.pp2 .x_og{padding:8px 14px}.se .pp2 .x_og{font-size:13px;line-height:18px}
+.pp2 .x_tl{padding:8px 14px 10px}
+.pp2.rd2 .x_tl{padding:12px 14px 12px;font-size:19px;line-height:27px;background:var(--sel)}
+.pp2.rd2 .x_tl>i{color:var(--p-leaf)}
+.se .pp2.rd2 .x_tl{font-size:17px;line-height:24px}
+.pp2.rd2 .x_og{background:var(--p-card)}
+/* варианты ответа */
+.vl{background:var(--p-card);box-shadow:inset 0 0 0 1px var(--line);border-radius:var(--p-r-card);overflow:hidden}
+.vr{display:flex;gap:12px;padding:12px 14px;position:relative}
+.vr+.vr::before{content:"";position:absolute;left:14px;right:0;top:0;height:1px;background:var(--p-sep)}
+.vr .rd{width:22px;height:22px;border-radius:50%;box-shadow:inset 0 0 0 2px var(--p-text3);flex:none;display:flex;align-items:center;justify-content:center;color:var(--p-onSun);margin-top:1px}
+.vr.on{background:var(--sel)}.vr.on .rd{background:var(--p-sun);box-shadow:none}.vr .rd .i{width:14px;height:14px;stroke-width:2.6}
+.vr>div{flex:1;min-width:0}.vr b{display:block;font:600 16px/21px var(--p-font-ui)}
+.vr p.o{font:400 15.5px/22px var(--p-font-voice);margin-top:2px;text-wrap:pretty}
+.vr p.t{font:400 13px/18px var(--p-font-ui);color:var(--p-text2);margin-top:3px;text-wrap:pretty}
+.vr:not(.on) p.o{display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical;overflow:hidden;color:var(--p-text2)}
+.se .vr{padding:9px 12px}.se .vr p.o{font-size:14.5px;line-height:20px}
+.own{display:flex;align-items:center;gap:12px;background:var(--p-card2);border-radius:var(--p-r-field);padding:10px 14px}
+.own>.i:first-child{width:22px;height:22px;color:var(--p-leaf);flex:none}.own>.i:last-child{width:18px;height:18px;color:var(--p-text3);flex:none}
+.own>div{flex:1;min-width:0}.own b{display:block;font:600 15px/20px var(--p-font-ui)}.own span{display:block;font:400 13px/18px var(--p-font-ui);color:var(--p-text2)}
+/* своими словами */
+.ctx{display:flex;align-items:center;gap:8px;font:400 13.5px/18px var(--p-font-ui);color:var(--p-text2);background:var(--p-card2);border-radius:var(--p-r-field);padding:9px 12px}
+.ctx .i{width:17px;height:17px;color:var(--p-leaf);flex:none}
+.own2{min-height:130px}.se .own2{min-height:96px}
+.dcc.own2>p{font:400 22px/31px var(--p-font-voice)}.se .dcc.own2>p{font-size:20px;line-height:28px}
+.car{display:inline-block;width:2px;height:1.1em;background:var(--p-sun);vertical-align:-.2em;margin-left:2px;border-radius:1px}
+.micw{display:flex;flex-direction:column;align-items:center;gap:2px;margin-top:6px}
+.micw .mic{width:64px;height:64px;border-radius:50%;background:var(--p-leafSoft);color:var(--p-leaf);display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 8px color-mix(in srgb,var(--p-leaf) 10%,transparent);margin-bottom:12px}
+.micw .mic .i{width:28px;height:28px}
+.micw b{font:600 15px/20px var(--p-font-ui)}.micw>span{font:400 13px/18px var(--p-font-ui);color:var(--p-text2)}
+.se .micw .mic{width:52px;height:52px;margin-bottom:8px}
+/* ответ готов */
+.dca.two .btn{flex:1;padding:0 8px;gap:6px;font-size:15px}
+.dca.two .btn .i{width:18px;height:18px}
+/* клавиатура в WhatsApp */
+.c4.host .kb2 .pn .tx>span{white-space:nowrap}
+.c4.host .ac.ins{position:relative}
+.c4 .kb2 .pn .ac.p{padding:0 18px}
+/* почта */
+.thr{display:flex;align-items:center;gap:10px;background:var(--p-card);box-shadow:inset 0 0 0 1px var(--line);border-radius:var(--p-r-field);padding:10px 12px}
+.thr>.i{width:20px;height:20px;color:var(--g-mail);flex:none}
+.thr>div{flex:1;min-width:0}.thr i{display:block;font:600 11px/14px var(--p-font-ui);letter-spacing:.06em;text-transform:uppercase;font-style:normal;color:var(--p-leaf)}
+.thr b{display:block;font:600 15px/20px var(--p-font-ui);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dcx .x_big.g{background:var(--p-leafSoft);color:var(--p-leaf)}
+.qd .ch.wa,.qd .ch.mail{width:40px;height:40px}
+.qd>div>b,.qd>div>span{text-wrap:pretty}
+.dcx .qd .tag{flex:none}
+.c4 .dca{margin-top:0}
+/* лента */
+.row .ch.wa,.row .ch.mail{width:52px;height:52px}
+.se .row .ch.wa,.se .row .ch.mail{width:44px;height:44px}
+.row .ch.wa .i,.row .ch.mail .i{width:26px;height:26px}
+.c4 .dcb>*{flex:none}
+.c4 .dcb{gap:10px}
+.pp2.rd2{display:flex;flex-direction:column}
+.c4 .dce p{text-wrap:balance}
