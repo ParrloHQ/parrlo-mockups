@@ -10,7 +10,7 @@ Object.assign(T,{
  'q.cn.h':['Откуда приходят сообщения?','¿De dónde te llegan los mensajes?','Where do your messages come from?'],
  'q.cn.p':['Выбери канал: Parrlo объяснит, переведёт и поможет с ответом.','Elige un canal: Parrlo te lo explica, lo traduce y te ayuda a responder.','Pick a channel and Parrlo will explain, translate and help you reply.'],
  'q.cn.w':['Через «Поделиться»: сообщение, голосовое, чат','Con «Compartir»: mensaje, nota de voz o chat','With Share: a message, voice note or chat'],
- 'q.cn.m':['Gmail · письма читаются на телефоне','Gmail · los correos se leen en tu móvil','Gmail · emails are read on your phone'],
+ 'q.cn.m':['Gmail · письма хранятся на телефоне','Gmail · los correos se guardan en tu móvil','Gmail · emails are stored on your phone'],
  'q.cn.b':['Продолжить','Continuar','Continue'],
  'q.cn.f':['Память выключена, пока ты её не включишь','La memoria está desactivada hasta que la actives','Memory stays off until you turn it on'],
  /* лист памяти */
@@ -109,7 +109,7 @@ Object.assign(T,{
  /* Почта: вход */
  'q.g.h':['Подключи почту Gmail','Conecta tu Gmail','Connect Gmail'],
  'q.g.p':['Parrlo разберёт письма, переведёт и подготовит ответ.','Parrlo lee tus correos, los traduce y te prepara la respuesta.','Parrlo reads your emails, translates them and drafts your reply.'],
- 'q.g.a':['Письма читаются только на телефоне','Los correos se leen solo en tu móvil','Emails are read only on your phone'],
+ 'q.g.a':['Письма хранятся только на телефоне','Los correos se guardan solo en tu móvil','Emails are stored only on your phone'],
  'q.g.b':['Ответ — черновик в Gmail, отправляешь ты','La respuesta es un borrador en Gmail: lo envías tú','Replies are Gmail drafts — you send them'],
  'q.g.c':['Доступ можно отозвать в аккаунте Google','Puedes retirar el acceso en tu cuenta de Google','You can revoke access in your Google account'],
  'q.g.btn':['Войти через Google','Entrar con Google','Sign in with Google'],
@@ -128,7 +128,7 @@ Object.assign(T,{
  'q.c.s3':['Подпиши договор до 31 декабря','Firma el contrato antes del 31 de diciembre','Sign the lease by December 31'],
  'q.c.mem':['Память выключена: письмо не сохранится','Memoria desactivada: el correo no se guardará','Memory is off: this email won’t be saved'],
  'q.c.btn':['Ответить','Responder','Reply'],
- 'q.c.f':['Письмо читается только на телефоне','El correo se lee solo en tu móvil','This email is read only on your phone'],
+ 'q.c.f':['Письмо хранится только на телефоне','El correo se guarda solo en tu móvil','This email is stored only on your phone'],
  /* Почта: ответ */
  'q.p.thr':['В той же цепочке','En el mismo hilo','In the same thread'],
  'q.p.sub':['Re: Renovación del contrato de alquiler','Re: Lease renewal','Re: Renovación del contrato de alquiler'],
@@ -179,11 +179,11 @@ function C4(scr,st,dev){
  const dock=(btn,foot,ic='lock')=>`<div class="dcd"><div class="btn">${btn}</div><div class="dcf">${I(ic)}${k(foot)}</div></div>`;
  const nav=(cls,ic,t,sub)=>`<div class="nav ln"><span class="ib bk">${I('back').replace('class="i"','class="i l"')}</span><div class="who"><span class="ch sm ${cls}">${I(ic)}</span><div><b>${k(t)}</b><span>${k(sub)}</span></div></div><span class="ib">${I('more')}</span></div>`;
  const navW=(t,sub)=>nav('wa','wa',t,sub),navM=(t,sub)=>nav('mail','mail',t,sub);
- const dk=t=>`<div class="dk">${k(t)}</div>`;
  const hero=(cls,ic,h,p)=>`<div class="dce"><span class="x_ill ${cls}">${I(ic)}</span><h2>${k(h)}</h2><p>${k(p)}</p></div>`;
  const opt=(i,ic,b,s,on,rd)=>`<div class="x_opt ${on?'on':''}"><span class="x_ic">${I(ic)}</span><div><b>${k(b)}</b><span>${k(s)}</span></div>${rd?`<span class="x_rd">${on?I('check'):''}</span>`:`<span class="x_ch">${I('chev')}</span>`}</div>`;
  const pair=(o,t,lo,lt)=>`<div class="pp2"><div class="x_og"><i>${k(lo)}</i>${k(o)}</div><div class="x_tl"><i>${k(lt)}</i>${k(t)}</div></div>`;
- const qrows=r=>`<div class="dcc qr">${r.map(x=>`<div><i>${k(x[0])}</i><span>${k(x[1])}</span></div>`).join('')}</div>`;
+ const dk=t=>`<div class="dk">${k(t)}</div>`;
+ const qrows=r=>r.map(x=>dk(x[0])+`<div class="dcc"><p>${k(x[1])}</p></div>`).join('');
  const vars=(a,sel,full)=>`<div class="vl">${a.map((x,i)=>`<div class="vr ${i===sel?'on':''}"><span class="rd">${i===sel?I('check'):''}</span><div><b>${k(x[0])}</b><p class="o">${k(x[1])}</p>${i===sel||full?`<p class="t">${k(x[2])}</p>`:''}</div></div>`).join('')}</div>`;
  const due=(d,mo,b,s,q)=>`<div class="due ${q?'q':''}"><span class="d">${d}<small>${k(mo)}</small></span><div><b>${k(b)}</b><span>${k(s)}</span></div></div>`;
  const head=(cls,ic,t,m)=>`<div class="dch"><span class="ch ${cls}">${I(ic)}</span><div><h1>${k(t)}</h1><span class="m">${k(m)}</span></div></div>`;
@@ -313,7 +313,7 @@ function C4feed(scr){
 function C4nb(scr){
  const w=document.createTreeWalker(scr,NodeFilter.SHOW_TEXT);let n;
  while(n=w.nextNode()){const el=n.parentElement;if(!el||el.closest('svg,button'))continue;
-  let t=n.nodeValue;let pv;do{pv=t;t=t.replace(/(^|[\s\u00a0])([^\s\u00a0]{1,3})\s(?=\S)/g,'$1$2\u00a0').replace(/(\S)\s(?=\d)/g,'$1\u00a0')}while(t!==pv);const words=t.trim().split(/\s+/);
-  if(words.length>=4&&!el.closest('.nav,.tag,.tb,.key'))t=t.replace(/\s+(\S+)\s*$/,(m,a)=>'\u00a0'+a);
+  let t=n.nodeValue.replace(/\s+(ли|бы|же)(?=[\s\u00a0.,;:!?]|$)/gi,'\u00a0$1');let pv;do{pv=t;t=t.replace(/(^|[\s\u00a0])([^\s\u00a0]{1,3})\s(?=\S)/g,'$1$2\u00a0').replace(/(\S)\s(?=\d)/g,'$1\u00a0')}while(t!==pv);const words=t.trim().split(/\s+/);
+  if(words.length>=3&&!el.closest('.nav,.tag,.tb,.key'))t=t.replace(/\s+(\S+)\s*$/,(m,a)=>'\u00a0'+a);
   n.nodeValue=t}
 }

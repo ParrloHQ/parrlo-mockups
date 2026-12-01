@@ -28,11 +28,6 @@
 .pp2.rd2 .x_tl>i{color:var(--p-leaf)}
 .se .pp2.rd2 .x_tl{font-size:17px;line-height:24px}
 .pp2.rd2 .x_og{background:var(--p-card)}
-.qr{padding:4px 14px}
-.qr>div{padding:7px 0}.qr>div+div{border-top:1px solid var(--p-sep)}
-.qr i{display:block;font:600 11px/14px var(--p-font-ui);letter-spacing:.06em;text-transform:uppercase;font-style:normal;color:var(--p-text3)}
-.qr span{display:block;font:500 15px/20px var(--p-font-ui);margin-top:1px;text-wrap:pretty}
-.se .qr>div{padding:5px 0}.se .qr span{font-size:14.5px;line-height:19px}
 /* варианты ответа */
 .vl{background:var(--p-card);box-shadow:inset 0 0 0 1px var(--line);border-radius:var(--p-r-card);overflow:hidden}
 .vr{display:flex;gap:12px;padding:12px 14px;position:relative}
