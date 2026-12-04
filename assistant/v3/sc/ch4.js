@@ -13,12 +13,12 @@ def('settingsMemory',{html:`<section class="scr sc4 smem">
    <div class="gi"><span class="gic">${I('brain')}</span><div class="tx"><b>Память</b><span>Запоминать факты из разговоров и писем</span></div><span class="tgl on"></span></div>
   </div>
   <div class="grp2">
-   <div class="gi"><span class="gic">${I('user')}</span><b>Что Parrlo обо мне знает</b><span class="v">24 факта${I('chev')}</span></div>
+   <div class="gi"><span class="gic">${I('user')}</span><div class="tx"><b>Что Parrlo обо мне знает</b><span>24 факта из 5 каналов</span></div><span class="v">${I('chev')}</span></div>
    <div class="gi red"><span class="gic">${I('trash')}</span><b>Стереть память</b><span class="v">${I('chev')}</span></div>
   </div>
   <div class="nts">
    <div class="nt">${I('shield')}<span>Не запоминаю пароли, карты, NIE и темы здоровья.</span></div>
-   <div class="nt">${I('info')}<span>Выключите — и новое я запоминать не буду. То, что уже знаю, останется, пока вы это не сотрёте.</span></div>
+   <div class="nt">${I('info')}<span>Выключите — новое запоминать не буду. Уже&nbsp;известное останется, пока вы его не сотрёте.</span></div>
   </div>
  </div>
  <div class="home"><i></i></div>
@@ -65,8 +65,9 @@ def('settingsReminders',{html:`<section class="scr sc4 srem">
    <div class="gi tm"><b>Во сколько</b><div class="tseg"><span>8:00</span><span class="on">9:00</span><span>13:00</span><span>19:00</span></div></div>
   </div>
   <div class="gl">На заблокированном экране</div>
-  <div class="lock"><div class="nf"><span class="ap">${MARK}</span><div><div class="nh"><b>Parrlo</b><span>9:00</span></div><p>Срок через 3 дня, 12 дек.</p><span>Подробности — в Parrlo</span></div></div></div>
-  <div class="grp2">
+  <div class="grp2 lk">
+   <div class="lock"><div class="nf"><span class="ap">${MARK}</span><div><div class="nh"><b>Parrlo</b><span>9:00</span></div><p>Срок через 3 дня, 12 дек.</p><span>Подробности — в Parrlo</span></div></div></div>
+
    ${rd('Подробно','Срок и что сделать: «Продлить padrón»')}
    ${rd('Только срок','Без названий, имён и сумм',1)}
    ${rd('Скрыто','Просто «Напоминание Parrlo»')}
