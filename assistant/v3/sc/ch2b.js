@@ -179,11 +179,11 @@ function qr(){ /* условный QR 25×25: три метки, «шум» по
  }
  return `<svg class="qr" viewBox="-1 -1 27 27" shape-rendering="crispEdges">${fin(0,0)}${fin(N-7,0)}${fin(0,N-7)}${h}</svg>`;
 }
-def('qr',{html:SHEET('cqr',`${SHH('Разговор на двух телефонах','Собеседник наведёт камеру — и увидит перевод у себя',SOON)}
+def('qr',{html:SHEET('cqr',`${SHH('Разговор на двух телефонах','У каждого свой экран и свой микрофон',SOON)}
  <div class="qrb"><div class="qrw">${qr()}<span class="qm">${MARK}</span></div></div>
  <div class="pts2">
-  <div><span class="n">1</span><span>Собеседник сканирует код камерой — приложение ставить не нужно</span></div>
-  <div><span class="n">2</span><span>Каждый говорит в свой телефон, перевод приходит обоим</span></div>
+  <div><span class="n">1</span><span>Собеседник наводит камеру на код — ничего устанавливать не нужно</span></div>
+  <div><span class="n">2</span><span>Каждый говорит в свой телефон, перевод видят оба</span></div>
  </div>
  <div class="btn sec">${I('share')}Отправить ссылку</div>`)});
 

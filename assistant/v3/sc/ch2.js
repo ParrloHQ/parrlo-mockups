@@ -99,7 +99,7 @@ S('speaking','cvsp',{body:CTX+T1+T2+`<div class="b mine lvt"><span class="lbl"><
  hint:'Говорите как получается — паузы и «э‑э» я уберу',foot:LV('0:06',1)});
 
 /* 2.5 · говорит собеседник: верх экрана повёрнут к нему */
-S('partner','cvpt',{body:`<div class="pt"><span class="pte"><i class="rec"></i>Le escucho · español</span><h2>Hable, por favor</h2><p class="pts">Cuando termine, lo diré en ruso.</p><p class="ptl">Seca… vale. Entonces, <em>eh</em>, este jarabe: cinco mililitros, tres veces al día<i class="crt"></i></p></div>`,
+S('partner','cvpt',{body:`<div class="pt"><span class="pte"><i class="rec"></i>Le escucho · español</span><h2>Hable, por favor</h2><p class="ptx">Cuando termine, lo diré en ruso.</p><p class="ptl">Seca… vale. Entonces, <em>eh</em>, este jarabe: cinco mililitros, tres veces al día<i class="crt"></i></p></div>`,
  hint:'Говорит собеседник. Протяните ему телефон — верх экрана повёрнут к нему',foot:LV('0:09',2.4)});
 
 /* 2.6 · слушаю и привожу в порядок */
@@ -129,7 +129,7 @@ S('notChecked','cvck',{body:CTX+THEM('Сколько ей лет и скольк
 /* 2.11 · меню фразы: своя и собеседника */
 const MENU=(lb,orig)=>`<div class="mnu"><div class="mo"><span>${lb}</span><p>${orig}</p></div><div class="mi">Копировать${I('cvcopy')}</div><div class="mi">Неточно${I('cvflag')}</div></div>`;
 S('calloutMe','cvcm',{body:CTX+T1+T2+READY,
- ovl:`<div class="ovl" style="display:block"><div class="dim"></div><div class="cm me">${MINE(T3R)}${ES(T3E)}${MENU('Вы сказали дословно','«Сухой, э‑э, ну, особенно — особенно ночью, да»')}</div></div>`});
+ ovl:`<div class="ovl" style="display:block"><div class="dim"></div><div class="cm mn2">${MINE(T3R)}${ES(T3E)}${MENU('Вы сказали дословно','«Сухой, э‑э, ну, особенно — особенно ночью, да»')}</div></div>`});
 S('calloutTr','cvct',{body:CTX+T1+T2+READY,
  ovl:`<div class="ovl" style="display:block"><div class="dim"></div><div class="cm">${THEM('Кашель сухой или с мокротой?','12:40')}${MENU('Оригинал · испанский','«¿Tos seca o con mocos?»')}</div></div>`});
 
@@ -149,20 +149,20 @@ S('genderW','cvgd',{body:CTX+OLD(T3R,T3E,'12:40','old')+GB(1)+GT(1),hint:''});
 S('tapTip','cvtt',{body:CTX+T1+T2+READY+`<div class="tip">${I('info')}<div><b>Нажмите на фразу</b><span>Покажу оригинал, скопирую или отмечу неточность</span></div><span class="x2">${I('close')}</span></div>`});
 
 /* 2.15 · разговор без памяти */
-S('incognito','cvin',{body:`<span class="ctx inc">${I('cveye')}<b>Без памяти</b>· разговор не сохранится</span>`+T1+T2,
+S('incognito','cvin',{body:`<span class="ctx inc">${I('cveye')}<span><b>Без памяти</b> · разговор не сохранится</span></span>`+T1+T2,
  hint:'Когда выйдете, я забуду этот разговор'});
 
 /* 2.16 · ошибки посреди фразы: сеть, сервер, лимит облака */
 const PEND=MINE(T3R)+'<span class="meta r">Вы · 12:40 · ещё не переведено</span>';
-S('errorDemo','cver',{body:CTX+T1+T2+PEND+EC('wifioff','Нет сети — не успел перевести','Фразу я сохранил. Слушаю и распознаю и без интернета, а переведу, как только сеть вернётся.',
+S('errorDemo','cver',{body:CTX+T1+T2+PEND+EC('wifioff','Нет сети — не успел перевести','Фразу я сохранил. Распознавать могу и без интернета, а переведу, как только сеть вернётся.',
  `<span class="sb2 p">${I('refresh')}Повторить</span><span class="sb2">Скачать языки</span>`),hint:''});
 S('errorDemoServer','cver',{body:CTX+T1+T2+PEND+EC('refresh','Сервер перевода не отвечает','Интернет в порядке — молчит мой сервер. Фразу я сохранил и сам повторю через 8 секунд.',
  `<span class="sb2 p">${I('refresh')}Повторить сейчас</span><span class="sb2">Отмена</span>`),hint:''});
-S('errorDemoQuota','cver',{body:CTX+T1+T2+MINE(T3R)+ES(T3E)+`<span class="meta r"><span class="dv">${I('phone')}Переведено на iPhone</span> · 12:40</span>`+EC('cvcloud','Облачный перевод на сегодня закончился','До полуночи перевожу на iPhone — чуть проще, зато без лимита. Облако вернётся завтра.','','inf'),hint:''});
+S('errorDemoQuota','cver',{body:CTX+T1+T2+MINE(T3R)+ES(T3E)+`<span class="meta r"><span class="dv">${I('phone')}Переведено на iPhone</span> · 12:40</span>`+EC('cvcloud','Облако на сегодня закончилось','До полуночи перевожу на iPhone — чуть проще, зато без лимита. Облако вернётся завтра.','','inf'),hint:''});
 
 /* 2.17 · нет доступа к микрофону */
 S('errMic','cvmc',{body:CTX+T1+T2+EC('micoff','Нет доступа к микрофону','Без него я не слышу ни вас, ни собеседника. Разрешите доступ в Настройках — разговор не потеряется.',
- `<span class="sb2 p">Открыть Настройки</span><span class="sb2">${I('kbd')}Напечатать</span>`),hint:'',foot:BTN({off:1,ic:'micoff'})});
+ `<span class="sb2 p">${I('gear')}Настройки</span><span class="sb2">${I('kbd')}Напечатать</span>`),hint:'',foot:BTN({off:1,ic:'micoff'})});
 
 /* 2.18 · плашки: нет сети, модели готовятся */
 S('errNet','cvbn',{pre:`<div class="bn">${I('wifioff')}<div><b>Нет сети.</b> Слушаю и распознаю на iPhone, переведу, когда сеть вернётся.</div></div>`,body:CTX+T1+T2});

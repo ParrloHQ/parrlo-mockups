@@ -192,12 +192,13 @@ def('taskNew',{html:`<section class="scr sc4 tnew">
  <div class="nav ln"><span class="ib bk">${I('back','l')}</span>
   <div class="who"><span class="ch sm mail">${I('mail')}</span><div><b>Почта</b><span>Ayuntamiento de València</span></div></div>
   <span class="ib">${I('more')}</span></div>
+ <div class="bgl"><b>Renovación del padrón</b><span>1 дек. · padron@valencia.es</span><p>Le comunicamos que su inscripción en el Padrón Municipal caduca el 12 de diciembre de 2026. Para renovarla, solicite cita previa en cualquier oficina OMAC.</p></div>
  ${HOME}
  <div class="ovl on"><div class="dim"></div>
   <div class="sheet">
    <i class="grab"></i>
    <div class="shh"><div><h4>Сделать задачей</h4><p>Из письма мэрии · 1 дек.</p></div><span class="x">${I('close')}</span></div>
-   <div class="fld"><span class="lb">Задача</span><p>Продлить padrón<i class="car"></i></p></div>
+   <div class="tfl"><span class="lb">Задача</span><p>Продлить padrón<i class="car"></i></p></div>
    <div class="grp2">
     <div class="gi"><span class="gic">${I('cal')}</span><b>Срок</b><span class="v">12 дек., сб</span></div>
     <div class="gi"><span class="gic">${I('bell')}</span><b>Напомнить</b><span class="v">За 3 дня и накануне</span></div>
@@ -214,7 +215,7 @@ def('taskNew',{html:`<section class="scr sc4 tnew">
 /* 4.10 · главная: ближайшие сроки над лентой */
 const dl=(d,m,t,s,c)=>`<div class="dl${c?' '+c:''}"><span class="dd"><b>${d}</b><small>${m}</small></span><div class="tx"><b>${t}</b><span>${s}</span></div>${I('chev','cv')}</div>`;
 const rw=(ch,ic,b,tm,p,cnt)=>`<div class="row"><span class="ch ${ch}">${ic}</span><div class="tx"><div class="t1"><b>${b}</b><time${cnt?' class="n"':''}>${tm}</time></div><div class="t2"><p>${p}</p>${cnt?`<span class="cnt">${cnt}</span>`:''}</div></div></div>`;
-def('homeDeadlines',{html:`<section class="scr sc4 hdl">
+def('homeDeadlines',{html:`<section class="scr sc4 hdx">
  <div class="hd"><div class="wm">Pa<i>rr</i>lo</div>
   <div class="acts"><span class="ib f">${I('search','s')}</span><span class="me">А</span></div></div>
  <div class="home-wrap">
