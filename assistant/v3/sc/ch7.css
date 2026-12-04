@@ -1,1 +1,60 @@
-/* Parrlo · экраны витрины · ch7 */
+/* Parrlo · экраны витрины · ch7 «Parrlo Chat» (основа .c58 — в ch5.css) */
+.c7c .av,.c7n .av,.c7g .av{border-radius:50%;display:flex;align-items:center;justify-content:center;font:700 17px/1 var(--p-font-ui);flex:none;position:relative}
+
+/* ---------- карточка контакта ---------- */
+.hero7{display:flex;flex-direction:column;align-items:center;padding:4px 0 20px}
+.hero7 .av{width:96px;height:96px;font-size:38px}
+.hero7 h2{font:var(--p-t-title1);letter-spacing:-.015em;margin-top:12px}
+.hero7 p{display:flex;align-items:center;gap:6px;font:var(--p-t-subhead);color:var(--sec);margin-top:2px}
+.hero7 p .i{width:15px;height:15px;color:var(--p-leaf)}
+.act7{display:flex;gap:8px;margin-bottom:20px}
+.act7 span{flex:1 1 0;min-width:0;height:64px;border-radius:var(--p-r-tile);background:var(--p-card);box-shadow:inset 0 0 0 1px var(--line);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;font:600 13px/16px var(--p-font-ui);color:var(--p-leaf)}
+.act7 .i{width:22px;height:22px}
+.c7c .gi .v .i{width:16px;height:16px}
+.c7c .gi.red .gic .i{stroke-width:2.2}
+.se .hero7{padding:0 0 12px}
+.se .hero7 .av{width:72px;height:72px;font-size:30px}
+.se .hero7 h2{font:var(--p-t-title2);margin-top:8px}
+.se .act7{margin-bottom:14px}
+.se .act7 span{height:58px}
+
+/* ---------- новая группа ---------- */
+.gnm{display:flex;align-items:center;gap:14px;background:var(--p-card);border-radius:var(--p-r-card);box-shadow:inset 0 0 0 1px var(--line);padding:12px 14px;margin-bottom:20px}
+.gph{position:relative;width:56px;height:56px;border-radius:50%;background:var(--p-leafSoft);color:var(--p-leaf);display:flex;align-items:center;justify-content:center;flex:none}
+.gph>.i{width:26px;height:26px}
+.gph i{position:absolute;right:-2px;bottom:-2px;width:24px;height:24px;border-radius:50%;background:var(--p-sun);color:var(--p-onSun);display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 2px var(--p-card)}
+.gph i .i{width:14px;height:14px;stroke-width:2.2}
+.fl7{flex:1;min-width:0;border-bottom:2px solid var(--p-leaf);padding-bottom:6px}
+.fl7 label{display:block;font:var(--p-t-caption);letter-spacing:.02em;color:var(--sec)}
+.fl7 b{display:flex;align-items:center;font:400 17px/24px var(--p-font-ui);margin-top:2px}
+.fl7 .car{display:inline-block;width:2px;height:20px;background:var(--p-leaf);margin-left:1px}
+.c7n .gi.mb .av{width:32px;height:32px;font-size:14px}
+.c7n .gi .lg{flex:none;width:34px;text-align:center;height:22px;padding:0;border-radius:6px;background:var(--p-card2);color:var(--sec);font:700 12px/22px var(--p-font-ui);letter-spacing:.04em}
+.c7n .gi .rm{flex:none;width:28px;height:44px;display:flex;align-items:center;justify-content:flex-end;color:var(--p-text3)}
+.c7n .gi .rm .i{width:18px;height:18px}
+.c7n .m4n .i{color:var(--p-leaf)}
+.se .gnm{padding:10px 12px;margin-bottom:14px}
+.se .gph{width:48px;height:48px}
+
+/* ---------- переписка в группе ---------- */
+.c7g .nav,.se .c7g .nav{height:52px;padding:0 8px 0 4px;border-bottom:1px solid var(--p-sep)}
+.c7g .nav .who .av{width:40px;height:40px}
+.c7g .nav .who .av .i{width:22px;height:22px}
+.c7g .nav .who>div>b{font:var(--p-t-headline)}
+.c7g .nav .who>div>span{font:var(--p-t-footnote);color:var(--sec)}
+.c7g .msgs{padding:12px 16px;gap:10px}
+.c7g .day{font:var(--p-t-footnote);background:var(--p-card2)}
+.sys7{align-self:center;display:flex;align-items:center;gap:6px;max-width:100%;padding:6px 12px;border-radius:var(--p-r-chip);background:var(--p-leafSoft);font:var(--p-t-footnote);color:var(--tx);text-align:center}
+.sys7 .i{width:15px;height:15px;color:var(--p-leaf);flex:none}
+.c7g .cb2{font:400 16px/22px var(--p-font-ui)}
+.c7g .cb2 .snd{display:block;font:600 13px/18px var(--p-font-ui);margin-bottom:2px}
+.c7g .snd.s1{color:var(--av-1t)}.c7g .snd.s2{color:var(--av-2t)}.c7g .snd.s3{color:var(--av-3t)}
+.c7g .cb2.out .tr{opacity:1;font:400 15px/20px var(--p-font-ui)}
+.c7g .cb2.out .ft{opacity:1}
+.c7g .cb2.in .ft .og.n{color:var(--sec);font-weight:400}
+.c7g .dock{padding:8px 16px 0 8px;border-top:1px solid var(--p-sep)}
+.c7g .dock .pl{width:44px;height:44px}
+.c7g .dock .f{height:44px;border-radius:22px}
+.c7g .dock .mc{width:44px;height:44px}
+.se .c7g .cb2{font-size:15px;line-height:20px}
+.se .c7g .msgs{gap:7px}

@@ -1,1 +1,59 @@
-/* Parrlo · экраны витрины · ch8 */
+/* Parrlo · экраны витрины · ch8 «Настройки» (основа .c58 — в ch5.css) */
+
+/* ---------- языки ---------- */
+.c8l .pairc{margin:0 0 20px}
+.c8l .pairc .lb{font:var(--p-t-caption);letter-spacing:.06em}
+.c8l .pairc .sub{font:var(--p-t-footnote)}
+.c8l .lst{margin-bottom:16px}
+.c8l .lst .li .tx span{font:var(--p-t-footnote)}
+.c8l .lst .tag{height:24px;border-radius:8px;padding:0 8px;font:600 12px/1 var(--p-font-ui)}
+.se .c8l .pairc{margin-bottom:14px}
+.se .c8l .lst{margin-bottom:12px}
+
+/* ---------- голос: скоро ---------- */
+.c8v .lt .soon,.c8r .soon{margin-bottom:8px}
+.c8v .lt .soon{display:flex;width:max-content}
+.c8v .demo8 .pvw{padding:14px 14px 12px}
+.c8v .demo8 .pvw .pb{font:600 19px/25px var(--p-font-voice)}
+.c8v .demo8 .pvw .pb small{font:var(--p-t-footnote);color:var(--sec)}
+.c8v .demo8 .gi{border-top:1px solid var(--p-sep)}
+.c8v .demo8 .gi>b{flex:1;font-weight:500;color:var(--p-leaf)}
+.c8v .how8{margin:0;padding:0}
+.c8v .how8>div{padding:12px 14px;gap:12px}
+.c8v .how8 .ic{width:32px;height:32px;border-radius:10px;align-self:flex-start}
+.c8v .how8 .ic.n{font:600 15px/1 var(--p-font-ui)}
+.c8v .how8 b{font:600 16px/21px var(--p-font-ui)}
+.c8v .how8 span{font:var(--p-t-footnote);color:var(--sec)}
+.c8v .dock .btn .i{width:22px;height:22px}
+.se .c8v .lt small{display:none}
+.se .c8v .demo8 .pvw{padding:10px 12px 8px}
+.se .c8v .demo8 .pvw .pb{font-size:17px;line-height:22px}
+.se .c8v .how8>div{padding:8px 12px}
+.se .c8v .how8 b{font-size:15px;line-height:20px}
+
+/* ---------- запись образца ---------- */
+.c8r .stt{display:flex;flex-direction:column;gap:12px;padding-top:4px}
+.c8r .ins{font:var(--p-t-callout);color:var(--sec);text-wrap:pretty}
+.c8r .ins .soon{display:flex;width:max-content}
+.c8r .read{background:var(--p-card);border-radius:var(--p-r-card);box-shadow:inset 0 0 0 1px var(--line);padding:16px 18px;font:var(--p-t-letter);color:var(--p-text3);text-wrap:pretty}
+.c8r .read .dn{color:var(--tx)}
+.c8r .recb{display:flex;align-items:center;gap:10px;height:52px;padding:0 16px;border-radius:var(--p-r-card);background:var(--p-card2)}
+.c8r .recb .dot{width:9px;height:9px;border-radius:50%;background:var(--p-error);flex:none}
+.c8r .recb b{font:600 15px/20px var(--p-font-ui);flex:none}
+.c8r .recb .wave{flex:1;min-width:0;display:flex;align-items:center;justify-content:center;gap:2.5px;height:26px;overflow:hidden}
+.c8r .recb .wave i{width:3px;border-radius:2px;background:var(--p-leaf);flex:none}
+.c8r .recb .wave i.q{background:var(--p-line)}
+.c8r .recb .tm{flex:none;font:500 15px/20px var(--p-font-ui);color:var(--sec);font-variant-numeric:tabular-nums}
+.c8r .cns{display:flex;align-items:center;gap:12px;min-height:52px;padding:8px 14px;border-radius:var(--p-r-card);background:var(--p-card);box-shadow:inset 0 0 0 1px var(--line);font:400 16px/21px var(--p-font-ui)}
+.c8r .cns .cb{width:24px;height:24px;border-radius:7px;background:var(--p-leaf);color:var(--p-onLeaf);display:flex;align-items:center;justify-content:center;flex:none}
+.c8r .cns .cb .i{width:16px;height:16px;stroke-width:2.6}
+.c8r .dln{padding:0}
+.c8r .dln .drf{margin-left:2px}
+.rec8{display:flex;align-items:center;justify-content:space-between}
+.rec8 .side{width:88px;min-height:44px;display:flex;align-items:center;font:600 16px/1 var(--p-font-ui);color:var(--p-leaf)}
+.rec8 .stop{width:72px;height:72px;border-radius:50%;box-shadow:inset 0 0 0 4px var(--p-line);display:flex;align-items:center;justify-content:center;flex:none}
+.rec8 .stop i{width:28px;height:28px;border-radius:8px;background:var(--p-error)}
+.se .c8r .stt{gap:10px}
+.se .c8r .read{padding:12px 14px;font-size:17px;line-height:26px}
+.se .c8r .cns{min-height:48px;font-size:15px;line-height:20px}
+.se .rec8 .stop{width:64px;height:64px}.se .rec8 .stop i{width:24px;height:24px}

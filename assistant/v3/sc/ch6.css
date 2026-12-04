@@ -34,7 +34,7 @@
 .imp2 .tx>span{display:block;font:var(--p-t-footnote);color:var(--sec);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .imp2 .ac{flex:none;height:38px;border-radius:19px;padding:0 14px;display:flex;align-items:center;gap:6px;font:600 15px/1 var(--p-font-ui);background:var(--p-card2);color:var(--tx)}
 .imp2 .ac .i{width:17px;height:17px}
-.imp2 .ru{font:var(--p-t-footnote);color:var(--tx);margin-top:2px;padding-right:4px;text-wrap:pretty}
+.imp2 .ru{font:var(--p-t-footnote);color:var(--tx);margin-top:2px;padding-right:4px;text-wrap:balance}
 .imp2 .ru span{color:var(--sec)}
 .imp2 .vch{display:flex;gap:8px;margin-top:10px}
 .imp2 .vch span{flex:1 1 0;min-width:0;height:38px;border-radius:19px;background:var(--p-card2);display:flex;align-items:center;justify-content:center;font:600 15px/1 var(--p-font-ui);color:var(--tx);white-space:nowrap}
@@ -48,7 +48,7 @@
 .c6v .m4sh .shh p{display:flex;align-items:center;flex-wrap:wrap;gap:4px 8px}
 .c6v .flow{border-radius:var(--p-r-card);background:var(--p-card2);padding:2px 0;margin-bottom:6px}
 .c6v .flow>div{display:flex;gap:12px;align-items:flex-start;padding:10px 14px}
-.c6v .flow>div+div{border-top:1px solid var(--p-sep)}
+.c6v .flow>div+div{border-top:1px solid var(--p-line)}
 .c6v .flow .ic{width:32px;height:32px;border-radius:10px;flex:none;display:flex;align-items:center;justify-content:center;background:var(--p-card);color:var(--p-leaf)}
 .c6v .flow .ic .i{width:18px;height:18px}
 .c6v .flow b{display:block;font:600 16px/21px var(--p-font-ui)}

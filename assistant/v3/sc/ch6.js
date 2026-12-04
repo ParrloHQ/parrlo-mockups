@@ -50,7 +50,7 @@ def('kbImproveChips',{html:`<section class="scr host kbh c58 c6k">${HOSTTOP}
   ${TB('pen')}
   <div class="imp2">
    <div class="ih"><div class="tx"><b>${I('check')}Улучшили: мягче</b></div><span class="ac">${I('undo')}Отменить</span></div>
-   <p class="ru"><span>По-русски:</span> Отлично! Завтра с 10 мне очень удобно. Буду дома.</p>
+   <p class="ru"><span>По-русски:</span> Отлично! С 10 утра мне удобно, буду дома.</p>
    <div class="vch"><span>Короче</span><span class="on">Мягче</span><span>По-другому</span></div>
   </div>
   <div class="rows" data-kb></div>
@@ -70,7 +70,7 @@ def('kbVoiceConsent',{html:`<section class="scr host kbh c58 c6k c6v">${HOSTTOP}
   <div class="sheet m4sh"><span class="grab"></span>
    <div class="shh"><div><h4>Диктовка в клавиатуре</h4><p>Кто что получает <span class="drf">черновик · проверит юрист</span></p></div><span class="x">${I('close')}</span></div>
    <div class="flow">
-    <div><span class="ic">${I('mic')}</span><div><b>Сервер распознавания</b><span>Получает запись голоса, превращает её в текст и сразу удаляет.</span></div></div>
+    <div><span class="ic">${I('mic')}</span><div><b>Сервер распознавания</b><span>Получает запись голоса, превращает её в&nbsp;текст и сразу удаляет.</span></div></div>
     <div><span class="ic">${I('tr')}</span><div><b>Сервер перевода</b><span>Получает только текст — когда вы нажали «Перевести». Не хранит.</span></div></div>
     <div><span class="ic">${I('user')}</span><div><b>Собеседник</b><span>Получает только то, что вы отправите сами.</span></div></div>
    </div>
