@@ -57,3 +57,153 @@
 .se .c6v .flow>div{padding:7px 12px}
 .se .c6v .flow b{font-size:15px;line-height:20px}
 .se .c6v .m4sh .btn{margin-top:10px}
+
+/* =====================================================================
+   M3.5 · голос, раскладки и состояния клавиатуры (.c6x)
+   ===================================================================== */
+/* панель Parrlo: ключ Parrlo со значком, выключенные вкладки */
+.c6x .kb2 .tb .pk{position:relative}
+.c6x .kb2 .tb .pk>i{position:absolute;top:5px;right:12px;width:10px;height:10px;border-radius:50%;background:var(--p-warn);box-shadow:0 0 0 2px var(--p-kb)}
+.c6x .kb2 .tb span.off{color:var(--p-text3);opacity:.45}
+.se .c6x .kb2 .tb .pk>i{top:3px;right:9px}
+
+/* лист внутри клавиатуры: занимает место клавиш, высота клавиатуры не меняется */
+.c6x .kbz{display:grid}
+.c6x .kbz>*{grid-area:1/1;min-width:0}
+.c6x .kbz.cov .rows{visibility:hidden}
+.c6x .vs{margin:2px 5px 6px;border-radius:18px;background:var(--p-key);box-shadow:0 1px 0 rgba(0,0,0,.18);padding:10px 10px 12px;display:flex;flex-direction:column}
+.c6x .vh{display:flex;align-items:center;gap:8px;height:34px;flex:none;padding-left:4px}
+.c6x .vh .sp{flex:1}
+.c6x .x{width:34px;height:34px;border-radius:50%;background:var(--p-card2);display:flex;align-items:center;justify-content:center;color:var(--tx);flex:none}
+.c6x .x .i{width:16px;height:16px;stroke-width:2.2}
+.c6x .vh b{display:flex;align-items:center;gap:6px;font:var(--p-t-headline);color:var(--tx);white-space:nowrap}
+.c6x .vh b .i{width:18px;height:18px;color:var(--p-leaf);stroke-width:2.4}
+.c6x .vh .mt{font:var(--p-t-subhead);color:var(--sec);font-variant-numeric:tabular-nums}
+.c6x .vh .lg{height:34px;border-radius:17px;margin-left:-4px;background:var(--p-card2);padding:0 10px 0 14px;display:flex;align-items:center;gap:4px;font:600 15px/1 var(--p-font-ui);color:var(--tx)}
+.c6x .vh .lg .i{width:16px;height:16px;color:var(--sec)}
+.c6x .vh .rec{display:flex;align-items:center;gap:8px;font:var(--p-t-headline);color:var(--tx)}
+.c6x .vh .rec i{width:9px;height:9px;border-radius:50%;background:var(--p-error)}
+.c6x .vh .tmr{font:600 17px/22px var(--p-font-ui);font-variant-numeric:tabular-nums;color:var(--tx)}
+.c6x .vh .tmr small{font:var(--p-t-subhead);color:var(--sec)}
+.c6x .vc{flex:1;min-height:80px;display:flex;align-items:center;justify-content:center;position:relative}
+.c6x .mb{width:64px;height:64px;border-radius:50%;background:var(--p-leaf);color:var(--p-onLeaf);display:flex;align-items:center;justify-content:center;position:relative}
+.c6x .mb .i{width:28px;height:28px}
+.c6x .mb.st{width:58px;height:58px}
+.c6x .mb .sq{width:20px;height:20px;border-radius:5px;background:currentColor}
+.c6x .rg{position:absolute;left:50%;top:50%;width:76px;height:76px;transform:translate(-50%,-50%) rotate(-90deg)}
+.c6x .rg circle{fill:none;stroke:var(--p-card2);stroke-width:4}
+.c6x .rg .pr{stroke:var(--p-leaf);stroke-linecap:round}
+.c6x .rg.wn .pr{stroke:var(--p-warn)}
+.c6x .vt{flex:none;display:flex;flex-direction:column;align-items:center;gap:2px;text-align:center;padding:0 12px}
+.c6x .vt b{font:var(--p-t-headline);color:var(--tx)}
+.c6x .vt span{font:var(--p-t-footnote);color:var(--sec);text-wrap:balance}
+.c6x .vt .wt{display:inline-flex;align-items:flex-start;gap:6px;color:var(--p-warn);font-weight:600;text-align:left}
+.c6x .vt .wt .i{width:16px;height:16px;flex:none;margin-top:1px}
+.c6x .wv{height:32px;display:flex;align-items:center;gap:3px;margin:6px 4px 0;flex:none}
+.c6x .wv i{flex:1 1 0;min-width:0;border-radius:2px;background:var(--p-leaf)}
+.c6x .wv i.q{background:var(--p-line)}
+.c6x .spn{width:48px;height:48px;display:block;animation:c6spin 1s linear infinite}
+.c6x .spn svg{width:48px;height:48px;display:block}
+.c6x .spn circle{fill:none;stroke:var(--p-card2);stroke-width:4}
+.c6x .spn .pr{stroke:var(--p-leaf);stroke-linecap:round;stroke-dasharray:32 126}
+@keyframes c6spin{to{transform:rotate(360deg)}}
+.c6x .bi{width:56px;height:56px;border-radius:50%;background:var(--p-warnSoft);color:var(--p-warn);display:flex;align-items:center;justify-content:center}
+.c6x .bi .i{width:26px;height:26px}
+.c6x .ab{display:flex;gap:8px;margin-top:12px;flex:none}
+.c6x .ab>span,.c6x .nf .b1{flex:1 1 0;min-width:0;height:40px;border-radius:20px;display:flex;align-items:center;justify-content:center;gap:6px;font:600 15px/1 var(--p-font-ui);white-space:nowrap;padding:0 12px}
+.c6x .b1{background:var(--p-sun);color:var(--p-onSun)}
+.c6x .b2{background:var(--p-card2);color:var(--tx)}
+.c6x .ab .i{width:17px;height:17px}
+
+/* текст готов: оригинал и перевод */
+.c6r .pr2{margin-top:6px;display:flex;flex-direction:column;gap:6px}
+.c6r .pr2>div{padding:0 4px}
+.c6r .pr2 small{display:block;font:var(--p-t-caption);color:var(--sec);letter-spacing:.02em}
+.c6r .pr2 p{font:var(--p-t-subhead);color:var(--tx);margin-top:1px;text-wrap:pretty}
+.c6r .pr2 .es{background:var(--p-card2);border-radius:12px;padding:8px 12px 9px}
+.c6r .pr2 .es p{font:400 16px/21px var(--p-font-ui)}
+
+/* голосовое из текста */
+.c6n .pl{display:flex;align-items:center;gap:10px;margin-top:8px;background:var(--p-card2);border-radius:14px;padding:8px 12px 8px 8px}
+.c6n .pb{width:40px;height:40px;border-radius:50%;background:var(--p-leaf);color:var(--p-onLeaf);display:flex;align-items:center;justify-content:center;flex:none}
+.c6n .pb .i{width:18px;height:18px;margin-left:2px;fill:currentColor}
+.c6n .pl .wv{flex:1;min-width:0;margin:0;height:28px;gap:2.5px}
+.c6n .pl .mt{flex:none;font:500 13px/1 var(--p-font-ui);color:var(--sec);font-variant-numeric:tabular-nums}
+.c6n .nt{display:flex;gap:8px;align-items:flex-start;margin-top:8px;padding:0 4px;font:var(--p-t-footnote);color:var(--sec);text-wrap:pretty}
+.c6n .nt .i{width:16px;height:16px;flex:none;color:var(--p-leaf);margin-top:1px}
+
+/* раскладки: переключатель и QWERTY */
+.c6x .lsw{margin:0 5px 8px;display:flex;gap:4px;padding:3px;border-radius:13px;background:var(--p-key2)}
+.c6x .lsw span{flex:1 1 0;min-width:0;height:34px;border-radius:10px;display:flex;align-items:center;justify-content:center;gap:5px;font:600 15px/1 var(--p-font-ui);color:var(--tx);white-space:nowrap}
+.c6x .lsw span.on{background:var(--p-key);box-shadow:0 1px 0 rgba(0,0,0,.18)}
+.c6x .lsw .i{width:15px;height:15px;color:var(--p-leaf);stroke-width:2.6}
+.c6x .q-es .r.q3 .key:not(.f),.c6x .q-en .r.q3 .key:not(.f){flex:0 0 calc((100% - 54px)/10)}
+.c6x .r.q3 .key.f{flex:1 1 0}
+.c6x .q-es .r.q3 .key.f:first-child,.c6x .q-en .r.q3 .key.f:first-child{margin-right:calc((100% - 54px)/40)}
+.c6x .q-es .r.q3 .key.f:last-child,.c6x .q-en .r.q3 .key.f:last-child{margin-left:calc((100% - 54px)/40)}
+.c6x .r.in9{padding:0 calc((100% - 54px)/20)}
+.c6x .q-num .r.n3 .key:not(.f){flex:1.45 1 0}
+.c6x .q-num .r.n3 .key.f{flex:1.35 1 0}
+.c6x .q-num .key{font-variant-numeric:tabular-nums}
+
+/* подсказка над ключом Parrlo */
+.c6x .tip{position:relative;margin:6px 5px 8px;border-radius:16px;background:var(--p-key);box-shadow:0 1px 0 rgba(0,0,0,.18);display:flex;align-items:flex-start;gap:10px;padding:10px 10px 12px 12px}
+.c6x .tip .ar{position:absolute;top:-6px;left:28px;width:12px;height:12px;background:var(--p-key);transform:rotate(45deg);border-radius:2px}
+.se .c6x .tip .ar{left:24px}
+.c6x .tip .ti{width:32px;height:32px;border-radius:10px;background:var(--p-warnSoft);color:var(--p-warn);display:flex;align-items:center;justify-content:center;flex:none}
+.c6x .tip .ti .i{width:18px;height:18px}
+.c6x .tip>div{flex:1;min-width:0;padding-top:1px}
+.c6x .tip b{display:block;font:600 15px/20px var(--p-font-ui);color:var(--tx)}
+.c6x .tip>div>span{display:block;font:var(--p-t-footnote);color:var(--sec);margin-top:1px;text-wrap:pretty}
+.c6x .tip .x{width:30px;height:30px}
+
+/* без полного доступа */
+.c6x .nf{margin:0 5px 8px;border-radius:18px;background:var(--p-key);box-shadow:0 1px 0 rgba(0,0,0,.18);padding:12px 12px 12px 14px}
+.c6x .nf .h{display:flex;align-items:center;gap:8px;font:var(--p-t-headline);color:var(--tx)}
+.c6x .nf .h .i{width:18px;height:18px;color:var(--sec)}
+.c6x .nf .cols{display:flex;gap:12px;margin-top:10px}
+.c6x .nf .cols>div{flex:1 1 0;min-width:0}
+.c6x .nf small{display:block;font:var(--p-t-caption);letter-spacing:.08em;text-transform:uppercase;color:var(--sec)}
+.c6x .nf ul{list-style:none;margin:6px 0 0;padding:0;display:flex;flex-direction:column;gap:3px}
+.c6x .nf li{position:relative;padding-left:16px;font:400 15px/20px var(--p-font-ui);color:var(--tx)}
+.c6x .nf li::before{content:'';position:absolute;left:2px;top:7px;width:6px;height:6px;border-radius:50%;background:var(--p-leaf)}
+.c6x .nf .n li{color:var(--sec)}
+.c6x .nf .n li::before{top:9px;height:2px;width:8px;left:1px;border-radius:1px;background:var(--p-text3)}
+.c6x .nf .path{margin:10px 0 0;font:var(--p-t-footnote);color:var(--sec)}
+.c6x .nf .b1{margin-top:10px}
+
+/* полоски над клавишами: «Вставить» после диктовки, ответ из Parrlo */
+.c6x .kb2 .pn b{font:600 15px/20px var(--p-font-ui)}
+.c6x .kb2 .pn .tx>span{font:var(--p-t-footnote)}
+.c6x .kb2 .pn .ac{font:600 15px/1 var(--p-font-ui);padding:0 16px}
+.c6x .kb2 .pn .ic{width:36px;height:36px;border-radius:50%;background:var(--p-leafSoft);color:var(--p-leaf);display:flex;align-items:center;justify-content:center;flex:none}
+.c6x .kb2 .pn .ic .i{width:18px;height:18px}
+.c6x .kb2 .pn .av{width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;font:700 15px/1 var(--p-font-ui);flex:none}
+.c6x .kb2 .pn{padding-left:10px}
+
+/* SE: компактнее, клавиши как в iOS на 4,7″ */
+.se .c6x .vs{padding:8px 8px 10px}
+.se .c6x .vh{height:32px}
+.se .c6x .x{width:32px;height:32px}
+.se .c6x .vh .lg{height:32px}
+.se .c6x .vc{min-height:68px}
+.se .c6x .mb{width:56px;height:56px}
+.se .c6x .mb.st{width:50px;height:50px}
+.se .c6x .mb .i{width:24px;height:24px}
+.se .c6x .rg{width:66px;height:66px}
+.se .c6x .wv{height:26px;margin-top:4px}
+.se .c6x .ab{margin-top:8px}
+.se .c6x .ab>span,.se .c6x .nf .b1{height:36px;font-size:14px}
+.se .c6x .lsw{margin-bottom:6px}
+.se .c6x .lsw span{height:30px;font-size:14px}
+.se .c6x .tip{padding:8px 8px 10px 10px;margin-bottom:6px}
+.se .c6x .nf{padding:10px 10px 10px 12px;margin-bottom:6px}
+.se .c6x .nf .cols{margin-top:6px}
+.se .c6x .nf li{font-size:14px;line-height:18px}
+.se .c6x .nf ul{gap:1px;margin-top:4px}
+.se .c6x .nf .path,.se .c6x .nf .b1{margin-top:8px}
+.se .c6r .pr2 .es{padding:6px 10px 7px}
+.se .c6r .pr2 .es p{font-size:15px;line-height:20px}
+.se .c6r .pr2 p{font-size:14px;line-height:19px}
+.se .c6n .pl{padding:6px 10px 6px 6px}
+.se .c6n .pb{width:36px;height:36px}

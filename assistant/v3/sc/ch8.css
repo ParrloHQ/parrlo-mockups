@@ -57,3 +57,154 @@
 .se .c8r .read{padding:12px 14px;font-size:17px;line-height:26px}
 .se .c8r .cns{min-height:48px;font-size:15px;line-height:20px}
 .se .rec8 .stop{width:64px;height:64px}.se .rec8 .stop i{width:24px;height:24px}
+
+/* ---------- общее для новых экранов ch8 ---------- */
+.c8o .gh8,.c8g .gh8{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.gh8 b{font:var(--p-t-caption);letter-spacing:.02em;text-transform:none;color:var(--sec);font-variant-numeric:tabular-nums}
+.c58 .gl+.grp2,.c58 .gl+.kv8{margin-top:0}
+.c58 .stt>.m4n+.m4n{margin-top:10px}
+.c58 .lt .soon{display:flex;width:max-content;margin-bottom:8px}
+.c58 .tag .i{width:13px;height:13px;stroke-width:2.4}
+.c58 .gi>.tag{height:24px;border-radius:8px;padding:0 8px;font:600 12px/1 var(--p-font-ui);gap:3px}
+
+/* статус-карточка */
+.st8{position:relative;display:flex;flex-wrap:wrap;align-items:center;gap:12px;padding:14px;margin-bottom:20px;border-radius:var(--p-r-card);background:var(--p-card);box-shadow:inset 0 0 0 1px var(--line)}
+.st8>div{flex:1;min-width:0}
+.st8 b{display:block;font:var(--p-t-headline);text-wrap:balance}
+.st8>div>span{display:block;font:var(--p-t-subhead);color:var(--sec);margin-top:2px;text-wrap:pretty}
+.st8 em{font-style:normal;color:var(--tx);font-weight:500;font-variant-numeric:tabular-nums}
+.st8 .si{width:44px;height:44px;border-radius:14px;flex:none;display:flex;align-items:center;justify-content:center;background:var(--p-leafSoft);color:var(--p-leaf)}
+.st8 .si .i{width:22px;height:22px}
+.st8.ok{box-shadow:inset 0 0 0 1.5px var(--p-leaf)}
+.st8.nt .si{background:var(--p-card2);color:var(--sec)}
+.st8 .pg8{flex-basis:100%;margin-top:2px}
+.st8 .drf{margin-left:4px}
+.pg8{display:block;height:6px;border-radius:3px;background:var(--p-card2);overflow:hidden}
+.pg8 i{display:block;height:100%;border-radius:3px;background:var(--p-leaf)}
+
+/* строки языков */
+.lr8 .tx span em{font-style:normal;color:var(--tx);font-weight:500;font-variant-numeric:tabular-nums}
+.lr8.now .tx .pg8{height:4px;margin-top:7px;margin-right:4px}
+.get8{min-height:44px;display:flex;align-items:center;gap:6px;font:600 15px/1 var(--p-font-ui);color:var(--p-leaf);flex:none}
+.get8 .i{width:18px;height:18px;stroke-width:2.2}
+.pz8{width:32px;height:32px;border-radius:50%;flex:none;display:flex;align-items:center;justify-content:center;background:var(--p-card2);color:var(--tx)}
+.pz8 .i{width:14px;height:14px;stroke-width:2.6}
+.c8o .dock .btn .i{width:20px;height:20px}
+.c8rd .lt .rdm{display:block;margin-bottom:16px}
+.c8rd .lt small{margin-top:8px}
+
+/* лицензии */
+.c8c .grp2{margin-bottom:18px}
+.c8c .gi>b{font:400 16px/21px var(--p-font-ui)}
+.c8c .gi .v{font:var(--p-t-subhead)}
+.c8c .gi .v .i{color:var(--p-text3);margin-left:4px}
+.c8t .stt{display:flex;flex-direction:column;gap:12px;min-height:0}
+.c8t .m4n{margin:0}
+.c8t .lt small{word-break:break-word}
+.lic8{flex:0 1 auto;min-height:0;display:flex;flex-direction:column;overflow:hidden;border-radius:var(--p-r-card);background:var(--p-card);box-shadow:inset 0 0 0 1px var(--line);font:400 14px/21px var(--p-font-ui);color:var(--tx);text-wrap:pretty}
+.lic8 .in{min-height:0;overflow:hidden;padding:16px}
+.c8t .stt{padding-bottom:16px}
+.se .c8t .stt{padding-bottom:12px}
+.se .lic8 .in{padding:12px 14px 0;-webkit-mask:linear-gradient(#000 calc(100% - 56px),transparent);mask:linear-gradient(#000 calc(100% - 56px),transparent)}
+.lic8 p+p{margin-top:10px}
+.lic8 p:first-child{font-weight:600}
+
+/* ключ */
+.key8{border-radius:var(--p-r-card);background:var(--p-card);box-shadow:inset 0 0 0 1px var(--line);padding:14px 14px 14px;margin-bottom:20px}
+.key8 .kh{display:flex;align-items:center;gap:12px}
+.key8 .kh b{flex:1;font:var(--p-t-headline)}
+.key8 .gic{width:32px;height:32px;border-radius:10px;display:flex;align-items:center;justify-content:center;flex:none;background:var(--p-leafSoft);color:var(--p-leaf)}
+.key8 .gic .i{width:18px;height:18px}
+.key8 .tag{height:24px;border-radius:8px;padding:0 8px;font:600 12px/1 var(--p-font-ui);gap:3px}
+.key8 .km{display:flex;align-items:center;gap:14px;margin:14px 0 6px;padding:12px 14px;border-radius:16px;background:var(--p-card2);font:600 22px/28px var(--p-font-ui);letter-spacing:.08em;color:var(--p-text3);font-variant-numeric:tabular-nums}
+.key8 .km b{color:var(--tx);letter-spacing:.06em}
+.key8 .kf{font:var(--p-t-footnote);color:var(--sec);padding:0 2px}
+
+/* диагностика */
+.kv8{border-radius:var(--p-r-card);background:var(--p-card);box-shadow:inset 0 0 0 1px var(--line);padding:2px 14px;margin-bottom:18px}
+.kv8 .kv{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:40px}
+.kv8 .kv+.kv{border-top:1px solid var(--p-sep)}
+.kv8 .kv>span{font:var(--p-t-subhead);color:var(--sec);white-space:nowrap}
+.kv8 .kv>b{display:flex;align-items:center;gap:7px;font:500 15px/20px var(--p-font-ui);font-variant-numeric:tabular-nums;white-space:nowrap;min-width:0}
+.kv8 .kv>b i{width:8px;height:8px;border-radius:50%;background:var(--p-leaf);flex:none}
+.kv8 .kv>b.w{color:var(--p-warn)}.kv8 .kv>b.w i{background:var(--p-warn)}
+.c8g .dock .btn .i{width:20px;height:20px}
+.c8g .rid{font:var(--p-t-footnote);color:var(--sec);text-align:center;padding-top:8px;font-variant-numeric:tabular-nums}
+
+/* тарифы */
+.pl8{display:flex;align-items:center;gap:12px;padding:14px;border-radius:var(--p-r-card);background:var(--p-card);box-shadow:inset 0 0 0 1px var(--line);margin-bottom:10px}
+.pl8.on{box-shadow:inset 0 0 0 2px var(--p-leaf);background:var(--sel)}
+.pl8 .rd{width:22px;height:22px;border-radius:50%;box-shadow:inset 0 0 0 2px var(--p-text3);flex:none;align-self:flex-start;margin-top:3px}
+.pl8.on .rd{box-shadow:inset 0 0 0 7px var(--p-leaf)}
+.pl8 .tx{flex:1;min-width:0}
+.pl8 .tx b{display:flex;align-items:center;gap:8px;font:600 20px/26px var(--p-font-voice)}
+.pl8 .tx b .tag{height:22px;border-radius:7px;padding:0 7px;font:600 12px/1 var(--p-font-ui)}
+.pl8 .tx>span{display:block;font:var(--p-t-footnote);color:var(--sec);margin-top:2px;text-wrap:pretty}
+.pl8 .pr{flex:none;text-align:right;align-self:flex-start}
+.pl8 .pr b{display:block;font:600 17px/26px var(--p-font-ui);font-variant-numeric:tabular-nums}
+.pl8 .pr span{display:block;font:var(--p-t-footnote);color:var(--sec)}
+.chg8{margin-top:6px;padding:12px 14px;border-radius:var(--p-r-card);background:var(--p-card2)}
+.chg8 h5{font:var(--p-t-caption);letter-spacing:.08em;text-transform:uppercase;color:var(--sec);margin-bottom:6px}
+.chg8 ul{list-style:none;display:flex;flex-direction:column;gap:4px;font:var(--p-t-subhead)}
+.chg8 li{position:relative;padding-left:16px;text-wrap:pretty}
+.chg8 li::before{content:"";position:absolute;left:3px;top:8px;width:4px;height:4px;border-radius:2px;background:var(--p-text3)}
+.c58 .btn.dis{background:var(--p-card2);color:var(--p-text3)}
+.c8p .fine{padding:8px 8px 0}
+
+/* скоро: общее */
+.c8s .stt{display:flex;align-items:center;justify-content:center}
+.sn8{display:flex;flex-direction:column;align-items:center;text-align:center;padding:0 12px 40px}
+.sn8 .mk{width:88px;height:88px;border-radius:28px;background:var(--p-leafSoft);display:flex;align-items:center;justify-content:center;margin-bottom:18px}
+.sn8 .mk img{width:48px;height:55px}
+.sn8 h2{font:var(--p-t-title1);letter-spacing:-.015em;margin-top:12px;text-wrap:balance}
+.sn8 p{font:var(--p-t-callout);color:var(--sec);margin-top:8px;max-width:320px;text-wrap:pretty}
+.c8s .dock .btn .i{width:20px;height:20px;color:var(--p-leaf)}
+
+/* пригласить */
+.c8i .st8 .si .i{width:24px;height:24px}
+.ln8{display:flex;align-items:center;gap:12px;min-height:52px;padding:0 6px 0 16px;border-radius:var(--p-r-card);background:var(--p-card);box-shadow:inset 0 0 0 1px var(--line);margin-bottom:20px}
+.ln8>span:first-child{flex:1;min-width:0;font:500 16px/21px var(--p-font-ui);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ln8 .cp{display:flex;align-items:center;gap:6px;height:40px;padding:0 12px;border-radius:var(--p-r-pill);background:var(--p-leafSoft);color:var(--p-leaf);font:600 14px/1 var(--p-font-ui);flex:none}
+.ln8 .cp .i{width:16px;height:16px}
+.sh8{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:16px}
+.sh8>span{display:flex;flex-direction:column;align-items:center;gap:8px;padding:14px 4px 12px;border-radius:var(--p-r-card);background:var(--p-card);box-shadow:inset 0 0 0 1px var(--line);font:500 13px/18px var(--p-font-ui);min-width:0}
+.sh8 i{width:44px;height:44px;border-radius:14px;display:flex;align-items:center;justify-content:center}
+.sh8 i .i{width:22px;height:22px}
+.sh8 i.wa{background:var(--ch-wa);color:var(--g-wa)}.sh8 i.tg{background:var(--ch-tg);color:var(--g-tg)}.sh8 i.im{background:var(--ch-im);color:var(--g-im)}
+.c8i .m4n{margin:0}
+.c8i .dock .btn .i{width:20px;height:20px}
+
+/* лимит */
+.c8m .mtr{margin:0 0 20px}
+.c8m .mtr .bar i{background:var(--p-leaf)}
+.c8m .mtr .why{margin-top:0}
+.c8m .dock .btn .i{width:20px;height:20px}
+
+/* ---------- iPhone SE ---------- */
+.se .st8{padding:10px 12px;gap:10px;margin-bottom:14px}
+.se .st8 .si{width:36px;height:36px;border-radius:12px}.se .st8 .si .i{width:19px;height:19px}
+.se .st8 b{font-size:16px;line-height:21px}
+.se .st8>div>span{font-size:14px;line-height:19px}
+.se .c8rd .lt .rdm{margin-bottom:10px}
+.se .c8c .grp2{margin-bottom:12px}
+.se .c8c .gi>b{font-size:15px}
+.se .c8c .gi .v{font-size:14px}
+.se .lic8{font-size:13px;line-height:19px}
+.se .key8{padding:10px 12px;margin-bottom:14px}
+.se .key8 .km{margin:10px 0 4px;padding:8px 12px;font-size:19px;line-height:24px;gap:12px}
+.se .kv8{margin-bottom:12px}
+.se .kv8 .kv{min-height:33px}
+.se .c8g .lt small{display:none}
+.se .c8g .kv8{margin-bottom:10px}
+.se .kv8 .kv>span{font-size:14px}.se .kv8 .kv>b{font-size:14px}
+.se .c8g .rid{display:none}
+.se .pl8{padding:10px 12px;margin-bottom:8px}
+.se .pl8 .tx b{font-size:18px;line-height:23px}
+.se .pl8 .pr b{line-height:23px}
+.se .chg8{padding:9px 12px}
+.se .chg8 ul{font-size:14px;line-height:19px;gap:2px}
+.se .sn8 .mk{width:72px;height:72px;border-radius:24px;margin-bottom:14px}.se .sn8 .mk img{width:40px;height:46px}
+.se .sn8 h2{font-size:24px;line-height:30px}
+.se .ln8{min-height:48px;margin-bottom:14px}
+.se .sh8{margin-bottom:12px}.se .sh8>span{padding:10px 4px 8px;gap:6px}.se .sh8 i{width:38px;height:38px}
+.se .c8m .mtr{margin-bottom:14px}
