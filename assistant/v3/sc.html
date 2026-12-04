@@ -124,9 +124,9 @@ scr.classList.add('on');
 if(!scr.querySelector('.sb'))scr.insertAdjacentHTML('afterbegin',sbHTML);
 if(o&&o.init)o.init(scr,dev,theme);
 // неразрывный пробел после коротких слов — без висячих предлогов и союзов
-const SHORT=/(^|[\s«(—])(в|во|с|со|к|ко|о|об|и|а|у|я|на|по|до|из|за|не|ни|от|без|для|при|про|что|как|или|но|вы|вас|вам|его|её|это|все|всё|раз|—)\s/gi;
+const SHORT=/(?<=^|[\s\u00a0«(—])(в|во|с|со|к|ко|о|об|и|а|у|я|на|по|до|из|за|не|ни|от|без|для|при|про|что|как|или|но|вы|вас|вам|его|её|это|все|всё|раз|—) (?=\S)/gi;
 const w=document.createTreeWalker(scr,NodeFilter.SHOW_TEXT);let n;
-while(n=w.nextNode()){let t=n.nodeValue,p;do{p=t;t=t.replace(SHORT,(m,a,b)=>a+b+' ')}while(t!==p);n.nodeValue=t.replace(/ —/g,' —').replace(/(\d) (?=[а-яa-z€%])/gi,'$1 ')}
+while(n=w.nextNode()){let t=n.nodeValue,p;do{p=t;t=t.replace(SHORT,(m,b)=>b+' ')}while(t!==p);n.nodeValue=t.replace(/ —/g,' —').replace(/(\d) (?=[а-яa-z€%])/gi,'$1 ')}
 document.title='Parrlo · '+key;
 </script>
 </body>
