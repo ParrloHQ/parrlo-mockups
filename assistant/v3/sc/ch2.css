@@ -1,1 +1,74 @@
-/* Parrlo · экраны витрины · ch2 */
+/* Parrlo · экраны витрины · ch2 «Разговор»: idle, history, historyDetail. Только Onest/Literata, поле 16, навбар 52, кнопки 52, группы r22. */
+/* общее: навбар, крупный заголовок, подписи групп, теги без Inter */
+.sc2 .nav{height:52px;padding:0 8px 0 4px}
+.sc2 .tag{font:600 12px/20px var(--p-font-ui)}
+.sc2 .tag.pair .i{width:12px;height:12px;stroke-width:2.4}
+.sc2 .lt{font:600 34px/40px var(--p-font-voice);letter-spacing:-.015em;padding:0 20px 14px}
+.sc2 .lt small{font:400 15px/20px var(--p-font-ui);margin-top:4px;letter-spacing:0;text-wrap:pretty}
+.se .sc2 .lt{font-size:28px;line-height:34px;padding-bottom:10px}
+.sc2 .gl{margin:0 4px 7px}
+.sc2 .grp2{border-radius:var(--p-r-card);margin-bottom:16px}
+.sc2 .chp{font:600 15px/1 var(--p-font-ui);height:38px;border-radius:19px;padding:0 14px;color:var(--tx)}
+
+/* ===== 2.1 idle: новый разговор ===== */
+.sc2.trn .top{height:52px;padding:4px 16px;gap:12px}
+.sc2.trn .pair span{font:700 17px var(--p-font-ui)}
+.idl .hero2{flex:1;min-height:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 24px}
+.idl .hero2 img{width:64px;height:74px;margin-bottom:20px}
+.idl h1{font:600 34px/40px var(--p-font-voice);letter-spacing:-.015em;text-wrap:balance}
+.idl .hero2 p{font:400 17px/24px var(--p-font-ui);color:var(--sec);margin-top:12px;text-wrap:balance}
+.idl .where{flex:none;display:flex;flex-direction:column;align-items:center;gap:10px;padding:0 16px 24px}
+.idl .wl{font:400 13px/18px var(--p-font-ui);color:var(--sec)}
+
+.idl .chp .i{width:16px;height:16px;color:var(--p-leaf)}
+.sc2.trn .hint{font:400 13px/18px var(--p-font-ui);padding:0 16px 10px;margin:0}
+.sc2.trn .btns2{gap:12px;padding:0 16px 8px}
+.sc2.trn .pb{flex:1 1 0;min-width:0;height:72px;border-radius:36px;font:700 20px/24px var(--p-font-ui);padding:0}
+.sc2.trn .pb small{font:500 12px/16px var(--p-font-ui);opacity:1}
+.sc2.trn .pb.yo{background:var(--p-sun);color:var(--p-onSun)}
+.se .idl .hero2 img{width:48px;height:56px;margin-bottom:12px}
+.se .idl h1{font-size:28px;line-height:34px}
+.se .idl .hero2 p{font-size:15px;line-height:20px;margin-top:8px}
+.se .idl .where{padding-bottom:16px;gap:8px}
+.se .idl .chp{height:34px;padding:0 12px;font-size:14px}
+.se .sc2.trn .pb{height:60px;font-size:18px;line-height:22px}
+
+/* ===== 2.2 history: все разговоры по дням ===== */
+.hist .stt{padding:0 16px}
+.hist .gi.hr{align-items:flex-start;gap:12px;padding:12px 14px;min-height:0}
+.hist .gi.hr .gic{margin-top:2px}
+.hist .gi .tx{flex:1;min-width:0}
+.hist .gi .tx b{display:block;font:600 16px/21px var(--p-font-ui);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hist .gi .tx span{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font:400 15px/20px var(--p-font-ui);color:var(--sec);margin-top:2px}
+.hist .mt{flex:none;display:flex;flex-direction:column;align-items:flex-end;gap:6px;padding-top:1px}
+.hist .mt time{font:400 13px/18px var(--p-font-ui);color:var(--sec)}
+.se .hist .gi.hr{padding:9px 14px}
+.se .hist .gi .tx b{font-size:15px;line-height:20px}
+.se .hist .gi .tx span{-webkit-line-clamp:1;font-size:14px;line-height:19px;margin-top:1px}
+.se .hist .grp2{margin-bottom:12px}
+.se .hist .mt{gap:4px}
+
+/* ===== 2.3 historyDetail: реплики обеих сторон с переводом ===== */
+.hdt .nav .tt{flex:1}
+.hdt .hh{flex:none;padding:0 20px 12px;border-bottom:1px solid var(--p-sep)}
+.hdt .hh h1{font:600 28px/34px var(--p-font-voice);letter-spacing:-.015em}
+.hdt .hh p{display:flex;align-items:center;gap:6px;font:400 15px/20px var(--p-font-ui);color:var(--sec);margin-top:4px}
+.hdt .hh p .i{width:16px;height:16px;color:var(--p-leaf);stroke-width:2.2;flex:none}
+.sc2.hdt .body{justify-content:flex-start;padding:12px 16px 8px;gap:4px}
+.sc2.hdt .b{max-width:86%;border-radius:22px;padding:10px 14px;text-wrap:pretty;font:400 17px/24px var(--p-font-ui)}
+.sc2.hdt .b.mine{background:var(--p-bubbleOwn);color:var(--p-onBubbleOwn);border-bottom-right-radius:var(--p-r-tail)}
+.sc2.hdt .b.them{background:var(--p-card);box-shadow:inset 0 0 0 1px var(--line);border-bottom-left-radius:var(--p-r-tail)}
+.sc2.hdt .b small{display:block;margin-top:6px;padding-top:6px;font:400 15px/20px var(--p-font-ui)}
+.sc2.hdt .b.mine small{border-top:1px solid rgba(255,255,255,.24);color:var(--p-onBubbleOwn)}
+.sc2.hdt .b.them small{border-top:1px solid var(--p-sep);color:var(--sec)}
+.sc2.hdt .meta{font:400 13px/18px var(--p-font-ui);margin:0 6px 6px}
+.sc2.hdt .dock{padding:12px 16px 0;border-top:1px solid var(--p-sep)}
+.sc2.hdt .dock .btn{height:var(--p-btn-h)}
+.se .hdt .hh{padding-bottom:10px}
+.se .hdt .hh h1{font-size:22px;line-height:28px}
+.se .hdt .hh p{font-size:13px;line-height:18px;margin-top:2px}
+.se .sc2.hdt .body{padding-top:12px;gap:4px}
+.se .sc2.hdt .b{font-size:16px;line-height:22px;padding:10px 14px}
+.se .sc2.hdt .b small{font-size:14px;line-height:19px;margin-top:6px;padding-top:6px}
+.se .sc2.hdt .dock{padding-top:8px;padding-bottom:8px}
+.se .sc2.hdt .body>:nth-child(n+7){display:none}

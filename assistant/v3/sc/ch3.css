@@ -1,1 +1,73 @@
-/* Parrlo · экраны витрины · ch3 */
+/* Parrlo · экраны витрины · ch3 «Письма и сообщения»: mailOwn, tgVoice, tgOwn. Только Onest/Literata, поле 16, навбар 52, кнопки 52, карточки r22. */
+.sc3 .nav{height:52px;padding:0 8px 0 4px}
+.sc3 .nav.ln{border-bottom:1px solid var(--p-sep)}
+.sc3 .nav .who>div>b{font:600 17px/22px var(--p-font-ui)}
+.sc3 .nav .who>div>span{font:400 13px/18px var(--p-font-ui)}
+.sc3 .gl{margin:0 4px 7px}
+.sc3 .dock{padding:12px 16px 0;border-top:1px solid var(--p-sep)}
+.sc3 .dock .btn{height:var(--p-btn-h)}
+.sc3 .btns{gap:12px}.sc3 .btns>*{flex:1 1 0;min-width:0;padding:0 12px}
+.sc3 .btn.sec{font:600 16px/1 var(--p-font-ui)}
+.sc3 .btn .i{width:20px;height:20px}
+.sc3 .chp{font:600 15px/1 var(--p-font-ui);height:38px;border-radius:19px;padding:0 14px;color:var(--tx)}
+.sc3 .chp .i{width:16px;height:16px;color:var(--p-leaf)}
+.se .sc3 .dock{padding:8px 16px 8px}
+.se .sc3 .dock .btn{height:48px}
+
+/* общие блоки ответа: на что отвечаю → мои слова → как прочтут */
+.sc3 .wrap{flex:1;min-height:0;overflow:hidden;padding:16px 16px 12px;display:flex;flex-direction:column}
+.qref{flex:none;border-radius:var(--p-r-card);background:var(--p-card2);padding:12px 16px;margin-bottom:20px}
+.qref .qh{display:flex;align-items:center;gap:6px;font:400 13px/18px var(--p-font-ui);color:var(--sec)}
+.qref .qh .i{width:15px;height:15px;color:var(--p-leaf);stroke-width:2.2;flex:none}
+.qref b{display:block;font:600 16px/21px var(--p-font-ui);margin-top:6px}
+.qref p{font:400 15px/20px var(--p-font-ui);margin-top:4px;text-wrap:pretty}
+.qref .qh+p{margin-top:6px}
+.own{flex:none;border-radius:var(--p-r-card);background:var(--p-card);box-shadow:inset 0 0 0 2px var(--p-leaf);padding:14px 16px 10px;margin-bottom:20px}
+.own p{font:400 17px/24px var(--p-font-ui);text-wrap:pretty}
+.own .car{display:inline-block;width:2px;height:20px;background:var(--p-leaf);vertical-align:-4px;margin-left:2px;border-radius:1px}
+.own .oa{display:flex;justify-content:flex-end;margin-top:4px}
+.own .mc{width:36px;height:36px;border-radius:50%;background:var(--p-leafSoft);color:var(--p-leaf);display:flex;align-items:center;justify-content:center}
+.own .mc .i{width:19px;height:19px}
+.esp{flex:none;border-radius:var(--p-r-card);background:var(--p-card);box-shadow:inset 0 0 0 1px var(--line);padding:14px 16px}
+.esp p{font:400 17px/25px var(--p-font-voice);text-wrap:pretty}
+.esp .nt{display:flex;align-items:center;gap:6px;font:400 13px/18px var(--p-font-ui);color:var(--sec);margin-top:10px;padding-top:10px;border-top:1px solid var(--p-sep)}
+.esp .nt .i{width:15px;height:15px;color:var(--p-leaf);stroke-width:2.4;flex:none}
+.se .sc3 .wrap{padding-top:12px}
+.se .qref{padding:10px 14px;margin-bottom:14px}
+.se .qref p{font-size:14px;line-height:19px}
+.se .own{padding:10px 14px 8px;margin-bottom:14px}
+.se .own p,.se .esp p{font-size:16px;line-height:22px}
+.se .own .mc{width:32px;height:32px}
+.se .esp{padding:10px 14px}
+.se .esp .nt{margin-top:8px;padding-top:8px}
+
+/* 3.1 mailOwn */
+.se .mown .qref b{font-size:15px;line-height:20px;margin-top:4px}
+
+/* 3.2 tgVoice */
+.tgv .msgs{gap:10px;padding:12px 16px}
+.tgv .day{font:500 13px/18px var(--p-font-ui);background:var(--p-card2)}
+.tgv .src{font:600 12px/16px var(--p-font-ui)}
+.tgv .inwrap{max-width:90%}
+.tgv .cb2{max-width:none}
+.tgv .cb2 .ts{text-wrap:pretty}
+.tgv .cb2 .ts.es{color:var(--sec);font-size:14px;line-height:19px}
+.tgv .pa .card{border-radius:var(--p-r-card) var(--p-r-card) var(--p-r-card) var(--p-r-tail)}
+.tgv .k{font:600 12px/16px var(--p-font-ui);letter-spacing:.08em}
+.tgv .var b{font:600 13px/18px var(--p-font-ui)}
+.tgv .var p{font:400 16px/21px var(--p-font-ui);padding-right:28px}
+.tgv .var small{font:400 13px/18px var(--p-font-ui)}
+.se .tgv .msgs{gap:8px;padding:8px 16px}
+.se .tgv .day,.se .tgv .cb2 .ts.es{display:none}
+.se .tgv .vars .var:nth-child(3){display:none}
+.se .tgv .var small{display:block}
+.se .tgv .cb2 .ts{font-size:14px;line-height:19px}
+
+/* 3.3 tgOwn */
+.town .nav .ib:last-child{visibility:hidden}
+.town .tw{flex:none;display:flex;gap:8px;margin-top:12px}
+.se .town .tw{margin-top:10px}
+.se .town .chp{height:34px;font-size:14px;padding:0 12px}
+.tgv .vm .wv2{justify-content:space-between}
+.tgv .var p,.tgv .var small{text-wrap:pretty}
+.se .sc3 .btns .btn .i{display:none}
