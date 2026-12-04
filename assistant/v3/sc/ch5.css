@@ -72,3 +72,113 @@
 .se .c5r .rc .rows>div{padding:8px 16px}
 .se .c5r .rc .id{padding:8px 16px 10px}
 .se .c5r .m4n{margin-top:12px}
+
+/* ---------- 5 · состояния удаления, квитанции, меню «···» (.c5x, только глава 5) ---------- */
+.c5x .nav .ib.mo{border-radius:var(--p-r-pill)}
+.c5x .nav .ib.mo .i{width:24px;height:24px}
+
+/* значок состояния над заголовком листа */
+.c5x .shh .bdg{display:flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;margin-bottom:12px;background:var(--p-card2);color:var(--sec)}
+.c5x .shh .bdg .i{width:22px;height:22px}
+.c5x .shh .bdg.er{background:var(--p-errorSoft);color:var(--p-error)}
+.c5x .shh .bdg.wn{background:var(--p-warnSoft);color:var(--p-warn)}
+.c5x .shh .bdg.in{background:var(--p-infoSoft);color:var(--p-info)}
+.c5x .shh .bdg.nt{background:var(--p-card2);color:var(--tx)}
+.c5x .m4sh .shh p{display:block;text-wrap:pretty;margin-top:4px}
+.c5x .m4sh>.btn{width:100%;margin-top:16px}
+.c5x .m4sh>.btn+.lnk{margin-top:4px}
+.c5x .m4sh>.btn.sec+.home{margin-top:8px}
+.c5x .dln{padding:12px 4px 0}
+.c5x .dln mark{font-variant-numeric:tabular-nums;white-space:nowrap}
+
+/* шаги — без процентов, только реальные этапы */
+.c5x .sts{border-radius:var(--p-r-card);background:var(--p-card2);padding:4px 0}
+.c5x .sr{display:flex;align-items:flex-start;gap:12px;padding:10px 16px}
+.c5x .sr>div{flex:1;min-width:0}
+.c5x .sr b{display:block;font:400 16px/21px var(--p-font-ui);color:var(--tx)}
+.c5x .sr>div>span{display:block;font:var(--p-t-footnote);color:var(--sec);margin-top:1px;text-wrap:pretty;font-variant-numeric:tabular-nums}
+.c5x .sr em{flex:none;font:var(--p-t-subhead);font-style:normal;color:var(--sec);font-variant-numeric:tabular-nums;padding-top:1px}
+.c5x .si{flex:none;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;margin-top:-1px;box-shadow:inset 0 0 0 1.5px var(--p-line)}
+.c5x .si .i{width:15px;height:15px;stroke-width:2.4}
+.c5x .sr.done .si{background:var(--p-leaf);color:var(--p-onLeaf);box-shadow:none}
+.c5x .sr.fail .si{background:var(--p-error);color:var(--p-onError);box-shadow:none}
+.c5x .sr.fail>div>span{color:var(--p-error)}
+.c5x .sr.stop .si{background:var(--p-warnSoft);color:var(--p-warn);box-shadow:none}
+.c5x .sr.run .si{box-shadow:none;border:2.5px solid var(--p-line);border-top-color:var(--p-leaf);animation:pspin 1s linear infinite}
+.c5x .sr.run b{font-weight:600}
+.c5x .sr.wait b{color:var(--sec)}
+.c5x .sr.safe .si{background:var(--p-leafSoft);color:var(--p-leaf);box-shadow:none}
+.c5x .sr.safe .si .i{stroke-width:2}
+.c5x .shh:has(.bdg) .x{margin-top:6px}
+
+/* полный список в подтверждении */
+.c5c .fl{border-radius:var(--p-r-card);background:var(--p-card2);padding:12px 16px 4px;margin-bottom:8px}
+.c5c .fl h5{display:flex;align-items:center;gap:8px;font:var(--p-t-caption);letter-spacing:.08em;text-transform:uppercase;color:var(--sec);margin-bottom:2px}
+.c5c .fl h5 .i{width:16px;height:16px;color:var(--p-error)}
+.c5c .fl h5 em{margin-left:auto;font-style:normal;letter-spacing:.02em;color:var(--tx);font-variant-numeric:tabular-nums}
+.c5c .fr{display:flex;align-items:center;gap:12px;padding:8px 0}
+.c5c .fr+.fr{border-top:1px solid var(--p-sep)}
+.c5c .fr>div{flex:1;min-width:0}
+.c5c .fr b{display:block;font:400 16px/21px var(--p-font-ui)}
+.c5c .fr span{display:block;font:var(--p-t-footnote);color:var(--sec);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.c5c .fr em{flex:none;font:var(--p-t-subhead);font-style:normal;color:var(--sec);font-variant-numeric:tabular-nums}
+.c5c .dln{padding-top:8px}
+.c5c .m4sh .btn.del{margin-top:16px}
+
+/* квитанции */
+.c5q .gl{margin-top:4px}
+.c5q .gic.r{background:var(--p-errorSoft);color:var(--p-error)}
+.c5q .gi .v{gap:4px}
+.c5q .gi .v .i{width:16px;height:16px;color:var(--p-text3)}
+.c5q .grp2{margin-bottom:16px}
+.c5q .m4n{margin-top:4px}
+
+/* нативное выпадающее меню iOS */
+.c5m .nav .ib.mo.on{background:var(--p-card2)}
+.c5m .pdd{position:absolute;inset:0;z-index:20;background:rgba(0,0,0,.08)}
+:root[data-theme=dark] .c5m .pdd{background:rgba(0,0,0,.3)}
+.c5m .pdm{position:absolute;z-index:21;right:12px;top:112px;width:250px;border-radius:var(--p-r-card);background:var(--ios-alert);-webkit-backdrop-filter:blur(30px) saturate(1.6);backdrop-filter:blur(30px) saturate(1.6);color:var(--ios-alert-tx);box-shadow:0 12px 48px rgba(0,0,0,.2);overflow:hidden;font-family:var(--p-font-ui);transform-origin:top right}
+.se .c5m .pdm{top:76px}
+.c5m .pi{display:flex;align-items:center;gap:12px;min-height:44px;padding:0 16px}
+.c5m .pi+.pi{border-top:.5px solid var(--p-sep)}
+.c5m .pi b{flex:1;font:400 17px/22px var(--p-font-ui)}
+.c5m .pi>.i{order:2;width:20px;height:20px}
+.c5m .pk{width:18px;display:flex;flex:none;margin-left:-2px}
+.c5m .pk .i{width:18px;height:18px;stroke-width:2.4}
+.c5m .pgap{height:8px;background:var(--ios-btn2)}
+.c5m .ph{padding:10px 16px 4px;font:var(--p-t-footnote);color:var(--ios-alert-sec)}
+.c5m .pf{padding:8px 16px 12px;border-top:.5px solid var(--p-sep);font:var(--p-t-footnote);color:var(--ios-alert-sec);text-wrap:pretty}
+
+/* данные ещё не готовы */
+.c5u .gl.gh b.wt{display:flex;align-items:center;gap:6px;color:var(--sec)}
+.c5u .spn{width:12px;height:12px;border-radius:50%;border:2px solid var(--p-line);border-top-color:var(--p-leaf);animation:pspin 1s linear infinite}
+.c5u .sk{display:block}
+.c5u .sk i{display:block;height:10px;border-radius:5px;background:var(--p-card2)}
+.c5u .tx .sk{margin-top:6px}.c5u .tx .sk i{width:120px}
+.c5u .gi .v.sk i{width:44px}
+.c5u .btn.dis{opacity:.4}
+
+/* лист «удаление выключено» */
+.c5n .m4sh .gl{margin:16px 0 8px}
+.c5n .m4sh .grp2{margin-bottom:0}
+.c5n .gi .v .i{width:16px;height:16px;color:var(--p-text3)}
+
+/* SE: всё должно встать в 667 */
+.se .c5x .shh .bdg{width:36px;height:36px;margin-bottom:8px}.se .c5x .shh .bdg .i{width:18px;height:18px}
+.se .c5x .m4sh .shh h4{font-size:20px;line-height:25px}
+.se .c5x .m4sh .shh p{font:var(--p-t-footnote)}
+.se .c5x .sr{padding:7px 14px;gap:10px}
+.se .c5x .sr b{font-size:15px;line-height:20px}
+.se .c5x .sr>div>span{font-size:12px;line-height:16px}
+.se .c5x .dln{padding-top:8px}
+.se .c5x .m4sh>.btn{margin-top:12px;height:48px}
+.se .c5c .fl{padding:8px 14px 2px;margin-bottom:6px}
+.se .c5c .fr{padding:5px 0}
+.se .c5c .fr b{font-size:15px;line-height:20px}
+.se .c5c .fr span{font-size:12px;line-height:16px}
+.se .c5c .m4sh .btn.del{margin-top:10px}
+.se .c5n .m4sh .gl{margin:12px 0 6px}
+.se .c5m .pi{min-height:40px}
+.se .c5m .pi b{font-size:16px;line-height:21px}
+.c5q .gi .tx span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.c5m .pdm{background:linear-gradient(var(--ios-alert),var(--ios-alert)),var(--p-card)}
