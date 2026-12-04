@@ -115,7 +115,7 @@ S('playing','cvpl',{body:CTX+T1+T2+MINE(T3R)+ES(`<span class="sd">Seca, sobre to
  hint:'Нажмите ■, чтобы остановить'});
 
 /* 2.9 · перевод готов, RU → EN */
-S('dirRuen','cven',{pair:'EN',body:`<span class="ctx">${I('user')}Агент по аренде</span>`+THEM('Здравствуйте! Когда вам удобно посмотреть квартиру?','18:14',{who:'Агент'})+MINE('Можно в пятницу после шести? В четверг я работаю допоздна.')+ES('Could we do Friday after six? I work late on Thursday.')+'<span class="meta r">Вы · 18:15</span>',
+S('dirRuen','cven',{pair:'EN',body:`<span class="ctx">${I('user')}Агент по аренде</span>`+THEM('Здравствуйте! Когда вам удобно посмотреть квартиру?','18:14',{who:'Агент'})+MINE('Можно в пятницу после шести? В четверг я работаю допоздна.')+ES('Could we do Friday after\u00a0six? I\u00a0work late\u00a0on\u00a0Thursday.')+'<span class="meta r">Вы · 18:15</span>',
  foot:BTN({yo:'I’m speaking',ys:'in English'})});
 
 /* 2.10 · проверьте: числа, отрицание, неуверенное распознавание */
@@ -141,7 +141,7 @@ S('origShown','cvog',{body:CTX+T1+THEM('Кашель сухой или с мок
 const GT=(on)=>`<div class="gt"><div class="gth">${MARK}<b>${on?'Собеседница — она':'Он или она?'}</b><span class="x2">${I('close')}</span></div>
  <p>${on?'Поправил окончания и дальше буду переводить в женском роде.':'По‑испански этого не слышно, а в русском от этого зависят окончания: «проверил» или «проверила».'}</p>
  <div class="sg2"><span>Он</span><span${on?' class="on"':''}>Она</span></div></div>`;
-const GB=(on)=>THEM(on?'Я <u class="ok">проверила</u>: этого сиропа нет, но я <u class="ok">заказала</u> его на завтра.':'Я <u>проверил</u>: этого сиропа нет, но я <u>заказал</u> его на завтра.','12:43');
+const GB=(on)=>THEM(on?'Я <u class="ok">проверила</u>: этого сиропа нет, но <span class="nw">я <u class="ok">заказала</u></span> его на завтра.':'Я <u>проверил</u>: этого сиропа нет, но <span class="nw">я <u>заказал</u></span> его на завтра.','12:43');
 S('genderTip','cvgd',{body:CTX+OLD(T3R,T3E,'12:40','old')+GB()+GT(),hint:''});
 S('genderW','cvgd',{body:CTX+OLD(T3R,T3E,'12:40','old')+GB(1)+GT(1),hint:''});
 

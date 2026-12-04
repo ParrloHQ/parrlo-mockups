@@ -203,7 +203,7 @@ def('listServerDown',{html:`<section class="scr c58 c7 c7l c7lo">
 
 /* ---------- новый чат: лист ---------- */
 const pc=(av,l,n,lg,s)=>`<div class="gi"><span class="av ${av}">${l}</span><div class="tx"><b>${n}</b><span>${s}</span></div><span class="lg">${lg}</span></div>`;
-def('newChatSheet',{html:`<section class="scr c58 c7 c7l">
+def('newChatSheet',{html:`<section class="scr c58 c7 c7l c7nc">
  ${LIST(REQ)}
  <div class="ovl" style="display:block"><div class="dim"></div>
   <div class="sheet m4sh c7sh"><span class="grab"></span>
