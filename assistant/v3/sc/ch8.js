@@ -145,7 +145,7 @@ const LIC=[['Речь и перевод',[['whisper.cpp','MIT'],['Whisper, мо�
  ['Шрифты',[['Literata','OFL 1.1'],['Onest','OFL 1.1']]],
  ['Приложение',[['GRDB.swift','MIT'],['Swift Collections','Apache 2.0']]]];
 def('licenses',{html:`<section class="scr m4 c58 c8c">${NAVBK}
- <div class="lt">Лицензии<small>Parrlo сделан на открытых проектах — спасибо&nbsp;их&nbsp;авторам.</small></div>
+ <div class="lt">Лицензии<small>Открытые проекты внутри Parrlo. Спасибо&nbsp;их&nbsp;авторам!</small></div>
  <div class="stt">${LIC.map(([g,r])=>`<div class="gl">${g}</div><div class="grp2">${r.map(([n,l])=>`<div class="gi"><b>${n}</b><span class="v">${l}${I('chev')}</span></div>`).join('')}</div>`).join('')}</div>
  ${HOME}
 </section>`});
@@ -197,12 +197,12 @@ def('diagnostics',{html:`<section class="scr m4 c58 c8g">
 
 /* ===================== скоро ===================== */
 /* тарифы */
-const PL=[['Молчун','Перевод только на iPhone, без интернета и облака'],['Собеседник','Облачный перевод — 60 минут в день, 2 канала'],['Болтун','Без лимитов: все каналы, память и документы']];
+const PL=[['Молчун','Перевод только на iPhone, без интернета и облака'],['Собеседник','Облачный перевод — 60&nbsp;минут в&nbsp;день, 2&nbsp;канала'],['Болтун','Без лимитов: все каналы, память и документы']];
 const plans=sel=>`<section class="scr m4 c58 c8p">${NAVBK}
  <div class="lt">${SOON}Тарифы<small>Сейчас у вас «Собеседник». Поменять можно в любой момент.</small></div>
  <div class="stt">
   ${PL.map(([n,d],k)=>`<div class="pl8${k===sel?' on':''}"><span class="rd"></span><div class="tx"><b>${n}${k===1?'<span class="tag">ваш</span>':''}</b><span>${d}</span></div><div class="pr"><b>— €</b><span>в месяц</span></div></div>`).join('')}
-  ${sel===0?`<div class="chg8"><h5>Что изменится</h5><ul><li>Буду переводить только на iPhone — проще, но без сети</li><li>WhatsApp и почту отключу, история останется</li></ul></div>`:''}
+  ${sel===0?`<div class="chg8"><h5>Что изменится</h5><ul><li>Буду переводить только на iPhone — проще, чем в&nbsp;облаке</li><li>WhatsApp и почту отключу, история останется</li></ul></div>`:''}
  </div>
  <div class="dock">${sel===0?'<div class="btn">Перейти на «Молчун»</div><p class="fine">С 28 декабря, когда закончится оплаченный период</p>':'<div class="btn dis">Выберите тариф</div><p class="fine">Цены позже · Восстановить покупки · Условия</p>'}</div>
  ${HOME}
@@ -221,9 +221,9 @@ def('soon',{html:`<section class="scr m4 c58 c8s">${NAVBK}
 
 /* пригласить друга */
 def('invite',{html:`<section class="scr m4 c58 c8i">${NAVBK}
- <div class="lt">${SOON}Пригласить друга<small>Тому, кому сейчас трудно с языком: у врача, в школе, с соседями.</small></div>
+ <div class="lt">${SOON}Пригласить друга<small>Расскажите обо мне тем, кому трудно с языком: у врача, в школе, с соседями.</small></div>
  <div class="stt">
-  <div class="st8 ok"><span class="si">${GIFT}</span><div><b>Вам и другу — по неделе Плюса</b><span>Когда друг начнёт пользоваться Parrlo <span class="drf">условия уточним</span></span></div></div>
+  <div class="st8 ok"><span class="si">${GIFT}</span><div><b>Вам и другу — по неделе Плюса</b><span>Когда друг начнёт пользоваться Parrlo</span><span class="drf">условия уточним</span></div></div>
   <div class="gl">Ваша ссылка</div>
   <div class="ln8"><span>parrlo.com/i/anna-7f3a</span><span class="cp">${COPY}Копировать</span></div>
   <div class="gl">Отправить</div>
@@ -239,12 +239,9 @@ def('limit',{html:`<section class="scr m4 c58 c8m">
  <div class="nav"><span class="ib">${I('close')}</span><span class="tt"></span><span class="ib"></span></div>
  <div class="lt">${SOON}Лимит на сегодня<small>Сегодня я перевёл через облако 60 минут — это всё, что есть в «Собеседнике».</small></div>
  <div class="stt">
-  <div class="mtr"><div class="mr"><span>Облачный перевод</span><b>60 из 60 мин</b></div><div class="bar"><i style="width:100%"></i></div><div class="why">Минуты вернутся завтра в 00:00 — через 5 ч 19 мин.</div></div>
-  <div class="gl">А пока</div>
-  <div class="grp2">
-   <div class="gi"><span class="gic">${I('wifioff')}</span><div class="tx"><b>Переводить без интернета</b><span>Русский и испанский уже на iPhone</span></div>${READY}</div>
-   <div class="gi"><span class="gic">${I('star')}</span><div class="tx"><b>Тарифы</b><span>Больше минут или без лимита</span></div><span class="v">${I('chev')}</span></div>
-  </div>
+  <div class="mtr"><div class="mr"><span>Облачный перевод</span><b>60 из 60 мин</b></div><div class="bar"><i style="width:100%"></i></div><div class="why">Минуты вернутся завтра в 00:00 — через&nbsp;5&nbsp;ч&nbsp;19&nbsp;мин.</div></div>
+  <div class="m4n">${I('wifioff')}<span>Русский и испанский уже на iPhone. Без облака переведу и сейчас, только проще.</span></div>
+  <div class="grp2"><div class="gi"><span class="gic">${I('star')}</span><div class="tx"><b>Тарифы</b><span>Больше минут или без лимита</span></div><span class="v">${I('chev')}</span></div></div>
  </div>
  <div class="dock"><div class="btn">${I('wifioff')}Переводить офлайн</div></div>
  ${HOME}
