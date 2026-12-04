@@ -23,6 +23,9 @@ F.push(['map-chapter--m360--light',360,'?lang=ru&theme=light&fs=m&dev=pm#/map?ch
   await p.addStyleTag({content:'.hot{animation:none!important}.sheet,.scrim{transition:none!important}'+(u.includes('sheet=1')?'':'.sheet,.scrim{display:none!important}')});
   for(const f of p.frames())try{await f.evaluate(()=>document.fonts.ready)}catch(e){}
   await p.evaluate(async()=>{const im=[...document.images];im.forEach(i=>i.loading='eager');await Promise.race([Promise.all(im.map(i=>i.complete?0:new Promise(r=>{i.onload=i.onerror=r}))),new Promise(r=>setTimeout(r,4000))])});
-  await p.waitForTimeout(400);
-  await p.screenshot({path:path.resolve(__dirname,'..',out,n+'.png'),fullPage:full});console.log(n);await ctx.close()}
+  await p.evaluate(async()=>{for(const f of document.querySelectorAll('iframe')){f.scrollIntoView({block:'center'});await new Promise(r=>{if(f.contentDocument&&f.contentDocument.readyState==='complete')r();else f.addEventListener('load',r,{once:true});setTimeout(r,3000)})}scrollTo(0,0)});
+  for(const f of p.frames())try{await f.evaluate(()=>document.fonts.ready)}catch(e){}
+  await p.waitForTimeout(600);
+  if(full){const H=await p.evaluate(()=>document.documentElement.scrollHeight);await p.setViewportSize({width:w,height:H});await p.waitForTimeout(900);}
+  await p.screenshot({path:path.resolve(__dirname,'..',out,n+'.png')});console.log(n);await ctx.close()}
  await b.close()})();
