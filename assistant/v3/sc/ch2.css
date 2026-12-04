@@ -72,3 +72,5 @@
 .se .sc2.hdt .b small{font-size:14px;line-height:19px;margin-top:6px;padding-top:6px}
 .se .sc2.hdt .dock{padding-top:8px;padding-bottom:8px}
 .se .sc2.hdt .body>:nth-child(n+7){display:none}
+/* отступ подзаголовка под девизом (перебивает .hero2 p из m33) */
+.scr .idl .hero2 h1+p{margin-top:20px}.se.se .idl .hero2 h1+p{margin-top:16px}
