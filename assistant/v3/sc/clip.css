@@ -1,0 +1,42 @@
+/* Parrlo · экраны витрины · clip. App Clip: без таббара, компактно; общие правила — в ch1.css (.c1). */
+.cbar{flex:none;display:flex;align-items:center;gap:var(--p-s-2);height:52px;padding:0 var(--p-s-4)}
+.cbm{width:32px;height:32px;border-radius:10px;background:var(--p-card);box-shadow:inset 0 0 0 1px var(--line);display:flex;align-items:center;justify-content:center;flex:none}
+.cbm img{width:18px;height:21px}
+.cbar>b{font:600 19px/24px var(--p-font-voice);letter-spacing:-.01em}
+.cbt{display:inline-flex;align-items:center;gap:6px;font:var(--p-t-footnote);color:var(--sec)}
+.cbt i{font-style:normal;height:20px;display:inline-flex;align-items:center;padding:0 6px;border-radius:6px;background:var(--p-card2);font:var(--p-t-caption);color:var(--sec)}
+.cpr{margin-left:auto;height:36px;border-radius:var(--p-r-pill);background:var(--p-card);box-shadow:inset 0 0 0 1px var(--line);display:inline-flex;align-items:center;gap:6px;padding:0 var(--p-s-3);font:var(--p-t-headline);font-size:15px}
+.cpr .i{width:16px;height:16px;color:var(--sec)}
+.se .cbar{height:44px}
+
+/* возраст в App Clip: тот же экран, контекст QR вместо знака */
+.clp.c1age .ob{justify-content:center}
+.qrc{display:inline-flex;align-items:center;gap:6px;height:32px;padding:0 var(--p-s-3);border-radius:var(--p-r-pill);background:var(--p-leafSoft);font:var(--p-t-subhead);font-weight:500;color:var(--tx);margin-bottom:var(--p-s-5)}
+.qrc .i{width:17px;height:17px;color:var(--p-leaf)}
+
+/* разговор */
+.clp.trn .body{padding-top:0}
+.clp.trn .ctx .i{color:var(--p-leaf)}
+.clp.trn .b.live{align-self:flex-end;display:flex;align-items:center;gap:10px;padding:10px 16px;background:var(--p-bubbleOwn);color:var(--p-onBubbleOwn);font:var(--p-t-subhead);font-weight:500;border-bottom-right-radius:6px}
+.clp .dots{display:flex;gap:4px}
+.clp .dots i{width:6px;height:6px;border-radius:3px;background:currentColor;opacity:.5}
+.clp .dots i:nth-child(2){opacity:.75}.clp .dots i:nth-child(3){opacity:1}
+.clp.trn .b.them small{font:var(--p-t-subhead);color:var(--sec)}
+.se .clp.trn .b.them small{font:var(--p-t-footnote)}
+
+/* лимит фраз */
+.lim{flex:none;align-self:center;display:inline-flex;align-items:center;gap:var(--p-s-2);height:32px;padding:0 var(--p-s-3) 0 10px;margin-bottom:10px;border-radius:var(--p-r-pill);background:var(--p-card2);font:var(--p-t-subhead);font-weight:500}
+.lc{display:block;flex:none;width:16px;height:16px;border-radius:50%;background:conic-gradient(var(--p-leaf) 0 calc(var(--v)*100%),var(--p-line) 0);-webkit-mask:radial-gradient(closest-side,transparent 5px,#000 5.5px);mask:radial-gradient(closest-side,transparent 5px,#000 5.5px)}
+
+/* предложение установить — как системная плашка SKOverlay */
+.sko{flex:none;display:flex;align-items:center;gap:var(--p-s-3);margin:var(--p-s-3) var(--p-s-4) 0;padding:var(--p-s-3);border-radius:var(--p-r-card);background:var(--p-card);box-shadow:inset 0 0 0 1px var(--line),var(--p-shadow)}
+.sko .ai{width:48px;height:48px;border-radius:12px;flex:none;background:var(--p-leafSoft);display:flex;align-items:center;justify-content:center}
+.sko .ai img{width:28px;height:32px}
+.sko .tx{flex:1;min-width:0}
+.sko b{display:block;font:var(--p-t-headline)}
+.sko .tx span{display:block;font:var(--p-t-footnote);color:var(--sec);margin-top:1px}
+.sko .get{flex:none;height:var(--p-btn-h-s);border-radius:var(--p-r-pill);padding:0 var(--p-s-4);display:flex;align-items:center;background:var(--p-sun);color:var(--p-onSun);font:var(--p-t-button);font-size:15px}
+.cdn .btns2{padding-bottom:0}
+.se .sko{margin-top:10px;padding:10px}
+.se .sko .ai{width:40px;height:40px;border-radius:10px}.se .sko .ai img{width:23px;height:27px}
+.se .cdn .lim{margin-bottom:8px}

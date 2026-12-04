@@ -1,0 +1,131 @@
+/* Parrlo · экраны витрины · ch1 «Первая встреча». Только токены, отступ 16, Literata (заголовки) + Onest (интерфейс). */
+
+/* ---------- общее для ch1 и clip ---------- */
+.c1 .sb{font-family:-apple-system,"SF Pro Text",var(--p-font-ui)}
+.se .c1 .sb>span:first-child{position:absolute;left:0;right:0;text-align:center}
+.se .c1 .sb .r{margin-left:auto}
+.c1 .ob{padding:0 var(--p-s-4)}
+.c1 .obf{padding:var(--p-s-3) var(--p-s-4) 0}
+.c1 h1.t{font:var(--p-t-title1);letter-spacing:-.015em;text-wrap:balance}
+.c1 .ld{font:var(--p-t-body);color:var(--sec);margin-top:var(--p-s-2);text-wrap:pretty}
+.se .c1 .ld{font:var(--p-t-callout)}
+.c1 .btn{height:var(--p-btn-h);font:var(--p-t-button);gap:var(--p-s-2)}
+.c1 .btn .i{width:20px;height:20px}
+.c1 .btn.sec .i{color:var(--p-leaf)}
+.c1 .obf .btn+.btn{margin-top:var(--p-s-3)}
+.c1 .lnk{min-height:var(--p-touch);display:flex;align-items:center;justify-content:center;padding:0;font:var(--p-t-button);color:var(--p-leaf)}
+.c1 .obf .fine,.c1 .fine{font:var(--p-t-footnote);color:var(--sec);text-align:center;padding:var(--p-s-3) 0 0;text-wrap:balance}
+.c1 .tag{font:var(--p-t-caption);height:22px;border-radius:7px;padding:0 var(--p-s-2);background:var(--p-card2);color:var(--sec)}
+.c1 .m4n{font:var(--p-t-footnote);margin-top:var(--p-s-3)}
+.c1 .m4n .i{width:16px;height:16px}
+.c1 .m4gl{margin:var(--p-s-6) var(--p-s-1) var(--p-s-2)}
+.c1 .sheet{border-radius:var(--p-r-sheet) var(--p-r-sheet) 0 0;padding:var(--p-s-2) var(--p-s-4) 0}
+.c1 .sheet .home{margin:0 calc(-1*var(--p-s-4))}
+.c1 .shh{margin-bottom:var(--p-s-4)}
+.c1 .shh h4{font:var(--p-t-title2);letter-spacing:-.01em;text-wrap:balance}
+.c1 .shh p{font:var(--p-t-subhead);color:var(--sec);margin-top:2px}
+.c1 .x{width:32px;height:32px;background:var(--p-card2);color:var(--sec)}
+.c1 .x .i{width:18px;height:18px;stroke-width:2.2}
+.c1 .grab{background:var(--p-line);width:36px}
+.se .c1 .home{height:var(--p-s-4)}
+
+/* ---------- возраст: короткий центрированный экран ---------- */
+.c1age .ob{justify-content:center}
+.agh{display:flex;flex-direction:column;align-items:center;text-align:center;padding:0 var(--p-s-4) var(--p-s-8)}
+.agm{width:72px;height:72px;border-radius:var(--p-r-card);background:var(--p-card);box-shadow:inset 0 0 0 1px var(--line),var(--p-shadow);display:flex;align-items:center;justify-content:center;margin-bottom:var(--p-s-6)}
+.agm img{width:40px;height:46px}
+.c1age .ld{max-width:320px;text-wrap:balance}
+.se .agm{width:60px;height:60px;border-radius:19px;margin-bottom:var(--p-s-5)}.se .agm img{width:34px;height:39px}
+.se .agh{padding-bottom:var(--p-s-4)}
+
+/* ---------- перед разговором ---------- */
+.c1st .ob{padding-top:var(--p-s-1)}
+.c1st .pairc{margin-top:var(--p-s-6)}
+.c1 .pairc .pr{border-radius:var(--p-r-card)}
+.c1 .pairc b{font:var(--p-t-title2);margin-top:var(--p-s-1)}
+.c1 .pairc .sub{font:var(--p-t-footnote);color:var(--p-leaf);margin-top:2px}
+.gnd{margin-top:var(--p-s-3);display:flex;align-items:center;gap:var(--p-s-3);min-height:64px;padding:var(--p-s-2) var(--p-s-2) var(--p-s-2) var(--p-s-4);background:var(--p-card);border-radius:var(--p-r-card);box-shadow:inset 0 0 0 1px var(--line)}
+.gnd b{flex:1;min-width:0;font:var(--p-t-headline)}
+.sg2{flex:none;display:flex;gap:var(--p-s-1);padding:var(--p-s-1);border-radius:var(--p-r-pill);background:var(--p-card2)}
+.sg2 span{min-width:72px;height:var(--p-touch);border-radius:var(--p-r-pill);display:flex;align-items:center;justify-content:center;font:var(--p-t-button);color:var(--sec)}
+.sg2 span.on{background:var(--p-card);color:var(--tx);box-shadow:inset 0 0 0 1.5px var(--p-leaf),0 1px 3px rgba(0,0,0,.08)}
+.se .c1st .pairc{margin-top:var(--p-s-4)}
+.se .c1 .pairc b{font:var(--p-t-headline);font-family:var(--p-font-voice);font-size:19px;line-height:24px}
+.se .gnd{min-height:56px}
+.se .sg2 span{min-width:64px;height:40px}
+
+/* лист выбора языков */
+.c1sh .pairc{margin-top:0}
+.c1sh .pairc .pr{background:var(--p-card2);box-shadow:none}
+.c1sh .pairc .pr.on{background:var(--p-card);box-shadow:inset 0 0 0 2px var(--p-leaf)}
+.c1sh .pairc .swp{background:var(--p-card)}
+.c1sh .m4gl{margin-top:var(--p-s-5)}
+.c1 .lst{border-radius:var(--p-r-group);background:var(--p-card2);box-shadow:none}
+.c1 .lst .li{min-height:56px}
+.c1 .lst .li b{font:var(--p-t-body)}
+.c1 .lst .li.on b{font-weight:600}
+.c1 .lst .li .tx span{font:var(--p-t-subhead);color:var(--sec)}
+.c1 .lst .li.on{background:var(--p-leafSoft)}
+.c1 .lst .li .tag{background:var(--p-card)}
+.c1sh>.btn{margin-top:var(--p-s-5)}
+.se .c1sh .shh{margin-bottom:var(--p-s-3)}
+.se .c1sh .m4gl{margin-top:var(--p-s-4)}
+.se .c1 .lst .li{min-height:48px}
+.se .c1sh>.btn{margin-top:var(--p-s-4)}
+
+/* ---------- подготовка: спросить перед загрузкой ---------- */
+.c1pr .prep{padding:0 var(--p-s-4)}
+.c1pr .stg{border-radius:var(--p-r-group)}
+.c1pr .ring .disc img{animation:none}
+.c1sh .pts{margin-top:0;background:var(--p-card2);box-shadow:none}
+.c1sh .pts b{font:var(--p-t-headline)}
+.c1sh .pts span{font:var(--p-t-subhead);color:var(--sec)}
+.c1sh .pts .ic{background:var(--p-card)}
+.c1sh .pts>div{align-items:center}
+.c1sh .pts>div+div{border-top-color:var(--p-line)}
+.c1sh .lnk{margin-top:var(--p-s-1)}
+.se .c1sh .pts>div{padding:var(--p-s-2) var(--p-s-3)}
+.se .c1sh .pts b{font-size:16px;line-height:21px}
+.se .c1sh .pts span{font:var(--p-t-footnote)}
+.se .c1pr .stg{margin-top:var(--p-s-3)}
+
+/* ---------- переводчик: перевод готов + предложение офлайн ---------- */
+.c1tr .top{padding:6px var(--p-s-4)}
+.c1tr .body{padding:0 var(--p-s-4) var(--p-s-3)}
+.c1tr .btns2{padding:0 var(--p-s-4) 6px}
+.c1tr .pb{flex:1 1 0;font:700 20px/24px var(--p-font-ui)}
+.c1tr .pb small{font:var(--p-t-caption);font-weight:500;opacity:1}
+.se .c1tr .pb{font-size:18px;line-height:22px;height:60px;padding:0}
+.c1tr .hint{font:var(--p-t-footnote);color:var(--sec)}
+.c1tr .meta{font:var(--p-t-footnote);color:var(--sec)}
+.ofr{display:flex;gap:var(--p-s-3);margin-top:var(--p-s-2);padding:var(--p-s-4);border-radius:var(--p-r-card);background:var(--p-card);box-shadow:inset 0 0 0 1px var(--line),var(--p-shadow)}
+.ofr .ic{width:40px;height:40px;border-radius:var(--p-r-chip);flex:none;display:flex;align-items:center;justify-content:center;background:var(--p-leafSoft);color:var(--p-leaf)}
+.ofr .ic .i{width:22px;height:22px}
+.ofr .tx{flex:1;min-width:0}
+.ofr b{display:block;font:var(--p-t-headline)}
+.ofr .tx>span{display:block;font:var(--p-t-subhead);color:var(--sec);margin-top:2px;text-wrap:pretty}
+.ofr .ac{display:flex;gap:var(--p-s-2);margin-top:var(--p-s-3)}
+.sb2{height:var(--p-btn-h-s);border-radius:var(--p-r-pill);display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:0 var(--p-s-4);font:var(--p-t-button);font-size:15px;white-space:nowrap;background:var(--p-card2);color:var(--tx)}
+.sb2.p{background:var(--p-sun);color:var(--p-onSun)}
+.sb2 .i{width:17px;height:17px}
+.se .ofr{padding:var(--p-s-3);gap:10px}
+.se .ofr .ic{width:34px;height:34px;border-radius:10px}.se .ofr .ic .i{width:19px;height:19px}
+.se .ofr .tx>span{font:var(--p-t-footnote)}
+.se .ofr .ac{margin-top:10px}
+.se .sb2{padding:0 var(--p-s-3);font-size:14px}
+/* где говорите: подсказки контекста */
+.ctc{display:flex;flex-wrap:wrap;gap:var(--p-s-2)}
+.ctc span{height:var(--p-btn-h-s);border-radius:var(--p-r-pill);padding:0 var(--p-s-4);display:inline-flex;align-items:center;background:var(--p-card);box-shadow:inset 0 0 0 1px var(--line);font:var(--p-t-subhead);font-weight:500;color:var(--tx)}
+.se .ctc span:nth-child(n+4){display:none}
+.c1 .lst .li .cd,.c1 .lst .li.off .cd,.c1 .lst .li.on .cd{background:var(--p-card)}
+.c1 .lst .li.off .cd{color:var(--p-text3)}
+/* prepModelConsent: фон сжат, чтобы заголовок и чип не уходили под лист */
+.c1pr .ring{width:168px;height:168px;margin-top:var(--p-s-5)}
+.c1pr .ring .disc{inset:22px}.c1pr .ring .disc img{width:60px;height:69px}
+.c1pr .prep h1{font:var(--p-t-title2);margin-top:var(--p-s-5)}
+.c1pr .stg{display:none}
+.se .c1pr .ring{width:104px;height:104px;margin-top:var(--p-s-2)}
+.se .c1pr .ring .disc{inset:15px}.se .c1pr .ring .disc img{width:38px;height:44px}
+.se .c1pr .prep h1{font-size:20px;line-height:25px;margin-top:var(--p-s-3)}
+.c1pr .prep{justify-content:flex-start;padding-bottom:0}
+.c1tr .pb,.se .c1tr .pb{padding:0;min-width:0;border-radius:var(--p-r-pill)}

@@ -1,0 +1,248 @@
+/* Parrlo · экраны витрины · ch2 «Разговор»: idle, history, historyDetail. Только Onest/Literata, поле 16, навбар 52, кнопки 52, группы r22. */
+/* общее: навбар, крупный заголовок, подписи групп, теги без Inter */
+.sc2 .nav{height:52px;padding:0 8px 0 4px}
+.sc2 .tag{font:600 12px/20px var(--p-font-ui)}
+.sc2 .tag.pair .i{width:12px;height:12px;stroke-width:2.4}
+.sc2 .lt{font:600 34px/40px var(--p-font-voice);letter-spacing:-.015em;padding:0 20px 14px}
+.sc2 .lt small{font:400 15px/20px var(--p-font-ui);margin-top:4px;letter-spacing:0;text-wrap:pretty}
+.se .sc2 .lt{font-size:28px;line-height:34px;padding-bottom:10px}
+.sc2 .gl{margin:0 4px 7px}
+.sc2 .grp2{border-radius:var(--p-r-card);margin-bottom:16px}
+.sc2 .chp{font:600 15px/1 var(--p-font-ui);height:38px;border-radius:19px;padding:0 14px;color:var(--tx)}
+
+/* ===== 2.1 idle: новый разговор ===== */
+.sc2.trn .top{height:52px;padding:4px 16px;gap:12px}
+.sc2.trn .pair span{font:700 17px var(--p-font-ui)}
+.idl .hero2{flex:1;min-height:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 24px}
+.idl .hero2 img{width:64px;height:74px;margin-bottom:20px}
+.idl h1{font:600 34px/40px var(--p-font-voice);letter-spacing:-.015em;text-wrap:balance}
+.idl .hero2 p{font:400 17px/24px var(--p-font-ui);color:var(--sec);margin-top:12px;text-wrap:balance}
+.idl .where{flex:none;display:flex;flex-direction:column;align-items:center;gap:10px;padding:0 16px 24px}
+.idl .wl{font:400 13px/18px var(--p-font-ui);color:var(--sec)}
+
+.idl .chp .i{width:16px;height:16px;color:var(--p-leaf)}
+.sc2.trn .hint{font:400 13px/18px var(--p-font-ui);padding:0 16px 10px;margin:0}
+.sc2.trn .btns2{gap:12px;padding:0 16px 8px}
+.sc2.trn .pb{flex:1 1 0;min-width:0;height:72px;border-radius:36px;font:700 20px/24px var(--p-font-ui);padding:0}
+.sc2.trn .pb small{font:500 12px/16px var(--p-font-ui);opacity:1}
+.sc2.trn .pb.yo{background:var(--p-sun);color:var(--p-onSun)}
+.se .idl .hero2 img{width:48px;height:56px;margin-bottom:12px}
+.se .idl h1{font-size:28px;line-height:34px}
+.se .idl .hero2 p{font-size:15px;line-height:20px;margin-top:8px}
+.se .idl .where{padding-bottom:16px;gap:8px}
+.se .idl .chp{height:34px;padding:0 12px;font-size:14px}
+.se .sc2.trn .pb{height:60px;font-size:18px;line-height:22px}
+
+/* ===== 2.2 history: все разговоры по дням ===== */
+.hist .stt{padding:0 16px}
+.hist .gi.hr{align-items:flex-start;gap:12px;padding:12px 14px;min-height:0}
+.hist .gi.hr .gic{margin-top:2px}
+.hist .gi .tx{flex:1;min-width:0}
+.hist .gi .tx b{display:block;font:600 16px/21px var(--p-font-ui);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hist .gi .tx span{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font:400 15px/20px var(--p-font-ui);color:var(--sec);margin-top:2px}
+.hist .mt{flex:none;display:flex;flex-direction:column;align-items:flex-end;gap:6px;padding-top:1px}
+.hist .mt time{font:400 13px/18px var(--p-font-ui);color:var(--sec)}
+.se .hist .gi.hr{padding:9px 14px}
+.se .hist .gi .tx b{font-size:15px;line-height:20px}
+.se .hist .gi .tx span{-webkit-line-clamp:1;font-size:14px;line-height:19px;margin-top:1px}
+.se .hist .grp2{margin-bottom:12px}
+.se .hist .mt{gap:4px}
+
+/* ===== 2.3 historyDetail: реплики обеих сторон с переводом ===== */
+.hdt .nav .tt{flex:1}
+.hdt .hh{flex:none;padding:0 20px 12px;border-bottom:1px solid var(--p-sep)}
+.hdt .hh h1{font:600 28px/34px var(--p-font-voice);letter-spacing:-.015em}
+.hdt .hh p{display:flex;align-items:center;gap:6px;font:400 15px/20px var(--p-font-ui);color:var(--sec);margin-top:4px}
+.hdt .hh p .i{width:16px;height:16px;color:var(--p-leaf);stroke-width:2.2;flex:none}
+.sc2.hdt .body{justify-content:flex-start;padding:12px 16px 8px;gap:4px}
+.sc2.hdt .b{max-width:86%;border-radius:22px;padding:10px 14px;text-wrap:pretty;font:400 17px/24px var(--p-font-ui)}
+.sc2.hdt .b.mine{background:var(--p-bubbleOwn);color:var(--p-onBubbleOwn);border-bottom-right-radius:var(--p-r-tail)}
+.sc2.hdt .b.them{background:var(--p-card);box-shadow:inset 0 0 0 1px var(--line);border-bottom-left-radius:var(--p-r-tail)}
+.sc2.hdt .b small{display:block;margin-top:6px;padding-top:6px;font:400 15px/20px var(--p-font-ui)}
+.sc2.hdt .b.mine small{border-top:1px solid rgba(255,255,255,.24);color:var(--p-onBubbleOwn)}
+.sc2.hdt .b.them small{border-top:1px solid var(--p-sep);color:var(--sec)}
+.sc2.hdt .meta{font:400 13px/18px var(--p-font-ui);margin:0 6px 6px}
+.sc2.hdt .dock{padding:12px 16px 0;border-top:1px solid var(--p-sep)}
+.sc2.hdt .dock .btn{height:var(--p-btn-h)}
+.se .hdt .hh{padding-bottom:10px}
+.se .hdt .hh h1{font-size:22px;line-height:28px}
+.se .hdt .hh p{font-size:13px;line-height:18px;margin-top:2px}
+.se .sc2.hdt .body{padding-top:12px;gap:4px}
+.se .sc2.hdt .b{font-size:16px;line-height:22px;padding:10px 14px}
+.se .sc2.hdt .b small{font-size:14px;line-height:19px;margin-top:6px;padding-top:6px}
+.se .sc2.hdt .dock{padding-top:8px;padding-bottom:8px}
+.se .sc2.hdt .body>:nth-child(n+7){display:none}
+/* отступ подзаголовка под девизом (перебивает .hero2 p из m33) */
+.scr .idl .hero2 h1+p{margin-top:20px}.se.se .idl .hero2 h1+p{margin-top:16px}
+
+/* ===== Глава 2, часть A · .cv — состояния переводчика (speaking … errModel). Только токены, поле 16. ===== */
+.cv .body{padding:0 16px 12px;gap:6px}
+.cv .ctx{font:500 13px/18px var(--p-font-ui);flex:none}
+.cv .b{text-wrap:pretty;flex:none}
+.cv .b.es{text-wrap:balance}
+.cv .b.lvt{text-wrap:wrap}
+.cv .b.mine,.cv .b.them,.cv .b.ow{max-width:86%}
+.cv .b.ow{align-self:flex-end;background:var(--p-leafSoft);color:var(--tx);border-bottom-right-radius:var(--p-r-tail);font:400 17px/24px var(--p-font-ui);padding:12px 16px}
+.cv .b.ow small{display:block;margin-top:6px;padding-top:6px;border-top:1px solid var(--p-line);font:400 15px/20px var(--p-font-ui);color:var(--sec)}
+.cv .b.them{background:var(--p-card);box-shadow:inset 0 0 0 1px var(--line);color:var(--tx);font:400 18px/25px var(--p-font-ui)}
+.cv .og2{display:block;margin-top:8px;padding-top:8px;border-top:1px solid var(--p-sep);font:400 15px/20px var(--p-font-ui);color:var(--sec)}
+.cv .og2>span{display:block;font:var(--p-t-caption);color:var(--p-text3);margin-bottom:2px}
+.cv .meta{font:var(--p-t-footnote);color:var(--sec);margin:0 6px 6px;flex:none}
+.cv .hint{text-wrap:balance}
+.cv .btns2.off .pb{opacity:.4}
+.cv em{font-style:normal;color:var(--p-text3)}
+.cv .crt{display:inline-block;width:2px;height:1.05em;vertical-align:-.16em;margin-left:2px;border-radius:1px;background:var(--p-leaf)}
+.cv .rec{width:8px;height:8px;border-radius:50%;background:var(--p-error);flex:none}
+.cv .dts{display:inline-flex;gap:4px;align-items:center}.cv .dts i{width:6px;height:6px;border-radius:50%;background:currentColor}
+.cv .dts i:nth-child(1){opacity:.35}.cv .dts i:nth-child(2){opacity:.65}
+.cv .x2{width:30px;height:30px;border-radius:50%;background:var(--p-card2);color:var(--sec);display:flex;align-items:center;justify-content:center;flex:none}
+.cv .x2 .i{width:16px;height:16px;stroke-width:2.2}
+.cv .ac2{display:flex;gap:var(--p-s-2);margin-top:var(--p-s-3);flex-wrap:wrap}
+.se .cv .b.ow{font-size:15px;line-height:21px;padding:10px 14px}
+.se .cv .b.ow small{font-size:14px;line-height:19px}
+.se .cv .b.them{font-size:16px;line-height:22px}
+.se .cv .og2{font-size:14px;line-height:19px}
+
+/* живой ввод: уровень голоса + «Готово» на месте двух кнопок */
+.cv .b.lvt{box-shadow:inset 0 0 0 1.5px var(--p-leaf)}
+.cv .lbl{display:flex;align-items:center;gap:6px;font:var(--p-t-caption);color:var(--p-leaf);margin-bottom:4px}
+.cv .lv{flex:none;display:flex;gap:12px;padding:0 16px 8px}
+.cv .lvm{flex:1;min-width:0;height:72px;border-radius:36px;background:var(--p-card);box-shadow:inset 0 0 0 1px var(--line);display:flex;align-items:center;gap:14px;padding:0 22px}
+.cv .lvb{flex:1;min-width:0;height:30px;display:flex;align-items:center;justify-content:space-between}
+.cv .lvb i{width:3px;min-height:3px;border-radius:2px;background:var(--p-leaf);flex:none}
+.cv .lvm time{font:500 15px/20px var(--p-font-ui);font-variant-numeric:tabular-nums;color:var(--sec)}
+.cv .lvs{flex:none;height:72px;border-radius:36px;padding:0 28px;background:var(--p-sun);color:var(--p-onSun);display:flex;align-items:center;gap:10px;font:700 20px/24px var(--p-font-ui)}
+.cv .lvs i{width:14px;height:14px;border-radius:3px;background:currentColor}
+.se .cv .lvm,.se .cv .lvs{height:60px;border-radius:30px}
+.se .cv .lvm{padding:0 18px;gap:12px}
+.se .cv .lvs{font-size:18px;line-height:22px;padding:0 22px}
+.se .cv .lvb i:nth-child(n+23){display:none}
+
+/* собеседник: карточка повёрнута к нему */
+.cv .pt{flex:1;min-height:0;display:flex;flex-direction:column;gap:8px;margin-top:8px;padding:24px 22px;border-radius:var(--p-r-sheet);background:var(--p-card);box-shadow:inset 0 0 0 1px var(--line),var(--p-shadow);transform:rotate(180deg);justify-content:center}
+.cv .pte{align-self:flex-start;display:inline-flex;align-items:center;gap:8px;height:30px;padding:0 12px;border-radius:15px;background:var(--p-leafSoft);color:var(--p-leaf);font:var(--p-t-caption)}
+.cv .pt h2{font:var(--p-t-display);letter-spacing:-.015em;margin-top:8px}
+.cv .ptx{font:var(--p-t-callout);color:var(--sec)}
+.cv .ptl{margin-top:20px;padding-top:20px;border-top:1px solid var(--p-sep);font:400 24px/32px var(--p-font-voice);color:var(--tx);text-wrap:pretty}
+.se .cv .pt{padding:18px 18px;margin-top:4px}
+.se .cv .pt h2{font:var(--p-t-title1)}
+.se .cv .ptl{font-size:20px;line-height:27px}
+.se .cv .ptx{font:var(--p-t-subhead)}
+
+/* привожу в порядок */
+.cv .cln .rw{display:block;font:var(--p-t-subhead);color:var(--p-text3);padding-bottom:8px;margin-bottom:8px;border-bottom:1px solid var(--p-line)}
+.cv .cln s{text-decoration-thickness:1.5px}
+.cv .cln .fm{opacity:.45}
+.cv .stl{display:flex;align-items:center;gap:8px}
+.cv .stl .dts{color:var(--p-leaf)}
+.se .cv .cln .rw{font:var(--p-t-footnote)}
+
+/* перевожу: три точки */
+.cv .thk{align-self:flex-end;display:flex;align-items:flex-end;gap:10px;flex:none}
+.cv .thk img{width:28px;height:32px;margin-bottom:4px}
+.cv .b.es.dt{padding:20px 24px;display:flex;align-items:center}
+.cv .b.es.dt .dts{gap:6px}.cv .b.es.dt .dts i{width:9px;height:9px}
+
+/* звучит перевод */
+.cv .ply .up{opacity:.5}
+.cv .b.es .spk.on{background:var(--p-onBubbleOwn);bottom:auto;top:14px}
+.cv .b.es .spk.on i{width:12px;height:12px;border-radius:3px;background:var(--p-bubbleOwn)}
+.cv .prg{display:block;height:4px;border-radius:2px;background:rgba(255,255,255,.25);margin-top:14px;overflow:hidden}
+.cv .prg i{display:block;width:55%;height:100%;border-radius:2px;background:var(--p-onBubbleOwn)}
+.cv .b.es.ply{padding-right:62px}
+
+/* проверьте: подсветка мест риска */
+.cv mark{color:inherit;border-radius:5px;padding:0 3px;margin:0 -1px;background:color-mix(in srgb,var(--p-warn) 22%,transparent)}
+.cv mark.mq{background:none;padding:0;margin:0;text-decoration:underline dashed var(--p-warn) 2px;text-underline-offset:4px}
+.cv .b.es mark{background:rgba(255,255,255,.2)}
+.cv .b.es mark.mq{background:none;text-decoration-color:var(--p-onBubbleOwn)}
+.cvck .b.es{padding-right:18px}
+.cv .chk{flex:none;margin-top:6px;padding:14px 16px 16px;border-radius:var(--p-r-card);background:var(--p-card);box-shadow:inset 0 0 0 1px var(--line),var(--p-shadow)}
+.cv .chh{display:flex;align-items:center;gap:8px}
+.cv .chh b{font:var(--p-t-headline)}
+.cv .chh .i{width:20px;height:20px;color:var(--p-warn);flex:none}
+.cv .chl{display:grid;grid-template-columns:max-content 1fr;gap:8px 12px;align-items:baseline;margin-top:10px;font:var(--p-t-subhead)}
+.cv .chl mark{justify-self:start;font-weight:600;color:var(--tx)}
+.cv .chl span{color:var(--sec)}
+.se .cvck .b.es{font-size:18px;line-height:25px}
+.se .cv .chk{padding:12px 14px 14px}
+.se .cv .chl{font:var(--p-t-footnote);gap:6px 10px;margin-top:8px}
+
+/* меню фразы */
+.cv .dim{backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.cv .cm{position:absolute;inset:0;z-index:7;display:flex;flex-direction:column;justify-content:flex-end;gap:6px;padding:0 16px 64px}
+.cv .cm .meta{display:none}
+.cv .mnu{width:260px;margin-top:6px;border-radius:var(--p-r-card);background:var(--p-card);box-shadow:var(--p-shadow-sheet);overflow:hidden}
+.cv .cm.mn2 .mnu{align-self:flex-end}
+.cv .mo{padding:12px 16px;background:var(--p-card2)}
+.cv .mo span{display:block;font:var(--p-t-caption);color:var(--sec)}
+.cv .mo p{font:var(--p-t-subhead);color:var(--tx);margin-top:4px;text-wrap:pretty}
+.cv .mi{display:flex;align-items:center;justify-content:space-between;height:50px;padding:0 16px;border-top:1px solid var(--p-sep);font:var(--p-t-body);color:var(--tx)}
+.cv .mi .i{width:21px;height:21px;color:var(--tx)}
+.se .cv .cm{padding-bottom:24px}
+.se .cv .mi{height:46px}
+
+/* он или она */
+.cv .b.them u{text-decoration:underline dashed var(--p-leaf) 1.5px;text-underline-offset:5px}
+.cv .b.them u.ok{text-decoration:none;border-radius:5px;padding:0 2px;margin:0 -2px;background:var(--p-leafSoft);color:var(--p-leaf);font-weight:600}
+.cv .gt,.cv .ec{flex:none;margin-top:6px;border-radius:var(--p-r-card);background:var(--p-card);box-shadow:inset 0 0 0 1px var(--line),var(--p-shadow)}
+.cv .gt{padding:14px 16px 16px}
+.cv .gth{display:flex;align-items:center;gap:10px}
+.cv .gth img{width:24px;height:28px;flex:none}
+.cv .gth b{flex:1;font:var(--p-t-headline)}
+.cv .gt p{font:var(--p-t-subhead);color:var(--sec);margin-top:6px;text-wrap:pretty}
+.cv .gt .sg2{margin-top:12px}
+.cv .gt .sg2 span{flex:1}
+.se .cv .gt{padding:12px 14px 14px}
+.se .cv .gt .sg2{margin-top:10px}
+
+/* подсказка «Нажмите на фразу» */
+.cv .tip{position:relative;flex:none;align-self:flex-end;max-width:320px;display:flex;align-items:flex-start;gap:10px;margin-top:6px;padding:12px 10px 12px 14px;border-radius:var(--p-r-field);background:var(--p-text);color:var(--p-bg);box-shadow:var(--p-shadow)}
+.cv .tip::before{content:"";position:absolute;right:44px;top:-6px;width:14px;height:14px;border-radius:3px 0 0 0;background:inherit;transform:rotate(45deg)}
+.cv .tip>.i{width:20px;height:20px;flex:none;margin-top:1px}
+.cv .tip div{flex:1;min-width:0}
+.cv .tip b{display:block;font:var(--p-t-headline)}
+.cv .tip span{display:block;font:var(--p-t-subhead);opacity:.8;margin-top:2px;text-wrap:pretty}
+.cv .tip .x2{background:transparent;color:inherit;opacity:.7;width:24px;height:24px;margin-top:-1px}
+
+/* без памяти */
+.cv .ctx.inc{gap:6px;background:var(--p-card);box-shadow:inset 0 0 0 1px var(--line);color:var(--sec)}
+.cv .ctx.inc b{font-weight:600;color:var(--tx)}
+
+/* ошибки: карточка с тем, что ещё работает */
+.cv .ec{display:flex;gap:12px;padding:16px}
+.cv .eci{width:40px;height:40px;border-radius:var(--p-r-chip);flex:none;display:flex;align-items:center;justify-content:center;background:var(--p-warnSoft);color:var(--p-warn)}
+.cv .ec.inf .eci{background:var(--p-leafSoft);color:var(--p-leaf)}
+.cv .eci .i{width:22px;height:22px}
+.cv .ec .tx{flex:1;min-width:0}
+.cv .ec b{display:block;font:var(--p-t-headline);text-wrap:balance}
+.cv .ec .tx>span{display:block;font:var(--p-t-subhead);color:var(--sec);margin-top:2px;text-wrap:pretty}
+.cv .ec .sb2 .i{width:17px;height:17px}
+.cv .ec .sb2:not(.p) .i{color:var(--p-leaf)}
+.cv .dv{display:inline-flex;align-items:center;gap:4px}.cv .dv .i{width:14px;height:14px;color:var(--p-leaf)}
+.se .cv .ec{padding:12px;gap:10px}
+.se .cv .eci{width:34px;height:34px;border-radius:10px}.se .cv .eci .i{width:19px;height:19px}
+.se .cv .ec .tx>span{font:var(--p-t-footnote)}
+.se .cv .ac2{margin-top:10px}
+
+/* плашки над разговором */
+.cv .bn{flex:none;display:flex;align-items:flex-start;gap:10px;margin:4px 16px 0;padding:12px 14px;border-radius:var(--p-r-field);background:var(--p-warnSoft);color:var(--tx);font:var(--p-t-subhead)}
+.cv .bn>.i{width:20px;height:20px;color:var(--p-warn);flex:none}
+.cv .bn>div{flex:1;min-width:0;text-wrap:pretty}
+.cv .bn b{font-weight:600}
+.cv .bn.inf{background:var(--p-card);box-shadow:inset 0 0 0 1px var(--line),var(--p-shadow)}
+.cv .bn.inf>.i{color:var(--p-leaf)}
+.cv .bn.inf b,.cv .bn.inf span{display:block}
+.cv .bn.inf span:not(.prg2){color:var(--sec);margin-top:2px}
+.cv .prg2{display:block;height:4px;border-radius:2px;background:var(--p-card2);margin-top:10px;overflow:hidden}
+.cv .prg2 i{display:block;width:64%;height:100%;border-radius:2px;background:var(--p-leaf)}
+.se .cv .bn{font:var(--p-t-footnote);padding:10px 12px}
+.cv .ec .sb2 .i{stroke-width:2}
+.cv .ec .sb2.p .i{color:var(--p-onSun)}
+.se .cv .b.es{padding:12px 54px 12px 16px}
+.se .cv .b.es .spk{right:10px;bottom:10px}
+.se .cv .b.es.ply{padding-right:56px}
+.se .cvck .b.es{padding-right:16px}
+.se .cv .b.es.dt{padding:16px 20px}
+.se .cv .old{display:none}
+.cv .nw{white-space:nowrap}

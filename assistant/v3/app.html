@@ -10,6 +10,7 @@
 <link rel="stylesheet" href="tokens.css">
 <link rel="stylesheet" href="v3.css">
 <link rel="stylesheet" href="m33.css">
+<link rel="stylesheet" href="m34.css">
 <script>/* палитра: ?p=teal → palettes/teal.css поверх токенов */(function(){var p=new URLSearchParams(location.search).get('p');if(p&&/^[a-z0-9-]+$/.test(p))document.write('<link rel="stylesheet" href="palettes/'+p+'.css">')})()</script>
 </head>
 <body>
@@ -75,6 +76,12 @@
  <symbol id="newc" viewBox="0 0 24 24"><path d="M12 4H7a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3v-5"/><path d="M18 3v6M15 6h6"/></symbol>
  <symbol id="bellx" viewBox="0 0 24 24"><path d="M6 16v-5a6 6 0 0 1 9.5-4.9M18 11v5l2 2H8M10 21h4M3 3l18 18"/></symbol>
  <symbol id="arr" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+ <!-- M3.4 -->
+ <symbol id="micoff" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21M4 4l16 16"/></symbol>
+ <symbol id="pause" viewBox="0 0 24 24"><path d="M9 6v12M15 6v12"/></symbol>
+ <symbol id="logout" viewBox="0 0 24 24"><path d="M14 4H7a2.5 2.5 0 0 0-2.5 2.5v11A2.5 2.5 0 0 0 7 20h7M10 12h10M16.5 8.5L20 12l-3.5 3.5"/></symbol>
+ <symbol id="disk" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="14" rx="2.5"/><path d="M3.5 14h17M7.5 16.5h.01M11 16.5h.01"/></symbol>
+ <symbol id="applelogo" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M16.37 1.43c0 1.14-.49 2.27-1.18 3.08-.74.9-1.99 1.57-2.99 1.57-.12 0-.23-.02-.3-.03-.01-.06-.04-.22-.04-.39 0-1.15.57-2.27 1.21-2.98.8-.94 2.14-1.64 3.25-1.68.03.13.05.28.05.43zm4.56 15.71c-.03.07-.46 1.58-1.52 3.12-.94 1.34-1.94 2.71-3.43 2.71-1.52 0-1.9-.88-3.63-.88-1.7 0-2.3.91-3.67.91-1.38 0-2.33-1.26-3.43-2.8-1.29-1.82-2.32-4.63-2.32-7.28 0-4.28 2.8-6.55 5.55-6.55 1.45 0 2.68.95 3.6.95.87 0 2.22-1.01 3.9-1.01.61 0 2.89.06 4.37 2.19-.13.09-2.38 1.37-2.38 4.19 0 3.26 2.85 4.42 2.96 4.45z"/></symbol>
 </svg>
 
 <!-- ===================== 1 · ЛЕНТА КАНАЛОВ ===================== -->
@@ -638,7 +645,314 @@
  <div class="home"><i></i></div>
 </section>
 
+<!-- ===================== M3.4 · ЗНАКОМСТВО: языки разговора ===================== -->
+<section class="scr m4" id="s-m34-lang">
+ <div class="nav"><span class="ib bk"><svg class="i l"><use href="#back"/></svg></span><span class="tt"></span><span class="ib"></span></div>
+ <div class="ob m4b">
+  <h1 data-i="lg.h"></h1>
+  <p class="lead" data-i="lg.lead"></p>
+  <div class="pairc">
+   <div class="pr"><span class="lb" data-i="lg.me"></span><b data-i="lg.my"></b><span class="sub"><svg class="i"><use href="#phone"/></svg><span data-i="lg.mysub"></span></span></div>
+   <div class="pr on"><span class="lb" data-i="lg.them"></span><b data-i="lg.th"></b><span class="sub"><svg class="i"><use href="#chevd"/></svg><span data-i="lg.thsub"></span></span></div>
+   <span class="swp"><svg class="i"><use href="#swap"/></svg></span>
+  </div>
+  <div class="gl m4gl" data-i="lg.lh"></div>
+  <div class="lst" data-langs></div>
+  <div class="m4n"><svg class="i"><use href="#down"/></svg><span data-i="lg.note"></span></div>
+ </div>
+ <div class="obf"><div class="btn" data-i="c.next"></div></div>
+ <div class="home"><i></i></div>
+</section>
+
+<!-- ===================== M3.4 · ВХОД (черновик, проверит юрист) ===================== -->
+<section class="scr m4" id="s-m34-signin">
+ <div class="nav"><span class="ib bk"><svg class="i l"><use href="#back"/></svg></span><span class="tt"></span><span class="ib"></span></div>
+ <div class="ob m4b">
+  <div class="hero2"><img data-mark src="../directions/mark-light.svg" alt=""><h1 data-i="si.h"></h1><p class="lead" data-i="si.lead"></p></div>
+  <div class="gl m4gl" data-i="si.gh"></div>
+  <div class="pts m4pts">
+   <div><span class="ic"><svg class="i"><use href="#user"/></svg></span><div><b data-i="si.g1b"></b><span data-i="si.g1s"></span></div></div>
+   <div><span class="ic"><svg class="i"><use href="#mail"/></svg></span><div><b data-i="si.g2b"></b><span data-i="si.g2s"></span></div></div>
+  </div>
+  <div class="m4n"><svg class="i"><use href="#lock"/></svg><span data-i="si.g3"></span></div>
+ </div>
+ <div class="obf">
+  <div class="abtn apple"><svg class="lg" aria-hidden="true"><use href="#applelogo"/></svg><span data-i="si.apple"></span></div>
+  <div class="abtn ggl"><svg class="lg" viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg><span data-i="si.google"></span></div>
+  <span class="lnk" data-i="si.skip"></span>
+  <p class="fine"><span data-i="si.fine"></span> <span class="drf" data-i="c.draft"></span></p>
+ </div>
+ <div class="home"><i></i></div>
+</section>
+
+<!-- ===================== M3.4 · МИКРОФОН ЗАПРЕЩЁН ===================== -->
+<section class="scr m4" id="s-m34-mic-off">
+ <div class="nav"><span class="ib bk"><svg class="i l"><use href="#back"/></svg></span><span class="tt"></span><span class="ib"></span></div>
+ <div class="ob m4b">
+  <div class="hero2"><span class="sth w"><svg class="i"><use href="#micoff"/></svg></span><h1 data-i="mo.h"></h1><p class="lead" data-i="mo.lead"></p></div>
+  <div class="mem m4mem">
+   <div class="no"><h4><svg class="i"><use href="#close"/></svg><span data-i="mo.noh"></span></h4><ul><li data-i="mo.n1"></li><li data-i="mo.n2"></li></ul></div>
+   <div><h4><svg class="i"><use href="#check"/></svg><span data-i="mo.yesh"></span></h4><ul><li data-i="mo.y1"></li><li data-i="mo.y2"></li><li data-i="mo.y3"></li></ul></div>
+  </div>
+  <div class="gl m4gl" data-i="mo.hh"></div>
+  <div class="pts m4pts hw">
+   <div><span class="ic n">1</span><div><b data-i="mo.s1"></b></div><span class="ap"><svg class="i"><use href="#gear"/></svg></span></div>
+   <div><span class="ic n">2</span><div><b data-i="mo.s2"></b></div><span class="ap pk"><img data-mark src="../directions/mark-light.svg" alt=""></span></div>
+   <div><span class="ic n">3</span><div><b data-i="mo.s3"></b></div><span class="tgl on sm"></span></div>
+  </div>
+ </div>
+ <div class="obf"><div class="btn" data-i="mo.btn"></div><span class="lnk" data-i="mo.lnk"></span></div>
+ <div class="home"><i></i></div>
+</section>
+
+<!-- ===================== M3.4 · ПОДГОТОВКА: пауза, нет Wi‑Fi ===================== -->
+<section class="scr m4" id="s-m34-prep-wifi">
+ <div class="prep m4p">
+  <div class="ring"><span class="glow"></span><svg class="arc" viewBox="0 0 196 196"><g data-ring="dl"></g></svg>
+   <div class="disc"><img data-mark src="../directions/mark-light.svg" alt=""></div>
+   <span class="ok pz"><svg class="i"><use href="#wifioff"/></svg></span></div>
+  <span class="eyb" data-i="pw.eyb"></span>
+  <h1 data-i="pw.h"></h1>
+  <span class="priv"><svg class="i"><use href="#check"/></svg><span data-i="pw.chip"></span></span>
+  <div class="stg">
+   <div class="sg now pz"><span class="sgi"><svg class="i"><use href="#pause"/></svg></span><div class="tx"><b data-i="pr.s1"></b><span class="w" data-i="pw.sub"></span><div class="bar"><i style="width:45%"></i></div></div><span class="v" data-i="pr.s1v"></span></div>
+   <div class="sg wait"><span class="sgi">2</span><div class="tx"><b data-i="pr.s2"></b></div><span class="v"></span></div>
+   <div class="sg wait"><span class="sgi">3</span><div class="tx"><b data-i="pr.s3"></b></div><span class="v"></span></div>
+  </div>
+ </div>
+ <div class="prep-f m4f"><div class="btn" data-i="pw.btn"></div><div class="btn sec" data-i="pw.btn2"></div><p data-i="pw.fine"></p></div>
+ <div class="home"><i></i></div>
+</section>
+
+<!-- ===================== M3.4 · ПОДГОТОВКА: не хватает места ===================== -->
+<section class="scr m4" id="s-m34-prep-space">
+ <div class="ob m4b">
+  <div class="hero2"><span class="sth w"><svg class="i"><use href="#disk"/></svg></span><span class="eyb" data-i="ps.eyb"></span><h1 data-i="ps.h"></h1></div>
+  <div class="mtr">
+   <div class="mr"><span data-i="ps.need"></span><b data-i="ps.needv"></b></div>
+   <div class="bar"><i style="width:100%"></i></div>
+   <div class="mr"><span data-i="ps.free"></span><b data-i="ps.freev"></b></div>
+   <div class="bar f"><i style="width:57%"></i><em style="left:57%"></em></div>
+   <p class="short"><svg class="i"><use href="#warn"/></svg><span data-i="ps.short"></span></p>
+   <p class="why" data-i="ps.why"></p>
+  </div>
+  <div class="gl m4gl" data-i="ps.hh"></div>
+  <div class="pts m4pts hw">
+   <div><span class="ic n">1</span><div><b data-i="ps.t1"></b></div></div>
+   <div><span class="ic n">2</span><div><b data-i="ps.t2"></b></div></div>
+   <div><span class="ic n">3</span><div><b data-i="ps.t3"></b></div></div>
+  </div>
+ </div>
+ <div class="obf"><div class="btn"><svg class="i"><use href="#refresh"/></svg><span data-i="ps.btn"></span></div><span class="lnk" data-i="ps.lnk"></span></div>
+ <div class="home"><i></i></div>
+</section>
+
+<!-- ===================== M3.4 · ПОДГОТОВКА: продолжаем после закрытия ===================== -->
+<section class="scr m4" id="s-m34-prep-resume">
+ <div class="prep m4p">
+  <div class="ring"><span class="glow"></span><svg class="arc" viewBox="0 0 196 196"><g data-ring="rs"></g></svg>
+   <div class="disc"><img data-mark src="../directions/mark-light.svg" alt=""><span class="wv"><i style="animation-delay:0s"></i><i style="animation-delay:.15s"></i><i style="animation-delay:.3s"></i><i style="animation-delay:.45s"></i><i style="animation-delay:.6s"></i></span></div></div>
+  <span class="eyb" data-i="pr.step1"></span>
+  <h1 data-i="pz.h"></h1>
+  <span class="priv"><svg class="i"><use href="#refresh"/></svg><span data-i="pz.chip"></span></span>
+  <div class="stg">
+   <div class="sg now"><span class="sgi det" style="background:conic-gradient(var(--p-leaf) 0 50%,var(--p-line) 0)"></span><div class="tx"><b data-i="pr.s1"></b><span data-i="pz.sub"></span><div class="bar"><i class="was" style="width:45%"></i><i style="width:5%"></i></div></div><span class="v" data-i="pz.v"></span></div>
+   <div class="sg wait"><span class="sgi">2</span><div class="tx"><b data-i="pr.s2"></b></div><span class="v"></span></div>
+   <div class="sg wait"><span class="sgi">3</span><div class="tx"><b data-i="pr.s3"></b></div><span class="v"></span></div>
+  </div>
+ </div>
+ <div class="prep-f"><p data-i="pz.foot"></p></div>
+ <div class="home"><i></i></div>
+</section>
+
+<!-- ===================== M3.4 · ГОТОВО: как разговаривать ===================== -->
+<section class="scr m4" id="s-m34-ready">
+ <div class="ob m4b">
+  <div class="hero2"><span class="rdm"><img data-mark src="../directions/mark-light.svg" alt=""><span class="ok"><svg class="i"><use href="#check"/></svg></span></span><h1 data-i="rd.h"></h1><p class="lead" data-i="rd.lead"></p></div>
+  <div class="pts m4pts how">
+   <div><span class="ic a"><svg class="i"><use href="#mic"/></svg></span><div><b data-i="rd.1b"></b><span data-i="rd.1s"></span></div></div>
+   <div><span class="ic"><svg class="i"><use href="#spk"/></svg></span><div><b data-i="rd.2b"></b><span data-i="rd.2s"></span></div></div>
+   <div><span class="ic b"><svg class="i"><use href="#mic"/></svg></span><div><b data-i="rd.3b"></b><span data-i="rd.3s"></span></div></div>
+  </div>
+  <div class="demo m4demo">
+   <span class="ctx2"><svg class="i"><use href="#play"/></svg><span data-i="rd.ex"></span></span>
+   <div class="dm mine" data-i="rd.d1"></div>
+   <div class="dm es"><span data-i="rd.d2"></span><span class="sp"><svg class="i"><use href="#spk"/></svg></span></div>
+  </div>
+ </div>
+ <div class="obf"><div class="btn" data-i="pr.go"></div></div>
+ <div class="home"><i></i></div>
+</section>
+
+<!-- ===================== M3.4 · НАСТРОЙКИ → ЯЗЫКИ ===================== -->
+<section class="scr m4" id="s-m34-set-lang">
+ <div class="nav"><span class="ib bk"><svg class="i l"><use href="#back"/></svg></span><span class="tt"></span><span class="ib"></span></div>
+ <div class="lt" style="padding-top:0" data-i="sl.t"></div>
+ <div class="stt">
+  <div class="gl" data-i="sl.gh1"></div>
+  <div class="grp2">
+   <div class="gi"><span class="gic"><svg class="i"><use href="#user"/></svg></span><b data-i="lg.me"></b><span class="v"><span data-i="lg.my"></span><svg class="i"><use href="#chev"/></svg></span></div>
+   <div class="gi"><span class="gic"><svg class="i"><use href="#people"/></svg></span><b data-i="lg.them"></b><span class="v"><span data-i="lg.th"></span><svg class="i"><use href="#chev"/></svg></span></div>
+   <div class="gi act"><span class="gic"><svg class="i"><use href="#swap"/></svg></span><b data-i="sl.swap"></b></div>
+  </div>
+  <div class="gl" data-i="sl.gh2"></div>
+  <div class="grp2">
+   <div class="gi"><span class="cd" data-i="sl.c1"></span><div class="tx"><b data-i="lg.my"></b><span data-i="sl.m1"></span></div><span class="tag g"><svg class="i xs"><use href="#check"/></svg><span data-i="sl.ok"></span></span></div>
+   <div class="gi"><span class="cd" data-i="sl.c2"></span><div class="tx"><b data-i="lg.th"></b><span data-i="sl.m2"></span></div><span class="tag g"><svg class="i xs"><use href="#check"/></svg><span data-i="sl.ok"></span></span></div>
+   <div class="gi act"><span class="gic"><svg class="i"><use href="#plus"/></svg></span><b data-i="sl.add"></b></div>
+  </div>
+  <div class="m4n st"><svg class="i"><use href="#info"/></svg><span data-i="sl.note"></span></div>
+ </div>
+ <div class="home"><i></i></div>
+</section>
+
+<!-- ===================== M3.4 · НАСТРОЙКИ → ГОЛОС И РЕЧЬ ===================== -->
+<section class="scr m4" id="s-m34-set-voice">
+ <div class="nav"><span class="ib bk"><svg class="i l"><use href="#back"/></svg></span><span class="tt"></span><span class="ib"></span></div>
+ <div class="lt" style="padding-top:0" data-i="sv.t"></div>
+ <div class="stt">
+  <div class="grp2">
+   <div class="gi"><span class="gic"><svg class="i"><use href="#spk"/></svg></span><div class="tx"><b data-i="sv.r1"></b><span data-i="sv.r1s"></span></div><span class="tgl on"></span></div>
+  </div>
+  <div class="gl" data-i="sv.gh"></div>
+  <div class="grp2">
+   <div class="gi"><span class="pl"><svg class="i"><use href="#play"/></svg></span><b data-i="sv.f"></b><svg class="i ck"><use href="#check"/></svg></div>
+   <div class="gi"><span class="pl"><svg class="i"><use href="#play"/></svg></span><b data-i="sv.m"></b></div>
+  </div>
+  <div class="gl" data-i="sv.gh2"></div>
+  <div class="seg4"><span data-i="sv.s1"></span><span class="on" data-i="sv.s2"></span><span data-i="sv.s3"></span></div>
+  <div class="pts m4pts inf">
+   <div><span class="ic"><svg class="i"><use href="#mic"/></svg></span><div><b data-i="ob3.p3b"></b><span data-i="sv.info"></span></div></div>
+  </div>
+ </div>
+ <div class="home"><i></i></div>
+</section>
+
+<!-- ===================== M3.4 · НАСТРОЙКИ → ОФОРМЛЕНИЕ ===================== -->
+<section class="scr m4" id="s-m34-set-look">
+ <div class="nav"><span class="ib bk"><svg class="i l"><use href="#back"/></svg></span><span class="tt"></span><span class="ib"></span></div>
+ <div class="lt" style="padding-top:0" data-i="sa.t"></div>
+ <div class="stt">
+  <div class="gl" data-i="sa.gh"></div>
+  <div class="grp2 thm">
+   <div class="tp on"><span class="mini au"><i class="l"></i><i class="d"></i></span><span class="rl"><span class="rd"></span><span data-i="sa.auto"></span></span></div>
+   <div class="tp"><span class="mini lt2"><i class="l"></i></span><span class="rl"><span class="rd"></span><span data-i="sa.light"></span></span></div>
+   <div class="tp"><span class="mini dk"><i class="d"></i></span><span class="rl"><span class="rd"></span><span data-i="sa.dark"></span></span></div>
+  </div>
+  <div class="gl" data-i="sa.gh2"></div>
+  <div class="grp2">
+   <div class="pvw"><div class="pb"><span data-i="sa.p1"></span><small data-i="sa.p2"></small></div></div>
+   <div class="sld"><span class="a1">A</span><span class="tr"><i class="fl"></i><i class="tk"></i><i class="th"></i></span><span class="a2">A</span></div>
+   <div class="gi"><div class="tx"><b data-i="sa.dt"></b><span data-i="sa.dts"></span></div><span class="tgl on"></span></div>
+  </div>
+  <div class="m4n st"><svg class="i"><use href="#info"/></svg><span data-i="sa.note"></span></div>
+ </div>
+ <div class="home"><i></i></div>
+</section>
+
+<!-- ===================== M3.4 · НАСТРОЙКИ → УВЕДОМЛЕНИЯ ===================== -->
+<section class="scr m4" id="s-m34-set-notif">
+ <div class="nav"><span class="ib bk"><svg class="i l"><use href="#back"/></svg></span><span class="tt"></span><span class="ib"></span></div>
+ <div class="lt" style="padding-top:0"><span data-i="sn.t"></span><small data-i="sn.sub"></small></div>
+ <div class="stt">
+  <div class="grp2">
+   <div class="gi"><span class="gic"><svg class="i"><use href="#check"/></svg></span><div class="tx"><b data-i="sn.r1"></b><span data-i="sn.r1s"></span></div><span class="tgl on"></span></div>
+   <div class="gi"><span class="gic"><svg class="i"><use href="#down"/></svg></span><div class="tx"><b data-i="sn.r2"></b><span data-i="sn.r2s"></span></div><span class="tgl on"></span></div>
+  </div>
+  <div class="gl" data-i="sn.gh2"></div>
+  <div class="grp2">
+   <div class="gi"><span class="gic"><svg class="i"><use href="#bell"/></svg></span><b data-i="sn.sys"></b><span class="v"><span data-i="sn.sysv"></span><svg class="i"><use href="#chev"/></svg></span></div>
+  </div>
+  <div class="m4n st"><svg class="i"><use href="#info"/></svg><span data-i="sn.note"></span></div>
+ </div>
+ <div class="home"><i></i></div>
+</section>
+
+<!-- ===================== M3.4 · НАСТРОЙКИ → НА ЭТОМ iPHONE ===================== -->
+<section class="scr m4" id="s-m34-set-storage">
+ <div class="nav"><span class="ib bk"><svg class="i l"><use href="#back"/></svg></span><span class="tt"></span><span class="ib"></span></div>
+ <div class="lt" style="padding-top:0" data-i="ss.t"></div>
+ <div class="stt">
+  <div class="grp2 usg">
+   <div class="tt2"><span data-i="ss.tot"></span><b data-i="ss.totv"></b></div>
+   <div class="sbar"><i class="a" style="flex:810"></i><i class="b" style="flex:18"></i><i class="c" style="flex:6"></i></div>
+   <div class="lg2"><span><i class="a"></i><span data-i="ss.l1"></span><b data-i="ss.l1v"></b></span><span><i class="b"></i><span data-i="ss.l2"></span><b data-i="ss.l2v"></b></span><span><i class="c"></i><span data-i="ss.l3"></span><b data-i="ss.l3v"></b></span></div>
+  </div>
+  <div class="gl" data-i="ss.gh"></div>
+  <div class="grp2">
+   <div class="gi"><span class="cd" data-i="sl.c1"></span><div class="tx"><b data-i="lg.my"></b><span data-i="sl.m1"></span></div><span class="dl" data-i="ss.del"></span></div>
+   <div class="gi"><span class="cd" data-i="sl.c2"></span><div class="tx"><b data-i="lg.th"></b><span data-i="sl.m2"></span></div><span class="dl" data-i="ss.del"></span></div>
+  </div>
+  <div class="gl" data-i="ss.gh2"></div>
+  <div class="grp2">
+   <div class="gi"><span class="gic"><svg class="i"><use href="#clock"/></svg></span><b data-i="ss.keep"></b><span class="v"><span data-i="ss.keepv"></span><svg class="i"><use href="#chev"/></svg></span></div>
+   <div class="gi red"><span class="gic"><svg class="i"><use href="#trash"/></svg></span><b data-i="ss.clear"></b></div>
+  </div>
+  <div class="m4n st"><svg class="i"><use href="#info"/></svg><span data-i="ss.note"></span></div>
+ </div>
+ <div class="home"><i></i></div>
+</section>
+
+<!-- ===================== M3.4 · НАСТРОЙКИ → АККАУНТ (+ лист «Удалить аккаунт?») ===================== -->
+<section class="scr m4" id="s-m34-set-account">
+ <div class="nav"><span class="ib bk"><svg class="i l"><use href="#back"/></svg></span><span class="tt"></span><span class="ib"></span></div>
+ <div class="lt" style="padding-top:0" data-i="sc.t"></div>
+ <div class="stt">
+  <div class="me2"><span class="av" data-i="sc.av"></span><div style="flex:1"><b data-i="sc.nm"></b><span class="via"><svg class="ap" aria-hidden="true"><use href="#applelogo"/></svg><span data-i="sc.via"></span></span></div></div>
+  <div class="grp2">
+   <div class="gi"><span class="gic"><svg class="i"><use href="#user"/></svg></span><b data-i="sc.name"></b><span class="v"><span data-i="sc.nm"></span><svg class="i"><use href="#chev"/></svg></span></div>
+   <div class="gi"><span class="gic"><svg class="i"><use href="#mail"/></svg></span><b data-i="sc.mail"></b><span class="v"><span data-i="sc.mailv"></span></span></div>
+   <div class="gi"><span class="gic"><svg class="i"><use href="#star"/></svg></span><b data-i="sc.sub"></b><span class="v"><span data-i="sc.subv"></span><svg class="i"><use href="#chev"/></svg></span></div>
+  </div>
+  <div class="grp2">
+   <div class="gi act"><span class="gic"><svg class="i"><use href="#logout"/></svg></span><b data-i="sc.out"></b></div>
+   <div class="gi red"><span class="gic"><svg class="i"><use href="#trash"/></svg></span><b data-i="sc.del"></b></div>
+  </div>
+  <div class="m4n st"><svg class="i"><use href="#phone"/></svg><span data-i="sc.note"></span></div>
+ </div>
+ <div class="home"><i></i></div>
+ <div class="ovl" data-ov="del"><div class="dim"></div>
+  <div class="sheet m4sh"><span class="grab"></span>
+   <div class="shh"><div><h4 data-i="sd.h"></h4><p><span data-i="sd.sub"></span> <span class="drf" data-i="c.draft"></span></p></div><span class="x"><svg class="i"><use href="#close"/></svg></span></div>
+   <div class="dlb">
+    <h5><svg class="i"><use href="#trash"/></svg><span data-i="sd.goneh"></span></h5>
+    <ul><li data-i="sd.g1"></li><li data-i="sd.g2"></li><li data-i="sd.g3"></li></ul>
+   </div>
+   <div class="dlb stay">
+    <h5><svg class="i"><use href="#phone"/></svg><span data-i="sd.stayh"></span></h5>
+    <ul><li data-i="sd.s1"></li></ul>
+   </div>
+   <div class="dln"><svg class="i"><use href="#clock"/></svg><span><span data-i="sd.when"></span> <mark data-i="sd.term"></mark></span></div>
+   <div class="dln"><svg class="i"><use href="#star"/></svg><span data-i="sd.subs"></span></div>
+   <div class="btn del" data-i="sd.btn"></div>
+   <span class="lnk" data-i="sd.cancel"></span>
+  </div>
+ </div>
+</section>
+
+<!-- ===================== M3.4 · НАСТРОЙКИ → О ПРИЛОЖЕНИИ ===================== -->
+<section class="scr m4" id="s-m34-set-about">
+ <div class="nav"><span class="ib bk"><svg class="i l"><use href="#back"/></svg></span><span class="tt"></span><span class="ib"></span></div>
+ <div class="stt">
+  <div class="abh"><img data-mark src="../directions/mark-light.svg" alt=""><div class="wm">Pa<i>rr</i>lo</div><span data-i="ab.ver"></span></div>
+  <div class="gl" data-i="ab.gh"></div>
+  <div class="grp2">
+   <div class="gi"><span class="cd" data-i="sl.c1"></span><b data-i="lg.my"></b><span class="v" data-i="ab.mv"></span></div>
+   <div class="gi"><span class="cd" data-i="sl.c2"></span><b data-i="lg.th"></b><span class="v" data-i="ab.mv"></span></div>
+  </div>
+  <div class="grp2">
+   <div class="gi"><span class="gic"><svg class="i"><use href="#shield"/></svg></span><b data-i="ab.pp"></b><span class="v"><svg class="i"><use href="#chev"/></svg></span></div>
+   <div class="gi"><span class="gic"><svg class="i"><use href="#doc"/></svg></span><b data-i="ab.tos"></b><span class="v"><svg class="i"><use href="#chev"/></svg></span></div>
+   <div class="gi"><span class="gic"><svg class="i"><use href="#apps"/></svg></span><b data-i="ab.lic"></b><span class="v"><svg class="i"><use href="#chev"/></svg></span></div>
+   <div class="gi"><span class="gic"><svg class="i"><use href="#mail"/></svg></span><b data-i="ab.mail"></b><span class="v">hello@parrlo.com</span></div>
+  </div>
+  <p class="made"><span data-i="ab.made"></span><span>© 2026 PADELADA WORLD, S.L.</span></p>
+ </div>
+ <div class="home"><i></i></div>
+</section>
+
 <script src="m33.js"></script>
+<script src="m34.js"></script>
 <script>
 // состояние: ?s=<экран>&d=se|pm (iPhone SE 375×667 / 17 Pro Max 440×956)
 const STATES={
@@ -646,7 +960,9 @@ const STATES={
  'about':['about'],'about-fact':['about','fact'],
  'data':['data'],'data-export':['data','export'],'data-delete':['data','delete'],
  'data-word':['word'],'data-receipt':['receipt'],
- 'connect':['connect'],'connect-mail':['mail'],'connect-done':['maildone'],'onboarding':['ob1'],'memory':['ob2'],'mic':['ob3'],'mic-alert':['ob3','alert'],'prep-download':['prep','dl'],'prep':['prep','npu'],'prep-done':['prep','done'],'kb':['kb','abc'],'kb-translate':['kb','tr'],'kb-voice':['kb','mic'],'chat-list':['cl'],'chat-thread':['ct'],'chat-voice':['cv'],'subscription':['plus'],'settings':['settings'],'empty':['empty'],'offline':['offline']
+ 'connect':['connect'],'connect-mail':['mail'],'connect-done':['maildone'],'onboarding':['ob1'],'memory':['ob2'],'mic':['ob3'],'mic-alert':['ob3','alert'],'prep-download':['prep','dl'],'prep':['prep','npu'],'prep-done':['prep','done'],'kb':['kb','abc'],'kb-translate':['kb','tr'],'kb-voice':['kb','mic'],'chat-list':['cl'],'chat-thread':['ct'],'chat-voice':['cv'],'subscription':['plus'],'settings':['settings'],'empty':['empty'],'offline':['offline'],
+ 'm34-lang':['m34-lang'],'m34-signin':['m34-signin'],'m34-mic-off':['m34-mic-off'],'m34-prep-wifi':['m34-prep-wifi'],'m34-prep-space':['m34-prep-space'],'m34-prep-resume':['m34-prep-resume'],'m34-ready':['m34-ready'],
+ 'm34-set-lang':['m34-set-lang'],'m34-set-voice':['m34-set-voice'],'m34-set-look':['m34-set-look'],'m34-set-notif':['m34-set-notif'],'m34-set-storage':['m34-set-storage'],'m34-set-account':['m34-set-account'],'m34-set-delete':['m34-set-account','del'],'m34-set-about':['m34-set-about']
 };
 const q=new URLSearchParams(location.search);
 const st=STATES[q.get('s')]||STATES.home;
@@ -662,6 +978,7 @@ scr.classList.add('on');
 scr.insertAdjacentHTML('afterbegin',sbHTML);
 scr.querySelectorAll('.ovl').forEach(o=>o.style.display=o.dataset.ov===st[1]?'block':'none');
 if(st[1]==='fact')scr.querySelector('.fact.target').classList.add('sel');
+M34(scr,st,dev,q.get('l')||'ru');
 M33(scr,st,dev,q.get('l')||'ru');
 // неразрывный пробел после коротких слов — без висячих предлогов и союзов
 const SHORT=/(^|[\s«(—])(в|во|с|со|к|ко|о|об|и|а|у|я|на|по|до|из|за|не|ни|от|без|для|при|про|что|как|или|но|ты|его|её|это|все|всё|раз|в|—)\s/gi;
