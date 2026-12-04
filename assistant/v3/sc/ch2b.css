@@ -47,7 +47,7 @@
 .se .bnr .sb2{padding:0 var(--p-s-3);font-size:14px}
 .se .bnr .bx{width:28px;height:28px}
 /* на SE под баннером остаётся последняя пара реплик */
-.se .cq .ctx,.se .cgo .ctx,.se .cgl .ctx,.se .cts .ctx,.se .cgl .x1,.se .cts .x1{display:none}
+.se .cq .ctx,.se .cgo .ctx,.se .cgl .ctx,.se .cts .ctx,.se .cts .x1{display:none}
 
 /* ---------- тихая строка о лимите ---------- */
 .qln{display:flex;align-items:center;gap:var(--p-s-3);margin:var(--p-s-3) 0}
@@ -199,24 +199,25 @@
 .cxt .hd{align-self:center;font:var(--p-t-caption);color:var(--sec);margin-bottom:4px}
 .cxt .hb{max-width:80%;border-radius:18px 18px 18px 6px;background:var(--p-card);box-shadow:inset 0 0 0 1px var(--line);padding:9px 13px;font:var(--p-t-callout)}
 /* лист расширения */
-.xsh{position:absolute;left:0;right:0;bottom:0;max-height:calc(100% - 104px);z-index:6;display:flex;flex-direction:column;background:var(--p-bg);border-radius:var(--p-r-sheet) var(--p-r-sheet) 0 0;box-shadow:var(--p-shadow-sheet);overflow:hidden}
+.xsh{position:absolute;left:0;right:0;bottom:0;height:572px;z-index:6;display:flex;flex-direction:column;background:var(--p-bg);border-radius:var(--p-r-sheet) var(--p-r-sheet) 0 0;box-shadow:var(--p-shadow-sheet);overflow:hidden}
 .xn{flex:none;height:56px;display:flex;align-items:center;padding:0 var(--p-s-4);border-bottom:1px solid var(--p-sep)}
 .xn .xl{flex:1 1 0;font:400 17px/22px var(--p-font-ui);color:var(--p-leaf)}
 .xn .xt{flex:none;display:flex;align-items:center;gap:var(--p-s-2);font:var(--p-t-headline)}
 .xn .xt img{width:20px;height:23px}
-.xb{flex:none;display:flex;flex-direction:column;gap:var(--p-s-2);padding:var(--p-s-5) var(--p-s-4) 0;overflow:hidden}
+.xb{flex:1;min-height:0;display:flex;flex-direction:column;gap:var(--p-s-2);padding:var(--p-s-5) var(--p-s-4) 0;overflow:hidden}
 .xb>.lab{margin:0 6px}
 .xsrc{border-radius:var(--p-r-card);background:var(--p-card2);padding:var(--p-s-3) var(--p-s-4);font:var(--p-t-subhead);color:var(--sec)}
 .xsrc span{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .cxt .res{border-radius:var(--p-r-card);background:var(--p-card);box-shadow:inset 0 0 0 1px var(--line),var(--p-shadow);padding:var(--p-s-4);margin-top:var(--p-s-2)}
 .cxt .res p{font:500 20px/28px var(--p-font-voice);margin-top:var(--p-s-2);text-wrap:pretty}
-.xf{margin-top:var(--p-s-6);display:flex;flex-direction:column;gap:var(--p-s-3);padding-bottom:var(--p-s-2)}
+.xf{margin-top:auto;display:flex;flex-direction:column;gap:var(--p-s-3);padding-bottom:var(--p-s-2)}
 .cxt .btn.sec{background:var(--p-card);box-shadow:inset 0 0 0 1px var(--line)}
 /* перевожу */
 .res.wk .sk{display:block;height:14px;border-radius:7px;background:var(--p-card2);margin-top:14px}
-.res.wk .lab+.sk{margin-top:18px}
+.res.wk .wst+.sk{margin-top:18px}
+.wst{display:flex;align-items:center;gap:var(--p-s-2);font:var(--p-t-subhead);font-weight:500;color:var(--sec)}
 .res.wk .sk.s{width:58%}
-.spin{width:15px;height:15px;border-radius:50%;box-shadow:inset 0 0 0 2px var(--p-card2);border:2px solid transparent;border-top-color:var(--p-leaf);animation:c2bspin .9s linear infinite;flex:none}
+.spin{width:16px;height:16px;border-radius:50%;border:2px solid var(--p-card2);border-top-color:var(--p-leaf);animation:c2bspin .9s linear infinite;flex:none}
 @keyframes c2bspin{to{transform:rotate(360deg)}}
 /* не получилось */
 .fail{display:flex;gap:var(--p-s-3);align-items:flex-start;border-radius:var(--p-r-card);background:var(--p-card);box-shadow:inset 0 0 0 1px var(--line),var(--p-shadow);padding:var(--p-s-4);margin-top:var(--p-s-2)}
@@ -224,12 +225,11 @@
 .fail .fic .i{width:22px;height:22px}
 .fail b{display:block;font:var(--p-t-headline)}
 .fail span{display:block;font:var(--p-t-subhead);color:var(--sec);margin-top:2px;text-wrap:pretty}
-.se .xsh{max-height:calc(100% - 44px)}
+.se .xsh{height:500px}
 .se .xn{height:50px}
 .se .xb{padding-top:var(--p-s-3)}
 .se .xsrc{font:var(--p-t-footnote);padding:10px 14px}
 .se .xsrc span{-webkit-line-clamp:2}
-.se .xf{margin-top:var(--p-s-4)}
 .se .cxt .res{padding:var(--p-s-3) 14px}
 .se .cxt .res p{font-size:18px;line-height:25px;margin-top:6px}
 .se .xf{gap:10px;padding-bottom:var(--p-s-2)}
@@ -255,3 +255,4 @@
 /* фон под листами: реплики сверху, чтобы были видны под затемнением */
 .csm.trn .body,.crp.trn .body,.cqr.trn .body{justify-content:flex-start}
 .csm.trn .ctx,.crp.trn .ctx,.cqr.trn .ctx{margin-bottom:var(--p-s-3)}
+.se .cxt .hm{display:none}

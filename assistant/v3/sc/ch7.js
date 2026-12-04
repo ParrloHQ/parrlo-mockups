@@ -87,7 +87,7 @@ const OG=og('Перевод с испанского');
 def('signin',{html:`<section class="scr m4 c58 c7 c7si">
  ${NAV7()}
  <div class="ob">
-  <div class="hero2">${MARK7}<h1>Чаты на вашем языке</h1><p class="lead">Пишите по-русски — собеседник прочитает на своём языке. Его ответы придут к вам по-русски.</p></div>
+  <div class="hero2">${MARK7}<h1>Чаты на вашем языке</h1><p class="lead">Вы пишете по-русски, собеседник читает на своём языке. И наоборот.</p></div>
   <div class="pv7">
    <div class="cb2 in">Здравствуйте! Завтра в 10 вам удобно?<div class="ft">${og('Перевод с испанского')}9:20</div></div>
    <div class="cb2 out">Да, буду дома.<div class="tr">${I('tr')}<span>Sí, estaré en casa.</span></div></div>
@@ -109,10 +109,10 @@ def('rules',{html:`<section class="scr m4 c58 c7 c7ru">
  <div class="lt">Правила общения<small>Коротко — чтобы всем было спокойно.</small></div>
  <div class="stt">
   <div class="pts">
-   ${rl('people','Уважайте собеседника','Без оскорблений, угроз и травли — на любом языке.')}
+   ${rl('people','Уважайте собеседника','Без оскорблений, угроз и травли на любом языке.')}
    ${rl('shield','Без спама и обмана','Не рассылайте рекламу, не просите деньги и коды из СМС.')}
    ${rl('c7inbox','Сначала — запрос','Незнакомые люди не могут писать сразу: вы решаете, принять ли запрос.')}
-   ${rl('tr','Перевод может ошибаться','Если смысл странный — нажмите «Неточно», и я покажу оригинал.')}
+   ${rl('tr','Перевод может ошибаться','Если смысл странный, нажмите «Неточно»: покажу оригинал.')}
    ${rl('c7flag','Жалобы читают люди','За нарушения ограничиваем аккаунт или блокируем.')}
   </div>
  </div>
@@ -123,14 +123,14 @@ def('rules',{html:`<section class="scr m4 c58 c7 c7ru">
 /* ---------- профиль: как вас зовут ---------- */
 def('profile',{html:`<section class="scr m4 c58 c7 c7pf">
  ${NAV7()}
- <div class="lt">Как вас зовут?<small>Так вас увидят собеседники. Имя я не перевожу.</small></div>
+ <div class="lt">Как вас зовут?<small>Так вас увидят собеседники.</small></div>
  <div class="stt">
   <div class="ph7"><span class="phc">${I('user')}<i>${I('cam')}</i></span><span class="pha">Добавить фото</span></div>
   <div class="gnm"><div class="fl7"><label>Имя</label><b>Анна<i class="car"></i></b></div></div>
   <div class="grp2">
    <div class="gi"><span class="cd">RU</span><div class="tx"><b>Русский</b><span>На нём вы пишете и читаете</span></div><span class="v">${I('chev')}</span></div>
   </div>
-  <div class="m4n">${I('c7eye')}<span>Имя и фото видят только те, с кем вы переписываетесь.</span></div>
+  <div class="m4n">${I('c7eye')}<span>Имя не перевожу. Его и фото видят только те, с кем вы переписываетесь.</span></div>
  </div>
  <div class="dock"><div class="btn">Готово</div></div>
  ${HOME}
@@ -191,12 +191,14 @@ def('listSearch',{html:`<section class="scr c58 c7 c7l c7ls">
 
 const BAN=(ic,b,s,act,cls)=>`<div class="bn7${cls?' '+cls:''}">${I(ic)}<div><b>${b}</b><span>${s}</span></div>${act?`<span class="ac">${act}</span>`:''}</div>`;
 const ROWS_OFF=ROWS.slice();
+ROWS_OFF[0]=cr('c1','P','Pedro','ES','10:04',`${I('tr')}Завтра в десять пришлю сантехника`,2,{n:1});
+ROWS_OFF[2]=cr('c2','L','Lucía','ES','9:58',`${I('tr')}Хорошо, до вечера!`,1,{n:1});
 ROWS_OFF[3]=cr('c3','O','Olga','RU',`${I('clock')}9:41`,'<em>Вы:</em> Спасибо, до завтра!');
 def('listOffline',{html:`<section class="scr c58 c7 c7l c7lo">
  ${LIST(BAN('wifioff','Нет сети — отправим, когда появится','1 сообщение ждёт отправки'),ROWS_OFF)}
 </section>`});
 def('listServerDown',{html:`<section class="scr c58 c7 c7l c7lo">
- ${LIST(BAN('c7cloud','Parrlo временно недоступен','Мы уже чиним. Сообщения отправим сами','Повторить','w'),ROWS_OFF)}
+ ${LIST(BAN('c7cloud','Сервер не отвечает','Отправлю всё, когда заработает',I('refresh'),'w'),ROWS_OFF)}
 </section>`});
 
 /* ---------- новый чат: лист ---------- */
@@ -207,7 +209,7 @@ def('newChatSheet',{html:`<section class="scr c58 c7 c7l">
   <div class="sheet m4sh c7sh"><span class="grab"></span>
    <div class="shh"><div><h4>Новый чат</h4></div><span class="x">${I('close')}</span></div>
    <div class="grp2">
-    <div class="gi"><span class="gic">${I('c7link')}</span><div class="tx"><b>Пригласить по ссылке</b><span>WhatsApp, Telegram, почта — куда удобно</span></div><span class="v">${I('chev')}</span></div>
+    <div class="gi"><span class="gic">${I('c7link')}</span><div class="tx"><b>Пригласить по ссылке</b><span>Отправьте в любой мессенджер</span></div><span class="v">${I('chev')}</span></div>
     <div class="gi"><span class="gic">${I('c7qr')}</span><div class="tx"><b>Показать QR-код</b><span>Если собеседник рядом</span></div><span class="v">${I('chev')}</span></div>
     <div class="gi"><span class="gic">${I('people')}</span><div class="tx"><b>Новая группа</b><span>Каждый прочитает на своём языке</span></div><span class="v">${I('chev')}</span></div>
    </div>
@@ -225,7 +227,7 @@ def('newChatSheet',{html:`<section class="scr c58 c7 c7l">
 const sr=(ic,b,s,v,cls)=>`<div class="gi${cls?' '+cls:''}"><span class="gic">${I(ic)}</span><div class="tx"><b>${b}</b>${s?`<span>${s}</span>`:''}</div>${v!==undefined?`<span class="v">${v}</span>`:''}</div>`;
 const SET=`<div class="hdl"><h1>Настройки</h1></div>
  <div class="stt">
-  <div class="me7"><span class="av c3">А</span><div class="tx"><b>Анна</b><span><svg class="ap" aria-hidden="true"><use href="#applelogo"/></svg>Вход через Apple · пишет по-русски</span></div><span class="v">${I('chev')}</span></div>
+  <div class="me7"><span class="av c3">А</span><div class="tx"><b>Анна</b><span><svg class="ap" aria-hidden="true"><use href="#applelogo"/></svg>Вход через Apple</span></div><span class="v">${I('chev')}</span></div>
   <div class="gl">Аккаунт</div>
   <div class="grp2">
    ${sr('globe','Мой язык','','<span class="vv">Русский</span>'+I('chev'))}
@@ -252,7 +254,7 @@ def('accountDeleteConfirm',{html:`<section class="scr m4 c58 c7 c7st c5e">${SET}
  <div class="ovl" style="display:block"><div class="dim"></div>
   <div class="sheet m4sh"><span class="grab"></span>
    <div class="shh"><div><h4>Удалить аккаунт чатов?</h4><p>Это нельзя отменить.</p></div><span class="x">${I('close')}</span></div>
-   <div class="dlb"><h5>${I('trash')}Удалится</h5><ul><li>Профиль: имя, фото и ссылка-приглашение</li><li>Все переписки и группы — на iPhone и на MacBook</li></ul></div>
+   <div class="dlb"><h5>${I('trash')}Удалится</h5><ul><li>Профиль: имя, фото и ссылка-приглашение</li><li>Все переписки и группы на всех устройствах</li></ul></div>
    <div class="dlb stay"><h5>${I('check')}Останется</h5><ul><li>Переводчик, память Parrlo и подписка</li></ul></div>
    <div class="dln">${I('info')}<span>У собеседников ваши сообщения останутся, но вместо имени будет «Удалённый аккаунт».</span></div>
    <div class="btn del">${I('trash')}Удалить аккаунт чатов</div>
@@ -264,7 +266,7 @@ def('accountDeleteConfirm',{html:`<section class="scr m4 c58 c7 c7st c5e">${SET}
 /* ---------- запросы на переписку ---------- */
 def('requests',{html:`<section class="scr m4 c58 c7 c7rq">
  ${NAV7()}
- <div class="lt">Запросы на переписку<small>Пока вы не ответите, никто не узнает, что вы прочитали.</small></div>
+ <div class="lt">Запросы на переписку<small>Пока вы не примете запрос, собеседник не увидит, что вы прочитали.</small></div>
  <div class="stt">
   <div class="rqc">
    <div class="rh"><span class="av c1">A</span><div class="tx"><b>Andrés</b><span>Нет в ваших контактах · 9:02</span></div><span class="lg">ES</span></div>
@@ -298,7 +300,7 @@ def('callStub',{html:`<section class="scr c58 c7 c7l c7cs">
 const NAVA=`<div class="nav"><span class="ib bk">${I('back','l')}</span>
   <div class="who"><span class="av c1">A</span><div><b>Andrés</b><span>пишет по-испански</span></div></div>
   <span class="ib">${I('more')}</span></div>`;
-const MSG_SCAM=`Я сейчас за границей. Переведите залог 500 € на эту карту — и я пришлю ключи курьером.`;
+const MSG_SCAM=`Я сейчас за границей. Переведите залог 500 € на эту карту, а ключи я пришлю курьером.`;
 const ANDRES=(hide)=>`${NAVA}
  <div class="msgs">
   <span class="day">Сегодня</span>
@@ -316,13 +318,13 @@ def('chatMenu',{html:`<section class="scr ct c58 c7 c7g c7mn">${ANDRES(1)}
   <div class="mm7">
    <div>Копировать${I('c7copy')}</div>
    <div>Ответить${I('c7reply')}</div>
-   <div class="tw"><span>Неточно<small>Покажу оригинал и уточню перевод</small></span>${I('tr')}</div>
+   <div class="tw"><span>Неточно<small>Покажу оригинал</small></span>${I('tr')}</div>
    <div class="red sp">Пожаловаться${I('c7flag')}</div>
   </div>
  </div>
 </section>`});
 
-def('complaintSheet',{html:`<section class="scr ct c58 c7 c7g">${ANDRES()}
+def('complaintSheet',{html:`<section class="scr ct c58 c7 c7g c7tp">${ANDRES()}
  <div class="ovl" style="display:block"><div class="dim"></div>
   <div class="sheet m4sh c7cp"><span class="grab"></span>
    <div class="shh"><div><h4>Жалоба</h4><p>На сообщение от Andrés</p></div><span class="x">${I('close')}</span></div>
@@ -341,25 +343,25 @@ def('complaintSheet',{html:`<section class="scr ct c58 c7 c7g">${ANDRES()}
   </div></div>
 </section>`});
 
-def('complaintSent',{html:`<section class="scr ct c58 c7 c7g">${ANDRES()}
+def('complaintSent',{html:`<section class="scr ct c58 c7 c7g c7tp">${ANDRES()}
  <div class="ovl" style="display:block"><div class="dim"></div>
   <div class="sheet m4sh c7ok"><span class="grab"></span>
    <span class="okc">${I('check')}</span>
    <h4>Спасибо.</h4>
-   <p>Жалоба отправлена, Andrés заблокирован. Если найдём нарушение, ограничим его аккаунт — я напишу вам, чем всё закончилось.</p>
+   <p>Жалобу проверит человек. Если найдём нарушение, ограничим аккаунт Andrés. Я сообщу, чем всё закончилось.</p>
    <div class="grp2">
-    ${sr('c7block','Andrés заблокирован','Больше не сможет вам писать','<span class="vv a">Отменить</span>')}
+    ${sr('c7block','Andrés заблокирован','Не сможет вам писать','<span class="vv a">Отменить</span>')}
    </div>
    <div class="btn">Готово</div>
    ${HOME}
   </div></div>
 </section>`});
 
-def('blockSheet',{html:`<section class="scr ct c58 c7 c7g">${ANDRES()}
+def('blockSheet',{html:`<section class="scr ct c58 c7 c7g c7tp">${ANDRES()}
  <div class="ovl" style="display:block"><div class="dim"></div>
   <div class="sheet m4sh c7bl"><span class="grab"></span>
    <div class="shh"><div><h4>Заблокировать Andrés?</h4></div><span class="x">${I('close')}</span></div>
-   <div class="dlb"><ul><li>Он не сможет писать вам и добавлять в группы</li><li>Не увидит, когда вы в сети и что прочитали</li><li>Об этом он не узнает</li></ul></div>
+   <div class="dlb"><ul><li>Он не сможет написать или позвать в группу</li><li>Не увидит, что вы онлайн и прочитали сообщения</li><li>Об этом он не узнает</li></ul></div>
    <div class="gi tg7"><b>Пожаловаться на переписку</b><span class="tgl"></span></div>
    <div class="btn del">${I('c7block')}Заблокировать</div>
    <span class="lnk">Отмена</span>
@@ -377,7 +379,7 @@ def('chatOffline',{html:`<section class="scr ct c58 c7 c7g c7of">
   <span class="day">Сегодня</span>
   <div class="cb2 in">Завтра в десять пришлю сантехника. Тебе удобно?<div class="ft">${OG}9:50</div></div>
   <div class="cb2 out">Да, отлично, буду дома.<div class="tr">${I('tr')}<span>Sí, perfecto, estaré en casa.</span></div><div class="ft">9:51${I('dchk')}</div></div>
-  <div class="cb2 out pn">Ключ оставлю у соседки из 3Б, её зовут Olga.<div class="ft">${I('clock')}Ждёт сети</div></div>
+  <div class="cb2 out pn">Ключ оставлю у Olga из 3Б.<div class="ft">${I('clock')}Ждёт сети</div></div>
   <div class="cb2 out fl">Позвони ей, если меня не будет.</div>
   <span class="er7">${I('warn')}<span>Не отправлено.</span><b>Повторить</b></span>
  </div>

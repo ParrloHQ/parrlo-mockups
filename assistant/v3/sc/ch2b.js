@@ -137,7 +137,7 @@ def('historyEmpty',{html:`<section class="scr sc2 hist c2b che">
 </section>`});
 
 /* ===== расширение «Поделиться» поверх чужого мессенджера ===== */
-const HOST_ES='Hola, Anna. El técnico pasará el martes entre las 9 y las 11 para revisar la caldera. ¿Le viene bien? Si no, puede dejar las llaves en la portería.';
+const HOST_ES='Hola, Anna. El técnico pasará el martes entre las 9 y las 11 para revisar la caldera. ¿Le viene bien? Si no, puede dejar las llaves en la portería.';
 const HOST_RU='Здравствуйте, Анна! Мастер придёт во вторник с 9 до 11 проверить котёл. Вам удобно? Если нет, можно оставить ключи у консьержа.';
 const SHARE=(cls,inner)=>`<section class="scr c2b cxt ${cls}">
  <div class="hst">
@@ -162,7 +162,7 @@ def('shareExt',{html:SHARE('cx1',`${XSRC}
  <div class="xf"><div class="btn">Копировать перевод</div><div class="btn sec">Ответить в Parrlo</div></div>`)});
 
 def('shareExtWorking',{html:SHARE('cx2',`${XSRC}
- <div class="res wk"><span class="lab"><i class="spin"></i>Перевожу на русский…</span><i class="sk"></i><i class="sk"></i><i class="sk s"></i></div>
+ <div class="res wk"><span class="wst"><i class="spin"></i>Перевожу на русский…</span><i class="sk"></i><i class="sk"></i><i class="sk s"></i></div>
  <div class="xf"><div class="btn off">Копировать перевод</div><div class="btn sec off">Ответить в Parrlo</div></div>`)});
 
 def('shareExtFailed',{html:SHARE('cx3',`${XSRC}

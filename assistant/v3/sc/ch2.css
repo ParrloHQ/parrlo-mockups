@@ -239,3 +239,9 @@
 .se .cv .bn{font:var(--p-t-footnote);padding:10px 12px}
 .cv .ec .sb2 .i{stroke-width:2}
 .cv .ec .sb2.p .i{color:var(--p-onSun)}
+.se .cv .b.es{padding:12px 54px 12px 16px}
+.se .cv .b.es .spk{right:10px;bottom:10px}
+.se .cv .b.es.ply{padding-right:56px}
+.se .cvck .b.es{padding-right:16px}
+.se .cv .b.es.dt{padding:16px 20px}
+.se .cv .old{display:none}

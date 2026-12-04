@@ -123,7 +123,7 @@ S('notChecked','cvck',{body:CTX+THEM('Сколько ей лет и скольк
  MINE('Ей <mark>девять</mark> лет, весит <mark>28</mark> кило. Аллергии на <mark class="mq">пенициллин</mark> <mark>нет</mark>.')+
  ES('Tiene <mark>nueve</mark> años y pesa <mark>28</mark> kilos. <mark>No</mark> tiene alergia a la <mark class="mq">penicilina</mark>.',{spk:''})+
  `<div class="chk"><div class="chh">${I('warn')}<b>Проверьте, прежде чем озвучу</b></div>
-  <div class="chl"><mark>9 · 28</mark><span>Числа: ошибка в них дорого стоит</span><mark>нет</mark><span>Отрицание: одно слово меняет смысл</span><mark class="mq">пенициллин</mark><span>Расслышал неуверенно</span></div>
+  <div class="chl"><mark>9 · 28</mark><span>Числа: ошибка дорого стоит</span><mark>нет</mark><span>Отрицание: меняет смысл</span><mark class="mq">пенициллин</mark><span>Расслышал неуверенно</span></div>
   <div class="ac2"><span class="sb2 p">${I('spk')}Всё верно, озвучить</span><span class="sb2">Исправить</span></div></div>`,hint:''});
 
 /* 2.11 · меню фразы: своя и собеседника */
