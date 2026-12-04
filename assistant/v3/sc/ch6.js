@@ -160,7 +160,7 @@ def('kbVoiceConsentVoice',{html:SCR({on:'mic',cls:'c6v',ovl:`
    <div class="shh"><div><h4>Голос в Parrlo</h4><p>Кому и что передаётся <span class="drf">черновик · проверит юрист</span></p></div><span class="x">${I('close')}</span></div>
    <div class="flow">
     <div><span class="ic">${I('mic')}</span><div><b>Диктовка</b><span>Запись голоса уходит на&nbsp;сервер распознавания. Он&nbsp;возвращает текст, а&nbsp;запись сразу удаляет.</span></div></div>
-    <div><span class="ic">${I('spk')}</span><div><b>Голосовое из текста</b><span>Сервер озвучки получает только текст. Голос синтезированный, не&nbsp;ваш.</span></div></div>
+    <div><span class="ic">${I('spk')}</span><div><b>Голосовое из текста</b><span>Сервер озвучки получает только текст. Голос&nbsp;синтезированный, не&nbsp;ваш.</span></div></div>
     <div><span class="ic">${I('user')}</span><div><b>Собеседник</b><span>Слышит и&nbsp;видит только то, что вы вставили и&nbsp;отправили сами.</span></div></div>
    </div>
    <div class="dln">${I('mic')}<span>Микрофон работает, только пока идёт запись. Одна&nbsp;запись — до&nbsp;2&nbsp;минут.</span></div>
