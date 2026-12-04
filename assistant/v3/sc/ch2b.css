@@ -47,15 +47,12 @@
 .se .bnr .sb2{padding:0 var(--p-s-3);font-size:14px}
 .se .bnr .bx{width:28px;height:28px}
 /* на SE под баннером остаётся последняя пара реплик */
-.se .cq .ctx,.se .cgo .ctx,.se .cgl .ctx,.se .cts .ctx,.se .cq .x1,.se .cgl .x1,.se .cts .x1{display:none}
+.se .cq .ctx,.se .cgo .ctx,.se .cgl .ctx,.se .cts .ctx,.se .cgl .x1,.se .cts .x1{display:none}
 
 /* ---------- тихая строка о лимите ---------- */
 .qln{display:flex;align-items:center;gap:var(--p-s-3);margin:var(--p-s-3) 0}
 .qln::before,.qln::after{content:"";flex:1;min-width:16px;height:1px;background:var(--p-line)}
-.qln>span{flex:none;max-width:76%;display:flex;flex-direction:column;align-items:center;gap:4px;text-align:center}
-.qln .i{width:16px;height:16px;color:var(--p-leaf);stroke-width:2}
-.qln em{font:var(--p-t-footnote);font-style:normal;color:var(--sec);text-wrap:balance}
-.se .cql .x1{display:none}
+.qln em{flex:none;max-width:76%;font:var(--p-t-footnote);font-style:normal;color:var(--sec);text-align:center}
 
 /* ---------- режим «Текст» ---------- */
 .mode{flex:none;align-self:center;display:flex;gap:2px;padding:3px;margin:var(--p-s-1) 0 0;border-radius:var(--p-r-pill);background:var(--p-card2)}
@@ -104,7 +101,7 @@
 .ctr.trn .rmeta .meta{margin:0 6px 0 0}
 .ctr .tb>.ac{margin-top:var(--p-s-2)}
 .se .ctr .prev{padding:10px 14px;margin-bottom:var(--p-s-2)}
-.se .ctr .prev p{font:var(--p-t-footnote);-webkit-line-clamp:1}
+.se .ctr .prev p{font:var(--p-t-footnote)}
 
 /* ---------- листы: итог и «неточно» ---------- */
 .c2b .sheet{border-radius:var(--p-r-sheet) var(--p-r-sheet) 0 0;padding:var(--p-s-2) var(--p-s-4) 0}
@@ -144,41 +141,43 @@
 .se .row2{margin-top:var(--p-s-3)}
 
 /* неточно */
-.qt{border-radius:var(--p-r-card);background:var(--p-card2);padding:var(--p-s-3) var(--p-s-4)}
-.qt p{font:600 17px/23px var(--p-font-voice)}
-.qt span{display:block;font:var(--p-t-subhead);color:var(--sec);margin-top:4px}
-.opts{margin-top:var(--p-s-3);border-radius:var(--p-r-card);background:var(--p-card2);overflow:hidden}
-.opts div{display:flex;align-items:center;gap:var(--p-s-3);min-height:48px;padding:0 var(--p-s-4);font:var(--p-t-callout)}
-.opts div+div{border-top:1px solid var(--p-line)}
-.opts .rd{flex:none;width:22px;height:22px;border-radius:50%;box-shadow:inset 0 0 0 1.5px var(--p-text3)}
-.opts .on{font-weight:600}
-.opts .on .rd{box-shadow:inset 0 0 0 7px var(--p-leaf)}
-.crp .fld{margin-top:var(--p-s-3);height:var(--p-btn-h);border-radius:var(--p-r-field);background:var(--p-card2);display:flex;align-items:center;padding:0 var(--p-s-4);font:var(--p-t-callout);color:var(--p-text3)}
+.rq{border-radius:var(--p-r-card);background:var(--p-card2);padding:var(--p-s-3) var(--p-s-4)}
+.rq p{font:600 17px/23px var(--p-font-voice)}
+.rq span{display:block;font:var(--p-t-subhead);color:var(--sec);margin-top:4px;text-wrap:pretty}
+.ropt{margin-top:var(--p-s-3);border-radius:var(--p-r-card);background:var(--p-card2);overflow:hidden}
+.ropt div{display:flex;align-items:center;gap:var(--p-s-3);min-height:48px;padding:0 var(--p-s-4);font:var(--p-t-callout)}
+.ropt div+div{border-top:1px solid var(--p-line)}
+.ropt .rd{flex:none;width:22px;height:22px;border-radius:50%;box-shadow:inset 0 0 0 1.5px var(--p-text3)}
+.ropt .on{font-weight:600}
+.ropt .on .rd{box-shadow:inset 0 0 0 7px var(--p-leaf)}
+.crp .cmt{margin-top:var(--p-s-3);height:var(--p-btn-h);border-radius:var(--p-r-field);background:var(--p-card2);display:flex;align-items:center;padding:0 var(--p-s-4);font:var(--p-t-callout);color:var(--p-text3)}
 .crp .sheet>.btn{margin-top:var(--p-s-4)}
 .crp .fine{padding:var(--p-s-3) 0 var(--p-s-1)}
-.se .qt{padding:10px 14px}
-.se .qt p{font-size:15px;line-height:20px}
-.se .qt span{font:var(--p-t-footnote);margin-top:2px}
-.se .opts{margin-top:10px}
-.se .opts div{min-height:42px;font:var(--p-t-subhead)}
-.se .crp .fld{margin-top:10px;height:44px;font:var(--p-t-subhead)}
+.se .rq{padding:10px 14px}
+.se .rq p{font-size:15px;line-height:20px}
+.se .rq span{font:var(--p-t-footnote);margin-top:2px}
+.se .ropt{margin-top:10px}
+.se .ropt div{min-height:42px;font:var(--p-t-subhead)}
+.se .ropt .on{font-weight:600}
+.se .crp .cmt{margin-top:10px;height:44px;font:var(--p-t-subhead)}
 .se .crp .sheet>.btn{margin-top:var(--p-s-3)}
 .se .crp .fine{display:none}
 
 /* ---------- поиск по разговорам ---------- */
-.chs .sbar{flex:none;height:52px;display:flex;align-items:center;gap:var(--p-s-3);padding:0 var(--p-s-4);margin-bottom:var(--p-s-3)}
-.chs .sf{flex:1;min-width:0;height:40px;border-radius:var(--p-r-chip);background:var(--p-card);box-shadow:inset 0 0 0 1.5px var(--p-leaf);display:flex;align-items:center;gap:var(--p-s-2);padding:0 6px 0 10px}
-.chs .sf>.i{width:18px;height:18px;color:var(--sec);stroke-width:2.2}
+.chs .srb{flex:none;height:52px;display:flex;align-items:center;gap:var(--p-s-3);padding:0 var(--p-s-4);margin-bottom:var(--p-s-3)}
+.chs .sf{flex:1;min-width:0;height:44px;border-radius:var(--p-r-field);background:var(--p-card);box-shadow:inset 0 0 0 1.5px var(--p-leaf);display:flex;align-items:center;gap:var(--p-s-2);padding:0 10px 0 12px}
+.chs .sf>.i{width:19px;height:19px;color:var(--p-text3)}
 .chs .sf .q{flex:1;min-width:0;font:var(--p-t-body);line-height:22px;color:var(--tx);display:flex;align-items:center}
 .chs .sf .q::after{content:"";width:2px;height:22px;margin-left:1px;border-radius:1px;background:var(--p-leaf)}
-.chs .sf .cl{width:22px;height:22px;border-radius:50%;background:var(--p-text3);color:var(--p-card);display:flex;align-items:center;justify-content:center;flex:none}
+.chs .sf .cl{width:20px;height:20px;border-radius:50%;background:var(--p-text3);color:var(--p-card);display:flex;align-items:center;justify-content:center;flex:none}
 .chs .sf .cl .i{width:12px;height:12px;stroke-width:3}
 .chs .cn{flex:none;font:400 17px/22px var(--p-font-ui);color:var(--p-leaf)}
-.chs mark{background:var(--p-warnSoft);color:var(--tx);border-radius:4px;padding:0 2px;margin:0 -2px}
+.chs mark{background:color-mix(in srgb,var(--p-leaf) 20%,transparent);color:var(--tx);border-radius:4px;padding:0 1px;font-weight:600}
 .chs .gi .tx span{color:var(--sec)}
 .chs .mt time{white-space:nowrap}
 .chs .fine{padding:var(--p-s-1) var(--p-s-6) 0}
-.se .chs .sbar{margin-bottom:var(--p-s-2)}
+.se .chs .srb{margin-bottom:var(--p-s-2)}
+.se .chs .sf{height:40px}
 .se .chs .gi .tx span{-webkit-line-clamp:2}
 
 /* ---------- история пуста ---------- */
@@ -200,17 +199,18 @@
 .cxt .hd{align-self:center;font:var(--p-t-caption);color:var(--sec);margin-bottom:4px}
 .cxt .hb{max-width:80%;border-radius:18px 18px 18px 6px;background:var(--p-card);box-shadow:inset 0 0 0 1px var(--line);padding:9px 13px;font:var(--p-t-callout)}
 /* лист расширения */
-.xsh{position:absolute;left:0;right:0;bottom:0;top:104px;z-index:6;display:flex;flex-direction:column;background:var(--p-bg);border-radius:var(--p-r-sheet) var(--p-r-sheet) 0 0;box-shadow:var(--p-shadow-sheet);overflow:hidden}
+.xsh{position:absolute;left:0;right:0;bottom:0;max-height:calc(100% - 104px);z-index:6;display:flex;flex-direction:column;background:var(--p-bg);border-radius:var(--p-r-sheet) var(--p-r-sheet) 0 0;box-shadow:var(--p-shadow-sheet);overflow:hidden}
 .xn{flex:none;height:56px;display:flex;align-items:center;padding:0 var(--p-s-4);border-bottom:1px solid var(--p-sep)}
 .xn .xl{flex:1 1 0;font:400 17px/22px var(--p-font-ui);color:var(--p-leaf)}
 .xn .xt{flex:none;display:flex;align-items:center;gap:var(--p-s-2);font:var(--p-t-headline)}
 .xn .xt img{width:20px;height:23px}
-.xb{flex:1;min-height:0;display:flex;flex-direction:column;gap:var(--p-s-2);padding:var(--p-s-5) var(--p-s-4) 0;overflow:hidden}
+.xb{flex:none;display:flex;flex-direction:column;gap:var(--p-s-2);padding:var(--p-s-5) var(--p-s-4) 0;overflow:hidden}
 .xb>.lab{margin:0 6px}
-.xsrc{border-radius:var(--p-r-card);background:var(--p-card2);padding:var(--p-s-3) var(--p-s-4);font:var(--p-t-subhead);color:var(--sec);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.xsrc{border-radius:var(--p-r-card);background:var(--p-card2);padding:var(--p-s-3) var(--p-s-4);font:var(--p-t-subhead);color:var(--sec)}
+.xsrc span{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .cxt .res{border-radius:var(--p-r-card);background:var(--p-card);box-shadow:inset 0 0 0 1px var(--line),var(--p-shadow);padding:var(--p-s-4);margin-top:var(--p-s-2)}
 .cxt .res p{font:500 20px/28px var(--p-font-voice);margin-top:var(--p-s-2);text-wrap:pretty}
-.xf{margin-top:auto;display:flex;flex-direction:column;gap:var(--p-s-3);padding-bottom:var(--p-s-2)}
+.xf{margin-top:var(--p-s-6);display:flex;flex-direction:column;gap:var(--p-s-3);padding-bottom:var(--p-s-2)}
 .cxt .btn.sec{background:var(--p-card);box-shadow:inset 0 0 0 1px var(--line)}
 /* перевожу */
 .res.wk .sk{display:block;height:14px;border-radius:7px;background:var(--p-card2);margin-top:14px}
@@ -224,10 +224,12 @@
 .fail .fic .i{width:22px;height:22px}
 .fail b{display:block;font:var(--p-t-headline)}
 .fail span{display:block;font:var(--p-t-subhead);color:var(--sec);margin-top:2px;text-wrap:pretty}
-.se .xsh{top:44px}
+.se .xsh{max-height:calc(100% - 44px)}
 .se .xn{height:50px}
 .se .xb{padding-top:var(--p-s-3)}
-.se .xsrc{-webkit-line-clamp:2;font:var(--p-t-footnote);padding:10px 14px}
+.se .xsrc{font:var(--p-t-footnote);padding:10px 14px}
+.se .xsrc span{-webkit-line-clamp:2}
+.se .xf{margin-top:var(--p-s-4)}
 .se .cxt .res{padding:var(--p-s-3) 14px}
 .se .cxt .res p{font-size:18px;line-height:25px;margin-top:6px}
 .se .xf{gap:10px;padding-bottom:var(--p-s-2)}
@@ -235,7 +237,7 @@
 
 /* ---------- скоро: QR ---------- */
 .qrb{display:flex;justify-content:center}
-.qrc{position:relative;width:200px;height:200px;border-radius:var(--p-r-card);padding:14px;background:#FFFFFF;box-shadow:inset 0 0 0 1px var(--line)}
+.qrw{position:relative;width:200px;height:200px;border-radius:var(--p-r-card);padding:14px;background:#FFFFFF;box-shadow:inset 0 0 0 1px var(--line)}
 .qr{width:100%;height:100%;fill:#0B2E36} /* код всегда тёмный на белом — так его читает камера */
 .qm{position:absolute;left:50%;top:50%;width:46px;height:46px;margin:-23px 0 0 -23px;border-radius:12px;background:#FFFFFF;display:flex;align-items:center;justify-content:center}
 .qm img{width:30px;height:35px;content:url(../../directions/mark-light.svg)}
@@ -244,8 +246,12 @@
 .pts2 div+div{border-top:1px solid var(--p-line)}
 .pts2 .n{flex:none;width:24px;height:24px;border-radius:50%;background:var(--p-card);color:var(--p-leaf);display:flex;align-items:center;justify-content:center;font:600 13px/1 var(--p-font-ui)}
 .cqr .sheet>.btn{margin-top:var(--p-s-4)}
-.se .qrc{width:148px;height:148px;padding:10px;border-radius:18px}
+.se .qrw{width:148px;height:148px;padding:10px;border-radius:18px}
 .se .qm{width:36px;height:36px;margin:-18px 0 0 -18px;border-radius:9px}.se .qm img{width:24px;height:28px}
 .se .pts2{margin-top:var(--p-s-3)}
 .se .pts2 div{padding:8px 0;font:var(--p-t-subhead)}
 .se .cqr .sheet>.btn{margin-top:var(--p-s-3)}
+
+/* фон под листами: реплики сверху, чтобы были видны под затемнением */
+.csm.trn .body,.crp.trn .body,.cqr.trn .body{justify-content:flex-start}
+.csm.trn .ctx,.crp.trn .ctx,.cqr.trn .ctx{margin-bottom:var(--p-s-3)}

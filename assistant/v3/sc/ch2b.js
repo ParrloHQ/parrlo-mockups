@@ -34,7 +34,7 @@ def('quota',{html:CONV('cq',BNR('clock','Облачный перевод на с
 
 def('quotaLine',{html:CONV('cql','',`${CTX}
  ${mine('Сухой, особенно ночью.','Seca, sobre todo por la noche.','12:40','x1')}
- <div class="qln"><span>${I('phone')}<em>Дальше перевожу на iPhone. Облачный перевод вернётся завтра</em></span></div>
+ <div class="qln"><em>Облачный лимит на сегодня исчерпан.<br>Дальше перевожу на iPhone</em></div>
  ${them('Este jarabe: cinco mililitros, tres veces al día, con comida.','Этот сироп: по 5 мл три раза в день, во время еды.','12:42')}`)});
 
 /* ===== режим «Текст» ===== */
@@ -51,20 +51,20 @@ const TXT=(cls,body,ph)=>`<section class="scr trn sc2 c2b ctx2 ${cls}">
 def('textEmpty',{html:TXT('cte',`<div class="temp">
   <span class="tile">${I('kbd')}</span>
   <h2>Перевод текста</h2>
-  <p>Вставьте сообщение на испанском — переведу. Напишите ответ по‑русски — переведу вежливо.</p>
-  <span class="sb2 p">${I('doc')}Вставить из буфера</span>
+  <p>Вставьте сообщение — переведу на русский. Ответ по‑русски переведу на вежливый испанский.</p>
+  <span class="sb2 p">Вставить из буфера</span>
  </div>`,'Текст на русском или испанском')});
 
-const SCHOOL_ES='Buenas tardes. Les recordamos que el lunes 7 no hay clase por el puente. El comedor también estará cerrado.';
+const SCHOOL_ES='Buenas tardes. Les recordamos que el lunes 7 no hay clase por el puente. El comedor también estará cerrado.';
 const SCHOOL_RU='Добрый день. Напоминаем: в понедельник, 7‑го, занятий нет — длинные выходные. Столовая тоже не работает.';
 def('textMsg',{html:TXT('ctm',`<span class="lab">Вставлено · испанский</span>
  <div class="b them">${SCHOOL_ES}</div>
  <div class="res"><span class="lab">${I('tr')}По‑русски</span><p>${SCHOOL_RU}</p>
-  <div class="ac"><span class="sb2 p">${I('ret')}Ответить</span><span class="sb2">Копировать</span></div></div>`,'Ответ по‑русски — переведу')});
+  <div class="ac"><span class="sb2 p">Ответить</span><span class="sb2">Копировать</span></div></div>`,'Ответ по‑русски — переведу')});
 
 def('textReply',{html:TXT('ctr',`<div class="prev"><span class="lab">Сообщение · перевод</span><p>${SCHOOL_RU}</p></div>
- <div class="b mine">Спасибо, что предупредили! А во вторник, 8‑го, тоже выходной?</div>
- <div class="b es">¡Muchas gracias por avisar! ¿El martes 8 tampoco hay clase?<span class="spk">${I('spk')}</span></div>
+ <div class="b mine">Спасибо, что предупредили! А во вторник, 8‑го, тоже выходной?</div>
+ <div class="b es">¡Muchas gracias por avisar! ¿El martes 8 tampoco hay clase?<span class="spk">${I('spk')}</span></div>
  <div class="rmeta"><span class="tag">${I('check','xs')}Вежливо, на «usted»</span><span class="meta">Вы · 18:06</span></div>
  <div class="ac"><span class="sb2 p">Копировать</span><span class="sb2">${I('share')}Поделиться</span></div>`,'Ещё сообщение')});
 
@@ -91,29 +91,29 @@ def('summary',{html:SHEET('csm',`${SHH('Итог разговора','Аптек
   <div><b>8,95 €</b><span>сироп</span></div>
  </div>
  <p class="fine">Итог составлен по переводу. Дозировку сверьте с упаковкой.</p>
- <div class="row2"><span class="btn sec">${I('doc')}Копировать</span><span class="btn">${I('share')}Поделиться</span></div>`)});
+ <div class="row2"><span class="btn sec">Копировать</span><span class="btn">${I('share')}Поделиться</span></div>`)});
 
 def('report',{html:SHEET('crp',`${SHH('Что не так с переводом?','Так я научусь переводить точнее')}
- <div class="qt"><p>Este jarabe: cinco mililitros, tres veces al día, con comida.</p><span>Этот сироп: по 5 мл три раза в день, во время еды.</span></div>
- <div class="opts">
+ <div class="rq"><p>Este jarabe: cinco mililitros, tres veces al día, con comida.</p><span>Этот сироп: по 5 мл три раза в день, во время еды.</span></div>
+ <div class="ropt">
   <div class="on"><i class="rd"></i>Неверный смысл</div>
   <div><i class="rd"></i>Не те слова, числа или имена</div>
   <div><i class="rd"></i>Грубо или не тем тоном</div>
   <div><i class="rd"></i>Я неверно расслышал фразу</div>
  </div>
- <div class="fld">Комментарий · необязательно</div>
+ <div class="cmt">Комментарий · необязательно</div>
  <div class="btn">Отправить</div>
  <p class="fine">Отправлю только эту фразу и перевод, без записи голоса.</p>`)});
 
 /* ===== поиск по разговорам и пустая история ===== */
 const hrow=(ic,pl,ph,tm)=>`<div class="gi hr"><span class="gic">${I(ic)}</span><div class="tx"><b>${pl}</b><span>${ph}</span></div><div class="mt"><time>${tm}</time>${PAIR}</div></div>`;
 def('homeSearch',{html:`<section class="scr sc2 hist c2b chs">
- <div class="sbar"><div class="sf">${I('search')}<span class="q">сироп</span><span class="cl">${I('close')}</span></div><span class="cn">Отменить</span></div>
+ <div class="srb"><div class="sf">${I('search')}<span class="q">сироп</span><span class="cl">${I('close')}</span></div><span class="cn">Отмена</span></div>
  <div class="stt">
   <div class="gl">По‑русски · 2</div>
   <div class="grp2">
    ${hrow('plus','Аптека · для Маши','«Этот <mark>сироп</mark>: по 5 мл три раза в день, во время еды»','Сегодня')}
-   ${hrow('plus','Поликлиника, педиатр','«Можно давать <mark>сироп</mark> вместе с жаропонижающим?»','2 дек.')}
+   ${hrow('plus','Поликлиника, педиатр','«Можно давать <mark>сироп</mark> с жаропонижающим?»','2 дек.')}
   </div>
   <div class="gl">По‑испански · 1</div>
   <div class="grp2">
@@ -155,15 +155,15 @@ const SHARE=(cls,inner)=>`<section class="scr c2b cxt ${cls}">
    ${HOME}
   </div></div>
 </section>`;
-const XSRC=`<span class="lab">Текст · испанский</span><div class="xsrc">${HOST_ES}</div>`;
+const XSRC=`<span class="lab">Текст · испанский</span><div class="xsrc"><span>${HOST_ES}</span></div>`;
 
 def('shareExt',{html:SHARE('cx1',`${XSRC}
  <div class="res"><span class="lab">${I('tr')}По‑русски</span><p>${HOST_RU}</p></div>
- <div class="xf"><div class="btn">${I('doc')}Копировать перевод</div><div class="btn sec">${I('ret')}Ответить в Parrlo</div></div>`)});
+ <div class="xf"><div class="btn">Копировать перевод</div><div class="btn sec">Ответить в Parrlo</div></div>`)});
 
 def('shareExtWorking',{html:SHARE('cx2',`${XSRC}
  <div class="res wk"><span class="lab"><i class="spin"></i>Перевожу на русский…</span><i class="sk"></i><i class="sk"></i><i class="sk s"></i></div>
- <div class="xf"><div class="btn off">${I('doc')}Копировать перевод</div><div class="btn sec off">${I('ret')}Ответить в Parrlo</div></div>`)});
+ <div class="xf"><div class="btn off">Копировать перевод</div><div class="btn sec off">Ответить в Parrlo</div></div>`)});
 
 def('shareExtFailed',{html:SHARE('cx3',`${XSRC}
  <div class="fail"><span class="fic">${I('wifioff')}</span><div><b>Не получилось перевести</b><span>Нет интернета, а испанский для работы без сети ещё не скачан.</span></div></div>
@@ -180,7 +180,7 @@ function qr(){ /* условный QR 25×25: три метки, «шум» по
  return `<svg class="qr" viewBox="-1 -1 27 27" shape-rendering="crispEdges">${fin(0,0)}${fin(N-7,0)}${fin(0,N-7)}${h}</svg>`;
 }
 def('qr',{html:SHEET('cqr',`${SHH('Разговор на двух телефонах','Собеседник наведёт камеру — и увидит перевод у себя',SOON)}
- <div class="qrb"><div class="qrc">${qr()}<span class="qm">${MARK}</span></div></div>
+ <div class="qrb"><div class="qrw">${qr()}<span class="qm">${MARK}</span></div></div>
  <div class="pts2">
   <div><span class="n">1</span><span>Собеседник сканирует код камерой — приложение ставить не нужно</span></div>
   <div><span class="n">2</span><span>Каждый говорит в свой телефон, перевод приходит обоим</span></div>

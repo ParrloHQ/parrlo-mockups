@@ -228,9 +228,8 @@ const SET=`<div class="hdl"><h1>Настройки</h1></div>
   <div class="me7"><span class="av c3">А</span><div class="tx"><b>Анна</b><span><svg class="ap" aria-hidden="true"><use href="#applelogo"/></svg>Вход через Apple · пишет по-русски</span></div><span class="v">${I('chev')}</span></div>
   <div class="gl">Аккаунт</div>
   <div class="grp2">
-   ${sr('user','Имя и фото','','<span class="vv">Анна</span>'+I('chev'))}
    ${sr('globe','Мой язык','','<span class="vv">Русский</span>'+I('chev'))}
-   ${sr('c7link','Моя ссылка-приглашение','','<span class="vv">parrlo.chat/anna</span>'+I('chev'),'lk')}
+   ${sr('c7link','Ссылка-приглашение','parrlo.chat/anna',I('chev'))}
   </div>
   <div class="gl">Устройства</div>
   <div class="grp2">
@@ -379,7 +378,7 @@ def('chatOffline',{html:`<section class="scr ct c58 c7 c7g c7of">
   <div class="cb2 in">Завтра в десять пришлю сантехника. Тебе удобно?<div class="ft">${OG}9:50</div></div>
   <div class="cb2 out">Да, отлично, буду дома.<div class="tr">${I('tr')}<span>Sí, perfecto, estaré en casa.</span></div><div class="ft">9:51${I('dchk')}</div></div>
   <div class="cb2 out pn">Ключ оставлю у соседки из 3Б, её зовут Olga.<div class="ft">${I('clock')}Ждёт сети</div></div>
-  <div class="cb2 out fl">Позвони ей, если меня не будет.<div class="ft">Не отправлено</div></div>
+  <div class="cb2 out fl">Позвони ей, если меня не будет.</div>
   <span class="er7">${I('warn')}<span>Не отправлено.</span><b>Повторить</b></span>
  </div>
  <div class="dock"><span class="pl">${I('plus')}</span><div class="f">Сообщение по-русски</div><span class="mc">${I('mic')}</span></div>
@@ -396,7 +395,7 @@ def('chatDeleteConfirm',{html:`<section class="scr ct c58 c7 c7g">
   <div class="cb2 in">Ой, извини. Сильно капает?<div class="ft">${OG}9:43</div></div>
   <div class="cb2 out">Да, за ночь набралась целая миска.<div class="tr">${I('tr')}<span>Sí, en una noche se llenó un bol entero.</span></div><div class="ft">9:44${I('dchk')}</div></div>
   <div class="cb2 in">Завтра в десять пришлю сантехника. Тебе удобно?<div class="ft">${OG}9:50</div></div>
-  <div class="cb2 out sel7">Да, отлично, буду дома.<div class="tr">${I('tr')}<span>Sí, perfecto, estaré en casa.</span></div><div class="ft">9:51${I('dchk')}</div></div>
+  <div class="cb2 out">Да, отлично, буду дома.<div class="tr">${I('tr')}<span>Sí, perfecto, estaré en casa.</span></div><div class="ft">9:51${I('dchk')}</div></div>
  </div>
  <div class="dock"><span class="pl">${I('plus')}</span><div class="f">Сообщение по-русски</div><span class="mc">${I('mic')}</span></div>
  ${HOME}

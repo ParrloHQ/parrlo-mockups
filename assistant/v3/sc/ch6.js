@@ -159,11 +159,11 @@ def('kbVoiceConsentVoice',{html:SCR({on:'mic',cls:'c6v',ovl:`
   <div class="sheet m4sh"><span class="grab"></span>
    <div class="shh"><div><h4>Голос в Parrlo</h4><p>Кому и что передаётся <span class="drf">черновик · проверит юрист</span></p></div><span class="x">${I('close')}</span></div>
    <div class="flow">
-    <div><span class="ic">${I('mic')}</span><div><b>Диктовка</b><span>Запись голоса уходит на&nbsp;сервер распознавания. Он возвращает текст, а&nbsp;запись сразу удаляет.</span></div></div>
-    <div><span class="ic">${I('spk')}</span><div><b>Голосовое из текста</b><span>На сервер озвучки уходит только текст. Голос синтезированный — ваш я&nbsp;не&nbsp;копирую.</span></div></div>
+    <div><span class="ic">${I('mic')}</span><div><b>Диктовка</b><span>Запись голоса уходит на&nbsp;сервер распознавания. Он&nbsp;возвращает текст, а&nbsp;запись сразу удаляет.</span></div></div>
+    <div><span class="ic">${I('spk')}</span><div><b>Голосовое из текста</b><span>Сервер озвучки получает только текст. Голос синтезированный, не&nbsp;ваш.</span></div></div>
     <div><span class="ic">${I('user')}</span><div><b>Собеседник</b><span>Слышит и&nbsp;видит только то, что вы вставили и&nbsp;отправили сами.</span></div></div>
    </div>
-   <div class="dln">${I('mic')}<span>Микрофон работает, только пока идёт запись. Одна запись — до&nbsp;2&nbsp;минут.</span></div>
+   <div class="dln">${I('mic')}<span>Микрофон работает, только пока идёт запись. Одна&nbsp;запись — до&nbsp;2&nbsp;минут.</span></div>
    <div class="dln">${I('shield')}<span>Серверы в&nbsp;ЕС. Записи не&nbsp;храню и&nbsp;на&nbsp;них не&nbsp;обучаю.</span></div>
    <div class="btn">Включить голос</div>
    <span class="lnk">Не сейчас</span>
@@ -188,7 +188,7 @@ def('kbVoiceWarn',{html:SCR({on:'mic',cls:'c6w',sheet:`
  <div class="vh"><span class="rec"><i></i>Запись</span><span class="tmr">1:50<small> / 2:00</small></span><span class="sp"></span>${X}</div>
  <div class="wv" data-wave="44" data-s="29"></div>
  <div class="vc">${RING(110/120,'wn')}<span class="mb st"><i class="sq"></i></span></div>
- <div class="vt"><span class="wt">${I('clock')}Осталось 10&nbsp;секунд — потом я&nbsp;сам остановлю запись</span></div>`}),init(scr){keys(scr);wave(scr)}});
+ <div class="vt"><b class="wt">${I('clock')}Осталось 10&nbsp;секунд</b><span>Потом я&nbsp;сам остановлю запись</span></div>`}),init(scr){keys(scr);wave(scr)}});
 
 /* ---------- обрабатываю ---------- */
 def('kbVoiceProcessing',{html:SCR({on:'mic',sheet:`
@@ -203,7 +203,7 @@ def('kbVoiceResult',{html:SCR({on:'mic',cls:'c6r',sheet:`
   <div><small>Вы сказали</small><p>${RU}</p></div>
   <div class="es"><small>По-испански</small><p>${ES}</p></div>
  </div>
- <div class="ab"><span class="b2">Вставить по-русски</span><span class="b1">Вставить по-испански</span></div>`}),init(scr){keys(scr)}});
+ <div class="ab"><span class="b2">Вставить оригинал</span><span class="b1">Вставить перевод</span></div>`}),init(scr){keys(scr)}});
 
 /* ---------- нет сети ---------- */
 def('kbVoiceFailed',{html:SCR({on:'mic',sheet:`
@@ -213,11 +213,11 @@ def('kbVoiceFailed',{html:SCR({on:'mic',sheet:`
  <div class="ab"><span class="b2">Удалить запись</span><span class="b1">${I('refresh')}Повторить</span></div>`}),init(scr){keys(scr)}});
 
 /* ---------- раскладки: испанская и английская ---------- */
-def('kbLayouts',{html:SCR({cls:'c6l',in:IN('Vale, mañana a las diez estoy en casa. Gracias'),panel:`
+def('kbLayouts',{html:SCR({cls:'c6l',in:IN('Vale, mañana estoy en casa'),panel:`
  <div class="lsw"><span>Русский</span><span class="on">${I('check')}Español</span><span>English</span></div>`}),init(scr){kb(scr,'es')}});
 
 /* ---------- цифры и символы ---------- */
-def('kbNumbers',{html:SCR({cls:'c6l',in:IN('Perfecto, mañana a las 10:30. Portal 2, piso 3')}),init(scr){kb(scr,'num')}});
+def('kbNumbers',{html:SCR({cls:'c6l',in:IN('Perfecto, a las 10:30. Portal 2')}),init(scr){kb(scr,'num')}});
 
 /* ---------- подсказка над ключом Parrlo: почему не работает ---------- */
 def('kbTip',{html:SCR({bad:1,in:IN('Mañana a partir de las diez'),panel:`
@@ -229,10 +229,10 @@ def('kbTip',{html:SCR({bad:1,in:IN('Mañana a partir de las diez'),panel:`
 
 /* ---------- без полного доступа ---------- */
 def('kbNoFull',{html:SCR({dis:1,panel:`
- <div class="nf">
+ <div class="nfa">
   <b class="h">${I('lock')}Нет полного доступа</b>
   <div class="cols">
-   <div><small>Работает</small><ul class="y"><li>Печать</li><li>Русская, испанская и&nbsp;английская раскладки</li></ul></div>
+   <div><small>Работает</small><ul class="y"><li>Печать</li><li>Три раскладки</li><li>Цифры и&nbsp;символы</li></ul></div>
    <div><small>Не работает</small><ul class="n"><li>Перевод</li><li>«Улучшить»</li><li>Диктовка</li></ul></div>
   </div>
   <p class="path">Настройки&nbsp;→ Parrlo&nbsp;→ Клавиатуры&nbsp;→ Полный доступ</p>
